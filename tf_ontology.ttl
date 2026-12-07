@@ -10,31 +10,46 @@
 <http://www.semanticweb.org/tech_ontology> rdf:type owl:Ontology ;
     rdfs:label "Aviation Technical Factors Ontology"@en ;
     rdfs:comment "Technical causation module aligned to hf_ontology and NTSB/ADREP classifications."@en ;
-    owl:versionInfo "2.0.0" .
+    owl:versionInfo "2.1.0" .
 
 skos:altLabel rdf:type owl:AnnotationProperty .
 
-# Shared Alignment (fits to hf_ontology.rdf)
+# Shared Alignment (modelled with hf in mind)
 
-hf:event                 rdf:type owl:Class .
-hf:error                 rdf:type owl:Class .
-hf:activeError           rdf:type owl:Class ; rdfs:subClassOf hf:error .
-hf:factor                rdf:type owl:Class .
-hf:personalFactor        rdf:type owl:Class ; rdfs:subClassOf hf:factor .
-hf:ContextualFactor      rdf:type owl:Class ; rdfs:subClassOf hf:factor .
-hf:organizationalProcess rdf:type owl:Class .
-hf:humanevent            rdf:type owl:Class ; rdfs:subClassOf hf:event .
-hf:fatigue               rdf:type owl:Class ; rdfs:subClassOf hf:personalFactor .
-hf:dirtyDozenEvent       rdf:type owl:Class ; rdfs:subClassOf hf:event .
+hf:event                   rdf:type owl:Class .
+hf:error                   rdf:type owl:Class .
+hf:activeError             rdf:type owl:Class ; rdfs:subClassOf hf:error .
+hf:latentError             rdf:type owl:Class ; rdfs:subClassOf hf:error .
+hf:factor                  rdf:type owl:Class .
+hf:personalFactor          rdf:type owl:Class ; rdfs:subClassOf hf:factor .
+hf:contextualFactor        rdf:type owl:Class ; rdfs:subClassOf hf:factor .
+hf:organizationalProcess   rdf:type owl:Class .
+hf:humanEvent              rdf:type owl:Class ; rdfs:subClassOf hf:event .
+hf:fatigue                 rdf:type owl:Class ; rdfs:subClassOf hf:personalFactor .
+hf:dirtyDozenEvent         rdf:type owl:Class ; rdfs:subClassOf hf:event .
 hf:organizationalRootEvent rdf:type owl:Class ; rdfs:subClassOf hf:event .
 
-hf:causedBY rdf:type owl:ObjectProperty , owl:TransitiveProperty ;
+hf:lackOfTraining rdf:type owl:Class ;
+    rdfs:subClassOf hf:latentError .
+
+hf:trainingRelatedEvent rdf:type owl:Class ;
+    owl:equivalentClass [
+        rdf:type owl:Class ;
+        owl:intersectionOf (
+            hf:event
+            [ rdf:type owl:Restriction ;
+              owl:onProperty hf:causedBy ;
+              owl:someValuesFrom hf:lackOfTraining ]
+        )
+    ] .
+
+hf:causedBy rdf:type owl:ObjectProperty , owl:TransitiveProperty ;
     owl:inverseOf hf:causes .
 
 hf:causes rdf:type owl:ObjectProperty , owl:TransitiveProperty .
 
 hf:directCause rdf:type owl:ObjectProperty , owl:AsymmetricProperty , owl:IrreflexiveProperty ;
-    rdfs:subPropertyOf hf:causedBY .
+    rdfs:subPropertyOf hf:causedBy .
 
 hf:hasActiveError rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf hf:directCause ;
@@ -43,7 +58,6 @@ hf:hasActiveError rdf:type owl:ObjectProperty ;
 
 
 # Technical Causal & Structural Object Properties
-
 
 tech:hasTechnicalFailure rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf hf:directCause ;
@@ -60,7 +74,7 @@ tech:hasEnvironmentalFactor rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf hf:directCause ;
     rdfs:domain [ rdf:type owl:Class ;
                   owl:unionOf ( hf:event tech:TechnicalFailure hf:activeError ) ] ;
-    rdfs:range hf:ContextualFactor .
+    rdfs:range hf:contextualFactor .
 
 tech:hasOrganisationalCause rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf hf:directCause ;
@@ -81,7 +95,7 @@ tech:inducedByError rdf:type owl:ObjectProperty ;
     rdfs:domain tech:TechnicalFailure ;
     rdfs:range hf:error .
 
-# System mapping (simple property -> safe for cardinality restrictions)
+# System mapping (simple property so that ti is safe for cardinality restrictions)
 tech:affectsSystem rdf:type owl:ObjectProperty ;
     rdfs:domain [ rdf:type owl:Class ;
                   owl:unionOf ( tech:TechnicalFailure tech:LatentTechnicalCondition ) ] ;
@@ -118,13 +132,8 @@ tech:hasOccurrenceType rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
     rdfs:domain hf:event ;
     rdfs:range tech:OccurrenceType .
 
-tech:hasCICTTCategory rdf:type owl:ObjectProperty ;
-    rdfs:domain hf:event ;
-    rdfs:range tech:CICTTCategory .
-
 
 # Value Partitions (Nominals / Enumerations)
-
 
 tech:DamageLevel rdf:type owl:Class ;
     owl:equivalentClass [
@@ -146,18 +155,8 @@ tech:OccurrenceType rdf:type owl:Class ;
 tech:Accident rdf:type owl:NamedIndividual , tech:OccurrenceType .
 tech:Incident rdf:type owl:NamedIndividual , tech:OccurrenceType .
 
-tech:CICTTCategory rdf:type owl:Class .
-tech:SCF-PP rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "System/Component Failure (Powerplant)"@en .
-tech:SCF-NP rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "System/Component Failure (Non-Powerplant)"@en .
-tech:BIRD   rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "Birdstrike"@en .
-tech:FUEL   rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "Fuel Related"@en .
-tech:ARC    rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "Abnormal Runway Contact"@en .
-tech:LOC-I  rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "Loss of Control - Inflight"@en .
-tech:TURB   rdf:type owl:Class ; rdfs:subClassOf tech:CICTTCategory ; skos:altLabel "Turbulence Encounter"@en .
 
-
-# Aircraft Systems & Components(fit to NTSB Reports)
-
+# Aircraft Systems & Components (fit to NTSB Reports & El Al 1862)
 
 tech:AircraftSystemOrComponent rdf:type owl:Class .
 tech:AircraftSystem            rdf:type owl:Class ; rdfs:subClassOf tech:AircraftSystemOrComponent .
@@ -175,6 +174,7 @@ tech:FuelAndLubricationSystem rdf:type owl:Class ; rdfs:subClassOf tech:Aircraft
 tech:TurbineEngine       rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent .
 tech:ReciprocatingEngine rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent .
 tech:FanBlade            rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent .
+tech:EnginePylon         rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent ; skos:altLabel "Engine mount"@en .
 tech:Carburetor          rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent .
 tech:CarburetorHeatValve rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent .
 tech:LubricationSystem   rdf:type owl:Class ; rdfs:subClassOf tech:AircraftComponent .
@@ -186,7 +186,6 @@ tech:EngineNacelle       rdf:type owl:Class ; rdfs:subClassOf tech:AircraftCompo
 
 
 # Failure Modes (NTSB/ADREP modifiers)
-
 
 tech:FailureMode rdf:type owl:Class .
 
@@ -201,7 +200,6 @@ tech:Asymmetric           rdf:type owl:Class ; rdfs:subClassOf tech:FailureMode 
 
 # Technical Failures, Latent Conditions, Context & Org Causes
 
-
 tech:TechnicalFailure rdf:type owl:Class .
 
 tech:PowerplantMalfunction rdf:type owl:Class ; rdfs:subClassOf tech:TechnicalFailure .
@@ -214,26 +212,25 @@ tech:SystemNonOperation    rdf:type owl:Class ; rdfs:subClassOf tech:TechnicalFa
 
 tech:LatentTechnicalCondition rdf:type owl:Class .
 
-tech:FatigueCrack             rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
-tech:LubricationBreakdown     rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
+tech:FatigueCrack              rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
+tech:LubricationBreakdown      rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
 tech:DesignOrCertificationFlaw rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
-tech:LackOfDefences           rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
+tech:LackOfDefences            rdf:type owl:Class ; rdfs:subClassOf tech:LatentTechnicalCondition .
 
-# Environmental / External Technical Factors (aligned under hf:ContextualFactor)
-tech:EnvironmentalTechnicalFactor rdf:type owl:Class ; rdfs:subClassOf hf:ContextualFactor .
+# Environmental / External Technical Factors (aligned under hf:contextualFactor)
+tech:EnvironmentalTechnicalFactor rdf:type owl:Class ; rdfs:subClassOf hf:contextualFactor .
 tech:BirdStrike                   rdf:type owl:Class ; rdfs:subClassOf tech:EnvironmentalTechnicalFactor .
 tech:IcingCondition               rdf:type owl:Class ; rdfs:subClassOf tech:EnvironmentalTechnicalFactor .
 tech:ConvectiveTurbulence         rdf:type owl:Class ; rdfs:subClassOf tech:EnvironmentalTechnicalFactor .
 tech:LowVisibilityFog             rdf:type owl:Class ; rdfs:subClassOf tech:EnvironmentalTechnicalFactor .
 
 # Technical Organisational Processes (aligned under hf:organizationalProcess)
-tech:InadequateMaintenanceSchedule rdf:type owl:Class ; rdfs:subClassOf hf:organizationalProcess .
+tech:InadequateMaintenanceSchedule   rdf:type owl:Class ; rdfs:subClassOf hf:organizationalProcess .
 tech:InadequateDesignOrCertification rdf:type owl:Class ; rdfs:subClassOf hf:organizationalProcess .
-tech:InadequateOperationalGuidance rdf:type owl:Class ; rdfs:subClassOf hf:organizationalProcess .
+tech:InadequateOperationalGuidance   rdf:type owl:Class ; rdfs:subClassOf hf:organizationalProcess .
 
 
 # Complex Defined Classes
-
 
 # 1. TechnicalPathEvent
 tech:TechnicalPathEvent rdf:type owl:Class ;
@@ -247,11 +244,11 @@ tech:TechnicalPathEvent rdf:type owl:Class ;
         )
     ] .
 
-# 2. MixedEvent (bridge bewteen HF and Tech)
+# 2. MixedEvent (bridge between hf and tf)
 tech:MixedEvent rdf:type owl:Class ;
     owl:equivalentClass [
         rdf:type owl:Class ;
-        owl:intersectionOf ( hf:humanevent tech:TechnicalPathEvent )
+        owl:intersectionOf ( hf:humanEvent tech:TechnicalPathEvent )
     ] .
 
 # 3. PowerplantFailure (Inferred from affected system)
@@ -294,7 +291,7 @@ tech:FatigueRelatedEvent rdf:type owl:Class ;
         owl:intersectionOf (
             hf:event
             [ rdf:type owl:Restriction ;
-              owl:onProperty hf:causedBY ;
+              owl:onProperty hf:causedBy ;
               owl:someValuesFrom [
                   rdf:type owl:Class ;
                   owl:unionOf (
@@ -320,7 +317,7 @@ tech:OrganisationallyRootedTechnicalEvent rdf:type owl:Class ;
                   owl:intersectionOf (
                       tech:TechnicalFailure
                       [ rdf:type owl:Restriction ;
-                        owl:onProperty hf:causedBY ;
+                        owl:onProperty hf:causedBy ;
                         owl:someValuesFrom hf:organizationalProcess ]
                   )
               ] ]
@@ -340,7 +337,7 @@ tech:EnvironmentallyTriggeredTechnicalEvent rdf:type owl:Class ;
                   owl:intersectionOf (
                       tech:TechnicalFailure
                       [ rdf:type owl:Restriction ;
-                        owl:onProperty hf:causedBY ;
+                        owl:onProperty hf:causedBy ;
                         owl:someValuesFrom tech:EnvironmentalTechnicalFactor ]
                   )
               ] ]
@@ -370,7 +367,6 @@ tech:HumanTechnicalInterfaceEvent rdf:type owl:Class ;
 
 # Disjointness Axioms
 
-
 [] rdf:type owl:AllDisjointClasses ;
    owl:members (
        hf:event
@@ -381,7 +377,6 @@ tech:HumanTechnicalInterfaceEvent rdf:type owl:Class ;
        hf:organizationalProcess
        tech:AircraftSystemOrComponent
        tech:FailureMode
-       tech:CICTTCategory
        tech:DamageLevel
        tech:OccurrenceType
    ) .
@@ -404,7 +399,6 @@ tech:HumanTechnicalInterfaceEvent rdf:type owl:Class ;
 
 
 # ABox Examples: Instantiating 3 NTSB reports
-
 
 # Case 1: ENG09IA002 (Delta 55, B777 Fan Blade Fracture)
 tech:event_ENG09IA002 rdf:type hf:event ;
