@@ -1,0 +1,1085 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/aviation_ontology#"
+     xml:base="http://www.semanticweb.org/aviation_ontology"
+     xmlns:hf="http://www.semanticweb.org/hf_ontology#"
+     xmlns:tech="http://www.semanticweb.org/tech_ontology#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+
+    <owl:Ontology rdf:about="http://www.semanticweb.org/aviation_ontology">
+        <rdfs:label xml:lang="en">Merged Aviation Accident Causation Ontology (HF + Technical)</rdfs:label>
+        <rdfs:comment xml:lang="en">Unified OWL 2 DL ontology merging hf_ontology and tech_ontology based on ISAAC and ADREP.</rdfs:comment>
+        <owl:versionInfo>1.0.0</owl:versionInfo>
+    </owl:Ontology>
+
+
+    <!-- Annotation Properties -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+
+
+    <!-- Object Properties (Shared Causal Backbone + Technical) -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hf_ontology#causedBy">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/hf_ontology#causes"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#hasActiveError"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#directCause"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hf_ontology#causes">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hf_ontology#directCause">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/hf_ontology#hasActiveError">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasTechnicalFailure">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasLatentCondition">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#activeError"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasEnvironmentalFactor">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#activeError"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasOrganisationalCause">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#triggersError">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#causes"/>
+        <rdfs:comment xml:lang="en">Forward causation: a technical failure triggers or induces an active human error.</rdfs:comment>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#inducedByError">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+        <rdfs:comment xml:lang="en">Backward causation: a technical failure or non-operation is induced by a human error.</rdfs:comment>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#affectsSystem">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#involvesAffectedSystem">
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#hasTechnicalFailure"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#affectsSystem"/>
+        </owl:propertyChainAxiom>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasComponent">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/tech_ontology#isComponentOf"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#isComponentOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#directComponent">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/tech_ontology#hasComponent"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasFailureMode">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasDamageLevel">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#DamageLevel"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tech_ontology#hasOccurrenceType">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tech_ontology#OccurrenceType"/>
+    </owl:ObjectProperty>
+
+
+    <!-- Human Factors Classes (hf_ontology + CQ3 extensions) -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#event">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#error"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#factor"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#hasActiveError"/>
+                <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#factor">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#personalFactor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#factor"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#contextualFactor">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#factor"/>
+                    <owl:Class>
+                        <owl:complementOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#factor"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+
+    <!-- Dirty Dozen Personal Factors -->
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#complacency">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#distraction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#fatigue">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfAssertiveness">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfAwareness">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfKnowledge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#stress">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#personalFactor"/>
+    </owl:Class>
+
+    <!-- Dirty Dozen Contextual Factors -->
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#inadequateNorms">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfCommunication">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfParts">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfTeamwork">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#pressure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#dirtyDozenFactor">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#complacency"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#distraction"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#fatigue"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#inadequateNorms"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lackOfAssertiveness"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lackOfAwareness"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lackOfCommunication"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lackOfKnowledge"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lackOfParts"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lackOfTeamwork"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#pressure"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#stress"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <!-- Errors -->
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#error">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lapse"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#mistake"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#slip"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#violation"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lapse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#mistake">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hf_ontology#violation"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#slip">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#violation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#activeError">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#latentError">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#error"/>
+                    <owl:Class>
+                        <owl:complementOf rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#lackOfTraining">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#latentError"/>
+    </owl:Class>
+
+    <!-- HF Defined Classes -->
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#unintendedError">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#error"/>
+                    <owl:Class>
+                        <owl:complementOf rdf:resource="http://www.semanticweb.org/hf_ontology#violation"/>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#multiFactorError">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#activeError"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#directCause"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/hf_ontology#factor"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#humanEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#hasActiveError"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#dirtyDozenEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#dirtyDozenFactor"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#organizationalRootEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/hf_ontology#trainingRelatedEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#lackOfTraining"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+
+    <!-- Technical Factors Classes (tech_ontology) -->
+
+    <!-- Value Partitions -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#DamageLevel">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#NoDamage"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#MinorDamage"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#SubstantialDamage"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#Destroyed"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#NoDamage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#DamageLevel"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#MinorDamage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#DamageLevel"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#SubstantialDamage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#DamageLevel"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#Destroyed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#DamageLevel"/>
+    </owl:NamedIndividual>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#OccurrenceType">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#Accident"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#Incident"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#Accident">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#OccurrenceType"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#Incident">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#OccurrenceType"/>
+    </owl:NamedIndividual>
+
+    <!-- Aircraft Systems & Components -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#AircraftSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#AircraftComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#PowerplantSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystem"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FlightControlSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystem"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#LandingGearSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystem"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#AirframeStructure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystem"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#IceProtectionSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystem"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FuelAndLubricationSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystem"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#TurbineEngine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#ReciprocatingEngine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FanBlade">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#EnginePylon">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+        <skos:altLabel xml:lang="en">Engine mount</skos:altLabel>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#Carburetor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#CarburetorHeatValve">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#LubricationSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FlapSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#MainLandingGear">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FuselageStructure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#WingStructure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#EngineNacelle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftComponent"/>
+    </owl:Class>
+
+    <!-- Failure Modes -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FatigueWearCorrosion">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+        <skos:altLabel xml:lang="en">Fatigue/wear/corrosion</skos:altLabel>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#Fractured">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#Separated">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+        <skos:altLabel xml:lang="en">Detached</skos:altLabel>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#NotUsedOrOperated">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+        <skos:altLabel xml:lang="en">Not used/operated</skos:altLabel>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#Degraded">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#Malfunctioning">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#Asymmetric">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+    </owl:Class>
+
+    <!-- Technical Failures -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#PowerplantMalfunction">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FanBladeFracture">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#PowerplantMalfunction"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#ThrustLoss">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#PowerplantMalfunction"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#StructuralFailure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FlightControlAnomaly">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#SystemNonOperation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+        <rdfs:comment xml:lang="en">A functional system was not operated or configured when required (e.g., carb heat off, gear not lowered).</rdfs:comment>
+    </owl:Class>
+
+    <!-- Latent Technical Conditions -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FatigueCrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#LubricationBreakdown">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#DesignOrCertificationFlaw">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#LackOfDefences">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+    </owl:Class>
+
+    <!-- Environmental Factors & Organisational Processes -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#EnvironmentalTechnicalFactor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#BirdStrike">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#EnvironmentalTechnicalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#IcingCondition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#EnvironmentalTechnicalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#ConvectiveTurbulence">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#EnvironmentalTechnicalFactor"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#LowVisibilityFog">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tech_ontology#EnvironmentalTechnicalFactor"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#InadequateMaintenanceSchedule">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#InadequateDesignOrCertification">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#InadequateOperationalGuidance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+    </owl:Class>
+
+    <!-- Technical Defined Classes -->
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalPathEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#hasTechnicalFailure"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#MixedEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#humanEvent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalPathEvent"/>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#PowerplantFailure">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#affectsSystem"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#PowerplantSystem"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#isComponentOf"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/tech_ontology#PowerplantSystem"/>
+                                    </owl:Restriction>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#MultiSystemFailure">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#affectsSystem"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#FatigueRelatedEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#FatigueCrack"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#hasFailureMode"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/tech_ontology#FatigueWearCorrosion"/>
+                                    </owl:Restriction>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#OrganisationallyRootedTechnicalEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#hasTechnicalFailure"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#EnvironmentallyTriggeredTechnicalEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#hasTechnicalFailure"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/hf_ontology#causedBy"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/tech_ontology#EnvironmentalTechnicalFactor"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tech_ontology#HumanTechnicalInterfaceEvent">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#hasTechnicalFailure"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#SystemNonOperation"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/tech_ontology#inducedByError"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/hf_ontology#error"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+
+    <!-- General Disjointness & Distinctness Axioms -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#event"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#TechnicalFailure"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LatentTechnicalCondition"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#error"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#factor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#AircraftSystemOrComponent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#FailureMode"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#DamageLevel"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#OccurrenceType"/>
+        </owl:members>
+    </rdf:Description>
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#lapse"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#mistake"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#slip"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/hf_ontology#violation"/>
+        </owl:members>
+    </rdf:Description>
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#PowerplantSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#FlightControlSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#LandingGearSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#AirframeStructure"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#IceProtectionSystem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#FuelAndLubricationSystem"/>
+        </owl:members>
+    </rdf:Description>
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#NoDamage"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#MinorDamage"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#SubstantialDamage"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#Destroyed"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#Accident"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#Incident"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+
+
+    <!-- ABox: Human Factors Test & El Al 1862 (from hf_ontology.rdf) -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ev1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <hf:hasActiveError rdf:resource="http://www.semanticweb.org/hf_ontology#ae1"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ae1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#f1"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#f1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#fatigue"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ev3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <hf:hasActiveError rdf:resource="http://www.semanticweb.org/hf_ontology#ae3a"/>
+        <hf:hasActiveError rdf:resource="http://www.semanticweb.org/hf_ontology#ae3b"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ae3a">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#slip"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#lk3"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#pr3"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#lc3"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#lk3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#lackOfKnowledge"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#pr3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#pressure"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#lc3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ae3b">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#mistake"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#la3"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#cv3"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#la3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#lackOfAwareness"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#cv3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ev4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <hf:hasActiveError rdf:resource="http://www.semanticweb.org/hf_ontology#ae4"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#ae4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#mistake"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#la4"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#pr4"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#cw4"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#le4"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#la4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#lackOfAwareness"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#pr4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#pressure"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#cw4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#contextualFactor"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#le4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#latentError"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#mistake"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/hf_ontology#op4"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/hf_ontology#op4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#organizationalProcess"/>
+    </owl:NamedIndividual>
+
+
+    <!-- ABox: NTSB Cases (from tech_ontology.ttl) -->
+
+    <!-- Case 1: ENG09IA002 (Delta 55, B777 Fan Blade Fracture) -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#event_ENG09IA002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <tech:hasOccurrenceType rdf:resource="http://www.semanticweb.org/tech_ontology#Incident"/>
+        <tech:hasDamageLevel rdf:resource="http://www.semanticweb.org/tech_ontology#MinorDamage"/>
+        <tech:hasTechnicalFailure rdf:resource="http://www.semanticweb.org/tech_ontology#fail_ENG09IA002_bladeFracture"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#fail_ENG09IA002_bladeFracture">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FanBladeFracture"/>
+        <tech:affectsSystem rdf:resource="http://www.semanticweb.org/tech_ontology#comp_Trent895_fanBlade"/>
+        <tech:hasFailureMode rdf:resource="http://www.semanticweb.org/tech_ontology#mode_ENG09IA002_fatigue"/>
+        <tech:hasLatentCondition rdf:resource="http://www.semanticweb.org/tech_ontology#latent_ENG09IA002_crack"/>
+        <tech:hasLatentCondition rdf:resource="http://www.semanticweb.org/tech_ontology#latent_ENG09IA002_lubeBreakdown"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#sys_B777_powerplant">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#PowerplantSystem"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#comp_Trent895_fanBlade">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FanBlade"/>
+        <tech:isComponentOf rdf:resource="http://www.semanticweb.org/tech_ontology#sys_B777_powerplant"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#mode_ENG09IA002_fatigue">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FatigueWearCorrosion"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#latent_ENG09IA002_crack">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FatigueCrack"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#latent_ENG09IA002_lubeBreakdown">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#LubricationBreakdown"/>
+        <tech:hasOrganisationalCause rdf:resource="http://www.semanticweb.org/tech_ontology#org_ENG09IA002_lubeSchedule"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#org_ENG09IA002_lubeSchedule">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#InadequateMaintenanceSchedule"/>
+    </owl:NamedIndividual>
+
+    <!-- Case 2: DCA09MA026 (US Airways 1549, A320 Birdstrike & Ditching) -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#event_DCA09MA026">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <tech:hasOccurrenceType rdf:resource="http://www.semanticweb.org/tech_ontology#Accident"/>
+        <tech:hasDamageLevel rdf:resource="http://www.semanticweb.org/tech_ontology#SubstantialDamage"/>
+        <tech:hasTechnicalFailure rdf:resource="http://www.semanticweb.org/tech_ontology#fail_DCA09MA026_dualThrustLoss"/>
+        <tech:hasTechnicalFailure rdf:resource="http://www.semanticweb.org/tech_ontology#fail_DCA09MA026_fuselageDamage"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#fail_DCA09MA026_dualThrustLoss">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#ThrustLoss"/>
+        <tech:affectsSystem rdf:resource="http://www.semanticweb.org/tech_ontology#comp_A320_eng1"/>
+        <tech:affectsSystem rdf:resource="http://www.semanticweb.org/tech_ontology#comp_A320_eng2"/>
+        <tech:hasEnvironmentalFactor rdf:resource="http://www.semanticweb.org/tech_ontology#env_DCA09MA026_birdstrike"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#comp_A320_eng1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#TurbineEngine"/>
+        <tech:isComponentOf rdf:resource="http://www.semanticweb.org/tech_ontology#sys_A320_powerplant"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#comp_A320_eng2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#TurbineEngine"/>
+        <tech:isComponentOf rdf:resource="http://www.semanticweb.org/tech_ontology#sys_A320_powerplant"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#sys_A320_powerplant">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#PowerplantSystem"/>
+    </owl:NamedIndividual>
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#comp_A320_eng1"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/tech_ontology#comp_A320_eng2"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#env_DCA09MA026_birdstrike">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#BirdStrike"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#fail_DCA09MA026_fuselageDamage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#StructuralFailure"/>
+        <tech:affectsSystem rdf:resource="http://www.semanticweb.org/tech_ontology#comp_A320_fuselage"/>
+        <tech:hasOrganisationalCause rdf:resource="http://www.semanticweb.org/tech_ontology#org_DCA09MA026_faaCert"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#comp_A320_fuselage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FuselageStructure"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#org_DCA09MA026_faaCert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#InadequateDesignOrCertification"/>
+    </owl:NamedIndividual>
+
+    <!-- Case 3: CEN09MA142 (Empire 8284, ATR 42 Icing + Flap Anomaly + Crew Error) -->
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#event_CEN09MA142">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#event"/>
+        <tech:hasOccurrenceType rdf:resource="http://www.semanticweb.org/tech_ontology#Accident"/>
+        <tech:hasDamageLevel rdf:resource="http://www.semanticweb.org/tech_ontology#SubstantialDamage"/>
+        <tech:hasTechnicalFailure rdf:resource="http://www.semanticweb.org/tech_ontology#fail_CEN09MA142_flapAnomaly"/>
+        <hf:hasActiveError rdf:resource="http://www.semanticweb.org/tech_ontology#err_CEN09MA142_sopFailure"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#fail_CEN09MA142_flapAnomaly">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FlightControlAnomaly"/>
+        <tech:affectsSystem rdf:resource="http://www.semanticweb.org/tech_ontology#comp_ATR42_flaps"/>
+        <tech:hasEnvironmentalFactor rdf:resource="http://www.semanticweb.org/tech_ontology#env_CEN09MA142_icing"/>
+        <tech:triggersError rdf:resource="http://www.semanticweb.org/tech_ontology#err_CEN09MA142_sopFailure"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#comp_ATR42_flaps">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#FlapSystem"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#env_CEN09MA142_icing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tech_ontology#IcingCondition"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#err_CEN09MA142_sopFailure">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#activeError"/>
+        <hf:directCause rdf:resource="http://www.semanticweb.org/tech_ontology#fac_CEN09MA142_fatigue"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tech_ontology#fac_CEN09MA142_fatigue">
+        <rdf:type rdf:resource="http://www.semanticweb.org/hf_ontology#fatigue"/>
+    </owl:NamedIndividual>
+
+</rdf:RDF>
