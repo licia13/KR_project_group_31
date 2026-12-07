@@ -1,0 +1,1612 @@
+f73185_1_3,Support/oversight/monitoring
+f73185_1_2,Development
+f73185_1_1,Aircraft power plant
+f73240_1_3,Aircraft oper/perf/capability
+f73240_1_4,Aircraft oper/perf/capability
+f73240_1_6,Aircraft systems
+f73240_1_8,Aircraft systems
+f73240_1_9,Operating environment
+f73240_1_10,Aircraft structures
+f73240_1_5,Task environment
+f73240_1_2,Development
+f73240_1_11,Task performance
+f73240_1_7,Management
+f73240_1_1,Physical environment
+f73279_1_1,Task performance
+f73279_1_2,Aircraft oper/perf/capability
+f73279_1_4,Action/decision
+f73279_1_9,Management
+f73279_1_10,Operating environment
+f73279_1_6,Physical
+f73279_1_7,Physical
+f73279_1_5,Action/decision
+f73279_1_3,Conditions/weather/phenomena
+f73279_1_8,Task performance
+f73351_1_1,Aircraft systems
+f73351_1_15,Conditions/weather/phenomena
+f73351_1_7,Conditions/weather/phenomena
+f73351_1_5,Task performance
+f73351_1_3,Psychological
+f73351_1_4,Task performance
+f73351_1_11,Support/oversight/monitoring
+f73351_1_12,Support/oversight/monitoring
+f73351_1_13,Support/oversight/monitoring
+f73351_1_14,Support/oversight/monitoring
+f73351_1_9,Physical
+f73351_1_8,Aircraft systems
+f73351_1_6,Management
+f73351_1_2,Action/decision
+f73377_1_2,Physical environment
+f73377_1_3,Conditions/weather/phenomena
+f73377_1_1,Psychological
+f73390_1_1,Task performance
+f73390_1_3,Psychological
+f73390_1_2,Task performance
+f73421_1_1,Aircraft systems
+f73579_1_2,Management
+f73579_1_3,Conditions/weather/phenomena
+f73579_1_1,Action/decision
+f73693_1_3,Conditions/weather/phenomena
+f73693_1_1,Conditions/weather/phenomena
+f73693_1_2,Task performance
+f73707_1_1,Aircraft handling/service
+f73707_1_3,Physical environment
+f73707_1_2,Psychological
+f73775_1_1,Aircraft oper/perf/capability
+f73775_1_3,Aircraft power plant
+f73775_1_4,Task performance
+f73775_1_5,Conditions/weather/phenomena
+f73775_1_2,Task performance
+f73789_1_2,Physical
+f73789_1_1,Action/decision
+f73789_1_3,Physical
+f73789_1_4,Support/oversight/monitoring
+f73830_1_4,Aircraft systems
+f73830_1_2,Action/decision
+f73830_1_3,Aircraft systems
+f73830_1_1,Aircraft oper/perf/capability
+f73886_1_1,Psychological
+f73886_1_2,Aircraft handling/service
+f73916_1_1,Conditions/weather/phenomena
+f73960_1_1,Task performance
+f73960_2_1,Task performance
+f74001_1_1,Aircraft power plant
+f74022_1_2,Fluids/misc hardware
+f74022_1_1,Aircraft systems
+f74026_1_1,Action/decision
+f74026_2_1,Action/decision
+f74081_1_1,Task environment
+f74081_1_3,Task performance
+f74081_1_2,Psychological
+f74081_1_4,Task performance
+f74250_1_1,Conditions/weather/phenomena
+f74250_1_2,Task performance
+f74266_1_1,Aircraft structures
+f74266_1_2,Aircraft structures
+f74357_1_1,Conditions/weather/phenomena
+f74362_1_1,Conditions/weather/phenomena
+f74362_1_2,Conditions/weather/phenomena
+f74362_1_3,Task performance
+f74388_1_1,Conditions/weather/phenomena
+f74404_1_1,Aircraft systems
+f74404_1_2,Aircraft systems
+f74404_1_3,Aircraft systems
+f74453_1_1,Conditions/weather/phenomena
+f74461_1_1,Conditions/weather/phenomena
+f74462_1_1,Action/decision
+f74462_1_2,Experience/knowledge
+f74462_2_1,Action/decision
+f74462_2_2,Experience/knowledge
+f74483_1_1,Conditions/weather/phenomena
+f74617_1_2,Conditions/weather/phenomena
+f74617_1_4,Task performance
+f74617_1_6,Task performance
+f74617_1_7,Task performance
+f74617_1_1,Conditions/weather/phenomena
+f74617_1_5,Task performance
+f74617_1_3,Task performance
+f74683_1_1,Aircraft systems
+f74697_1_1,Aircraft systems
+f74701_1_2,Aircraft power plant
+f74701_1_1,Support/oversight/monitoring
+f74770_1_1,Aircraft systems
+f74770_1_2,Aircraft systems
+f74777_1_1,Not determined
+f74805_1_1,Physical
+f74928_1_2,Action/decision
+f74928_1_5,Operating environment
+f74928_1_6,Operating environment
+f74928_1_3,Operating environment
+f74928_1_9,Operating environment
+f74928_1_1,Action/decision
+f74928_1_4,Operating environment
+f74928_1_7,Physical
+f74928_1_8,Physical
+f74929_1_1,Conditions/weather/phenomena
+f74940_1_1,Psychological
+f74940_1_2,Psychological
+f74940_1_5,Operating environment
+f74973_1_1,Conditions/weather/phenomena
+f74981_1_4,Support/oversight/monitoring
+f74981_1_2,Action/decision
+f74981_1_1,Task performance
+f74981_1_3,Action/decision
+f74981_1_5,Support/oversight/monitoring
+f74997_1_1,Physical environment
+f75064_1_1,Physical environment
+f75093_1_1,Conditions/weather/phenomena
+f75163_1_2,Conditions/weather/phenomena
+f75163_1_1,Action/decision
+f75179_1_1,Task performance
+f75179_1_2,Action/decision
+f75196_1_1,Miscellaneous
+f75207_1_5,Action/decision
+f75207_1_3,Aircraft structures
+f75207_1_4,Aircraft structures
+f75207_1_2,Aircraft structures
+f75207_1_1,Aircraft structures
+f75258_1_2,Development
+f75258_1_1,Aircraft systems
+f75258_1_4,Aircraft systems
+f75258_1_3,Aircraft systems
+f75267_1_1,Aircraft power plant
+f75267_1_2,Aircraft power plant
+f75293_1_3,Task performance
+f75293_1_2,Task performance
+f75293_1_1,Aircraft systems
+f75293_1_4,Task performance
+f75365_1_3,Operating environment
+f75365_1_2,Task performance
+f75365_1_1,Aircraft oper/perf/capability
+f75370_1_1,Psychological
+f75370_1_2,Psychological
+f75388_1_3,Aircraft systems
+f75388_1_2,Aircraft systems
+f75388_1_1,Aircraft systems
+f75393_1_1,Conditions/weather/phenomena
+f75481_1_1,Conditions/weather/phenomena
+f75490_1_1,Conditions/weather/phenomena
+f75490_1_2,Aircraft systems
+f75490_1_3,Aircraft systems
+f75525_1_1,Action/decision
+f75525_2_1,Action/decision
+f75585_1_2,Action/decision
+f75585_1_3,Experience/knowledge
+f75585_1_1,Task performance
+f75585_1_4,Support/oversight/monitoring
+f75585_2_1,Action/decision
+f75585_2_2,Experience/knowledge
+f75585_2_4,Support/oversight/monitoring
+f75585_2_3,Task performance
+f75605_1_1,Management
+f75605_1_2,Action/decision
+f75605_2_1,Management
+f75605_2_2,Action/decision
+f75649_1_1,Conditions/weather/phenomena
+f75710_1_1,Action/decision
+f75710_1_3,Physical environment
+f75710_1_2,Task performance
+f75802_1_2,Action/decision
+f75802_1_1,Action/decision
+f75802_2_2,Action/decision
+f75802_2_1,Action/decision
+f75830_1_1,Conditions/weather/phenomena
+f75831_1_1,Aircraft systems
+f75831_1_2,Conditions/weather/phenomena
+f75832_1_1,Miscellaneous
+f75905_1_2,Aircraft structures
+f75905_1_1,Aircraft structures
+f75909_1_1,Experience/knowledge
+f75909_2_1,Experience/knowledge
+f75952_1_1,Conditions/weather/phenomena
+f75952_1_4,Aircraft systems
+f75952_1_2,Conditions/weather/phenomena
+f75952_1_3,Aircraft oper/perf/capability
+f75964_1_2,Support/oversight/monitoring
+f75964_1_1,Action/decision
+f75964_2_2,Support/oversight/monitoring
+f75964_2_1,Action/decision
+f75990_1_1,Action/decision
+f75990_2_1,Action/decision
+f76023_1_2,Management
+f76023_1_4,Aircraft systems
+f76023_1_1,Aircraft structures
+f76023_1_3,Management
+f76023_1_5,Management
+f76055_1_3,Aircraft structures
+f76055_1_1,Aircraft structures
+f76055_1_2,Aircraft structures
+f76081_1_1,Aircraft systems
+f76081_1_2,Not determined
+f76105_1_1,Action/decision
+f76105_1_4,Task performance
+f76105_1_3,Action/decision
+f76105_1_2,Task performance
+f76105_2_1,Action/decision
+f76105_2_2,Task performance
+f76105_2_3,Task performance
+f76105_2_4,Action/decision
+f76110_1_1,Conditions/weather/phenomena
+f76224_1_1,Psychological
+f76224_1_2,Action/decision
+f76224_2_2,Action/decision
+f76224_2_1,Psychological
+f76340_1_1,Aircraft systems
+f76340_1_2,Not determined
+f76498_1_3,Conditions/weather/phenomena
+f76498_1_2,Task performance
+f76498_1_1,Task performance
+f76628_1_1,Task performance
+f76628_1_2,Operating environment
+f76666_1_1,Conditions/weather/phenomena
+f76699_1_1,Aircraft systems
+f76871_1_1,Task environment
+f76906_1_1,Aircraft oper/perf/capability
+f76925_1_1,Physical environment
+f76925_1_2,Psychological
+f77100_1_1,Task performance
+f77100_1_2,Action/decision
+f77224_1_2,Action/decision
+f77224_1_3,Action/decision
+f77224_1_1,Action/decision
+f77224_2_2,Action/decision
+f77224_2_1,Action/decision
+f77224_2_3,Action/decision
+f77318_1_3,Management
+f77318_1_5,Action/decision
+f77318_1_2,Task performance
+f77318_1_4,Action/decision
+f77318_1_6,Action/decision
+f77318_1_1,Action/decision
+f77318_2_6,Action/decision
+f77318_2_4,Action/decision
+f77318_2_2,Task performance
+f77318_2_1,Action/decision
+f77318_2_5,Management
+f77318_2_3,Action/decision
+f77425_1_1,Aircraft systems
+f77447_1_1,Aircraft systems
+f77501_1_1,Action/decision
+f77615_1_1,Aircraft systems
+f77677_1_2,Development
+f77677_1_1,Aircraft structures
+f77725_1_1,Physical
+f77726_1_3,Physical environment
+f77726_1_2,Task performance
+f77726_1_1,Action/decision
+f77755_1_1,Physical environment
+f77795_1_3,Action/decision
+f77795_1_2,Action/decision
+f77795_1_1,Action/decision
+f77795_2_2,Action/decision
+f77795_2_3,Action/decision
+f77795_2_1,Action/decision
+f77823_1_1,Physical environment
+f77874_1_1,Aircraft systems
+f77874_1_5,Physical environment
+f77874_1_2,Task performance
+f77874_1_4,Management
+f77874_1_3,Management
+f77907_1_1,Conditions/weather/phenomena
+f77931_1_1,Action/decision
+f77934_1_1,Conditions/weather/phenomena
+f77963_1_2,Experience/knowledge
+f77963_1_1,Action/decision
+f77963_2_2,Experience/knowledge
+f77963_2_1,Action/decision
+f77974_1_1,Action/decision
+f77974_2_1,Action/decision
+f78035_1_1,Action/decision
+f78035_2_1,Task performance
+f78072_1_4,Aircraft power plant
+f78072_1_1,Aircraft systems
+f78072_1_2,Psychological
+f78072_1_6,Development
+f78072_1_3,Task performance
+f78072_1_5,Action/decision
+f78108_1_2,Task performance
+f78108_1_1,Aircraft power plant
+f78199_1_3,Action/decision
+f78199_1_2,Task performance
+f78199_1_1,Task performance
+f78285_1_1,Action/decision
+f78285_1_2,Physical environment
+f78289_1_1,Action/decision
+f78311_1_1,Aircraft power plant
+f78390_1_1,Conditions/weather/phenomena
+f78397_1_1,Action/decision
+f78457_1_2,Conditions/weather/phenomena
+f78457_1_1,Conditions/weather/phenomena
+f78572_1_4,Action/decision
+f78572_1_6,Aircraft systems
+f78572_1_3,Aircraft power plant
+f78572_1_2,Aircraft power plant
+f78572_1_1,Aircraft power plant
+f78572_1_5,Aircraft power plant
+f78574_1_1,Not determined
+f78574_1_2,Aircraft oper/perf/capability
+f78652_1_1,Task performance
+f78655_1_2,Physical
+f78655_1_4,Management
+f78655_1_3,Physical
+f78655_1_1,Physical
+f78668_1_2,Task performance
+f78668_1_4,Action/decision
+f78668_1_1,Action/decision
+f78668_1_3,Task performance
+f78703_1_1,Conditions/weather/phenomena
+f78707_1_1,Task performance
+f78712_1_1,Action/decision
+f78712_1_2,Action/decision
+f78712_2_1,Action/decision
+f78712_2_2,Action/decision
+f78737_1_2,Aircraft structures
+f78737_1_1,Experience/knowledge
+f78755_1_1,Aircraft systems
+f78755_1_2,Action/decision
+f78757_1_1,Aircraft systems
+f78757_1_2,Action/decision
+f78757_1_3,Task performance
+f78782_1_2,Action/decision
+f78782_1_4,Conditions/weather/phenomena
+f78782_1_1,Management
+f78782_1_5,Operating environment
+f78782_1_3,Aircraft structures
+f78796_1_1,Aircraft systems
+f78835_1_2,Action/decision
+f78835_1_1,Task environment
+f78835_1_3,Action/decision
+f78835_2_1,Task environment
+f78835_2_2,Action/decision
+f78835_2_3,Action/decision
+f78886_1_1,Conditions/weather/phenomena
+f78892_1_1,Conditions/weather/phenomena
+f78971_1_1,Physical
+f78976_1_2,Action/decision
+f78976_1_1,Task performance
+f78976_1_5,Aircraft systems
+f78976_1_6,Aircraft power plant
+f78976_1_3,Psychological
+f78976_1_7,Action/decision
+f78976_1_4,Task performance
+f79002_1_3,Action/decision
+f79002_1_1,Action/decision
+f79002_1_2,Action/decision
+f79069_1_1,Physical environment
+f79072_1_1,Conditions/weather/phenomena
+f79093_1_1,Action/decision
+f79093_2_1,Action/decision
+f79121_1_4,Aircraft handling/service
+f79121_1_2,Aircraft systems
+f79121_1_3,Aircraft systems
+f79121_1_1,Aircraft systems
+f79125_1_1,Action/decision
+f79125_1_2,Action/decision
+f79125_2_2,Action/decision
+f79125_2_1,Action/decision
+f79212_1_2,Action/decision
+f79212_1_1,Conditions/weather/phenomena
+f79293_1_2,Aircraft systems
+f79293_1_6,Experience/knowledge
+f79293_1_3,Aircraft systems
+f79293_1_1,Aircraft systems
+f79293_1_4,Support/oversight/monitoring
+f79293_1_5,Experience/knowledge
+f79316_1_1,Conditions/weather/phenomena
+f79318_1_3,Aircraft systems
+f79318_1_7,Aircraft systems
+f79318_1_1,Aircraft systems
+f79318_1_6,Aircraft systems
+f79318_1_4,Fluids/misc hardware
+f79318_1_2,Aircraft systems
+f79318_1_5,Fluids/misc hardware
+f80775_1_1,Conditions/weather/phenomena
+f80835_1_3,Development
+f80835_1_2,Aircraft power plant
+f80835_1_1,Aircraft power plant
+f80839_1_1,Aircraft handling/service
+f80858_1_1,Action/decision
+f80858_2_1,Action/decision
+f80911_1_1,Conditions/weather/phenomena
+f80926_1_1,Action/decision
+f80926_1_2,Conditions/weather/phenomena
+f80953_1_1,Task performance
+f81120_1_1,Psychological
+f81120_1_2,Action/decision
+f81120_2_1,Psychological
+f81120_2_2,Action/decision
+f81288_1_1,Conditions/weather/phenomena
+f81417_1_1,Aircraft power plant
+f81436_1_1,Action/decision
+f81436_1_2,Action/decision
+f81436_2_1,Action/decision
+f81436_2_2,Action/decision
+f81641_1_1,Aircraft systems
+f81683_1_2,Experience/knowledge
+f81683_1_3,Task performance
+f81683_1_1,Task performance
+f81764_1_1,Action/decision
+f81764_1_2,Conditions/weather/phenomena
+f81900_1_4,Aircraft power plant
+f81900_1_1,Aircraft power plant
+f81900_1_3,Aircraft power plant
+f81900_1_2,Aircraft power plant
+f81900_1_5,Physical environment
+f81941_1_1,Conditions/weather/phenomena
+f81941_1_2,Physical
+f82022_1_4,Aircraft power plant
+f82022_1_1,Aircraft power plant
+f82022_1_2,Aircraft power plant
+f82022_1_3,Aircraft power plant
+f82098_1_2,Psychological
+f82098_1_1,Aircraft handling/service
+f82120_1_1,Task performance
+f82120_1_2,Conditions/weather/phenomena
+f82141_1_6,Aircraft power plant
+f82141_1_2,Aircraft power plant
+f82141_1_3,Aircraft power plant
+f82141_1_5,Aircraft power plant
+f82141_1_1,Aircraft power plant
+f82141_1_4,Aircraft power plant
+f82185_1_3,Development
+f82185_1_2,Aircraft power plant
+f82185_1_1,Aircraft power plant
+f82185_1_4,Development
+f82185_1_5,Development
+f82465_1_1,Conditions/weather/phenomena
+f82465_1_2,Action/decision
+f82481_1_1,Conditions/weather/phenomena
+f82486_1_3,Task performance
+f82486_1_1,Action/decision
+f82486_1_2,Action/decision
+f82486_2_2,Action/decision
+f82486_2_3,Task performance
+f82486_2_1,Action/decision
+f82515_1_2,Action/decision
+f82515_1_1,Psychological
+f82515_2_1,Psychological
+f82515_2_2,Action/decision
+f82620_1_3,Physical
+f82620_1_2,Physical
+f82620_1_1,Support/oversight/monitoring
+f82696_1_1,Operating environment
+f82696_1_2,Action/decision
+f82832_1_5,Action/decision
+f82832_1_2,Conditions/weather/phenomena
+f82832_1_1,Conditions/weather/phenomena
+f82832_1_4,Action/decision
+f82832_1_3,Action/decision
+f82833_1_1,Action/decision
+f82849_1_1,Aircraft power plant
+f82849_1_2,Management
+f82916_1_3,Task performance
+f82916_1_1,Action/decision
+f82916_1_2,Task performance
+f82938_1_1,Action/decision
+f82938_1_2,Task performance
+f82938_1_3,Aircraft power plant
+f82945_1_3,Aircraft systems
+f82945_1_2,Task performance
+f82945_1_1,Conditions/weather/phenomena
+f82961_1_1,Physical environment
+f82964_1_1,Conditions/weather/phenomena
+f82993_1_1,Physical
+f82993_1_2,Conditions/weather/phenomena
+f83014_1_2,Task performance
+f83014_1_1,Miscellaneous
+f83018_1_1,Conditions/weather/phenomena
+f83099_1_1,Aircraft systems
+f83099_1_2,Management
+f83101_1_2,Management
+f83101_1_1,Aircraft systems
+f83196_1_1,Conditions/weather/phenomena
+f83331_1_3,Development
+f83331_1_2,Support/oversight/monitoring
+f83331_1_1,Task performance
+f83351_1_1,Conditions/weather/phenomena
+f83410_1_1,Conditions/weather/phenomena
+f83518_1_2,Management
+f83518_1_1,Management
+f83603_1_1,Conditions/weather/phenomena
+f83603_1_2,Aircraft systems
+f83603_1_3,Action/decision
+f83603_1_4,Management
+f83801_1_1,Psychological
+f83801_1_2,Action/decision
+f83801_2_2,Action/decision
+f83801_2_1,Psychological
+f83805_1_1,Aircraft systems
+f83805_1_2,Management
+f83891_1_1,Conditions/weather/phenomena
+f83927_1_1,Conditions/weather/phenomena
+f83950_1_2,Conditions/weather/phenomena
+f83950_1_1,Task performance
+f84047_1_3,Aircraft systems
+f84047_1_4,Aircraft handling/service
+f84047_1_2,Aircraft systems
+f84047_1_1,Aircraft systems
+f84369_1_1,Aircraft systems
+f84369_1_2,Task environment
+f84369_1_3,Action/decision
+f84479_1_3,Fluids/misc hardware
+f84479_1_1,Aircraft handling/service
+f84479_1_2,Fluids/misc hardware
+f84541_1_1,Physical environment
+f84594_1_1,Action/decision
+f84594_1_2,Conditions/weather/phenomena
+f84946_1_5,Management
+f84946_1_4,Action/decision
+f84946_1_3,Action/decision
+f84946_1_2,Psychological
+f84946_1_1,Aircraft oper/perf/capability
+f84946_1_6,Support/oversight/monitoring
+f85132_1_1,Conditions/weather/phenomena
+f85253_1_1,Physical environment
+f85360_1_2,Physical
+f85360_1_1,Task environment
+f85533_1_2,Aircraft power plant
+f85533_1_1,Aircraft power plant
+f85913_1_1,Task environment
+f85952_1_1,Development
+f85952_1_2,Task performance
+f86093_1_3,Action/decision
+f86093_1_1,Action/decision
+f86093_1_2,Action/decision
+f86261_1_2,Aircraft handling/service
+f86261_1_1,Conditions/weather/phenomena
+f86268_1_2,Psychological
+f86268_1_1,Action/decision
+f86268_1_3,Action/decision
+f86270_1_1,Conditions/weather/phenomena
+f86270_1_2,Aircraft systems
+f86396_1_1,Aircraft power plant
+f86396_1_2,Development
+f86416_1_1,Action/decision
+f86417_1_1,Physical environment
+f86601_1_2,Action/decision
+f86601_1_1,Aircraft oper/perf/capability
+f86758_1_3,Support/oversight/monitoring
+f86758_1_4,Action/decision
+f86758_1_6,Aircraft systems
+f86758_1_1,Management
+f86758_1_2,Action/decision
+f86758_1_5,Aircraft systems
+f86758_1_7,Aircraft oper/perf/capability
+f86792_1_1,Aircraft handling/service
+f86792_2_2,Action/decision
+f86792_2_1,Aircraft handling/service
+f86861_1_1,Task performance
+f86861_1_2,Psychological
+f86905_1_2,Action/decision
+f86905_1_1,Task performance
+f86932_1_1,Psychological
+f86939_1_1,Aircraft systems
+f86939_1_2,Management
+f87196_1_1,Task performance
+f87472_1_1,Conditions/weather/phenomena
+f87548_1_2,Action/decision
+f87548_1_1,Aircraft oper/perf/capability
+f87548_1_3,Task performance
+f87780_1_12,Support/oversight/monitoring
+f87780_1_11,Support/oversight/monitoring
+f87780_1_9,Task performance
+f87780_1_8,Task performance
+f87780_1_1,Aircraft oper/perf/capability
+f87780_1_4,Task performance
+f87780_1_5,Task performance
+f87780_1_10,Physical
+f87780_1_7,Conditions/weather/phenomena
+f87780_1_13,Aircraft systems
+f87780_1_6,Conditions/weather/phenomena
+f87780_1_3,Aircraft systems
+f87780_1_2,Psychological
+f87932_1_1,Aircraft systems
+f87932_1_2,Not determined
+f88165_1_1,Conditions/weather/phenomena
+f88222_1_1,Aircraft power plant
+f88290_1_3,Action/decision
+f88290_1_2,Task performance
+f88290_1_1,Action/decision
+f88290_1_4,Action/decision
+f88458_1_1,Conditions/weather/phenomena
+f88465_1_1,Action/decision
+f88574_1_1,Aircraft systems
+f88584_1_1,Physical environment
+f88637_1_1,Physical environment
+f88637_1_2,Aircraft structures
+f88637_1_3,Aircraft structures
+f88654_1_1,Action/decision
+f88662_1_1,Aircraft systems
+f88664_1_1,Conditions/weather/phenomena
+f88667_1_1,Action/decision
+f88667_1_4,Action/decision
+f88667_1_5,Operating environment
+f88667_1_2,Task performance
+f88667_1_3,Task performance
+f88755_1_1,Task performance
+f88786_1_8,Aircraft systems
+f88786_1_9,Aircraft systems
+f88786_1_6,Management
+f88786_1_5,Conditions/weather/phenomena
+f88786_1_4,Psychological
+f88794_1_1,Conditions/weather/phenomena
+f88921_1_3,Action/decision
+f88921_1_1,Action/decision
+f88921_1_2,Action/decision
+f88921_1_4,Aircraft systems
+f88944_1_1,Physical environment
+f89111_1_4,Action/decision
+f89111_1_1,Action/decision
+f89111_1_3,Task performance
+f89111_1_2,Action/decision
+f89111_1_5,Operating environment
+f89111_2_3,Task performance
+f89111_2_2,Action/decision
+f89111_2_1,Action/decision
+f89175_1_1,Miscellaneous
+f89211_1_2,Action/decision
+f89211_1_1,Psychological
+f89220_1_3,Action/decision
+f89220_1_5,Management
+f89220_1_1,Task performance
+f89220_1_4,Management
+f89220_1_2,Task performance
+f89300_1_1,Physical environment
+f89346_1_2,Management
+f89346_1_1,Aircraft structures
+f89484_1_1,Aircraft systems
+f89499_1_1,Task performance
+f89499_1_2,Conditions/weather/phenomena
+f89527_1_1,Task performance
+f89657_1_2,Task performance
+f89657_1_7,Fluids/misc hardware
+f89657_1_1,Task performance
+f89657_1_3,Aircraft systems
+f89657_1_6,Aircraft systems
+f89657_1_5,Aircraft systems
+f89657_1_4,Aircraft systems
+f89806_1_1,Action/decision
+f89879_1_1,Task performance
+f89879_1_2,Task performance
+f89880_1_1,Task performance
+f89880_1_2,Physical environment
+f89880_1_3,Physical environment
+f89887_1_1,Physical environment
+f89910_1_1,Action/decision
+f89910_1_2,Development
+f89910_1_3,Management
+f89956_1_1,Conditions/weather/phenomena
+f89973_1_1,Aircraft systems
+f89983_1_1,Aircraft systems
+f90092_1_1,Action/decision
+f90092_1_2,Experience/knowledge
+f90094_1_2,Development
+f90094_1_3,Task performance
+f90094_1_1,Aircraft power plant
+f90120_1_1,Task performance
+f90189_1_1,Action/decision
+f90212_1_1,Action/decision
+f90212_2_1,Action/decision
+f90240_1_2,Aircraft systems
+f90240_1_1,Aircraft systems
+f90269_1_1,Aircraft handling/service
+f90290_1_1,Action/decision
+f90290_1_2,Aircraft handling/service
+f90290_2_1,Action/decision
+f90290_2_2,Aircraft handling/service
+f90413_1_1,Action/decision
+f90413_2_1,Action/decision
+f90493_1_1,Conditions/weather/phenomena
+f90507_1_1,Physical environment
+f90607_1_1,Conditions/weather/phenomena
+f90712_1_1,Aircraft systems
+f90712_1_4,Task performance
+f90743_1_1,Action/decision
+f90743_2_1,Task performance
+f90743_2_2,Action/decision
+f90744_1_1,Conditions/weather/phenomena
+f90773_1_1,Aircraft systems
+f90773_1_2,Aircraft systems
+f90822_1_5,Management
+f90822_1_8,Management
+f90822_1_7,Physical environment
+f90822_1_3,Psychological
+f90822_1_2,Aircraft oper/perf/capability
+f90822_1_6,Task performance
+f90822_1_4,Task performance
+f90822_1_1,Aircraft oper/perf/capability
+f90870_1_1,Aircraft systems
+f91036_1_1,Action/decision
+f91036_2_1,Action/decision
+f91067_1_1,Physical environment
+f91139_1_1,Action/decision
+f91151_1_1,Aircraft structures
+f91151_1_2,Aircraft structures
+f91225_1_2,Task environment
+f91225_1_1,Task performance
+f91225_1_3,Task performance
+f91314_1_2,Experience/knowledge
+f91314_1_1,Aircraft systems
+f91327_1_1,Action/decision
+f91327_1_2,Task performance
+f91327_1_4,Task performance
+f91327_1_3,Task performance
+f91347_1_1,Conditions/weather/phenomena
+f91347_1_2,Conditions/weather/phenomena
+f91477_1_1,Task performance
+f91478_1_1,Physical
+f91577_1_2,Aircraft systems
+f91577_1_1,Miscellaneous
+f91577_1_3,Aircraft oper/perf/capability
+f91711_1_2,Psychological
+f91711_1_1,Psychological
+f91711_1_3,Task performance
+f91711_1_4,Psychological
+f91756_1_2,Task performance
+f91756_1_1,Action/decision
+f91756_1_3,Task performance
+f91770_1_2,Conditions/weather/phenomena
+f91770_1_1,Action/decision
+f91811_1_2,Task performance
+f91811_1_1,Conditions/weather/phenomena
+f91844_1_1,Aircraft handling/service
+f92107_1_1,Conditions/weather/phenomena
+f92117_1_1,Aircraft power plant
+f92218_1_1,Task performance
+f92219_1_1,Action/decision
+f92227_1_1,Conditions/weather/phenomena
+f92257_1_2,Action/decision
+f92257_1_3,Action/decision
+f92257_1_1,Aircraft systems
+f92303_1_1,Conditions/weather/phenomena
+f92360_1_1,Conditions/weather/phenomena
+f92381_1_1,Conditions/weather/phenomena
+f92433_1_1,Conditions/weather/phenomena
+f92458_1_5,Task performance
+f92458_1_3,Physical
+f92458_1_1,Operating environment
+f92458_1_4,Aircraft handling/service
+f92458_1_2,Development
+f92491_1_1,Conditions/weather/phenomena
+f92491_1_2,Action/decision
+f92535_1_1,Conditions/weather/phenomena
+f92563_1_1,Conditions/weather/phenomena
+f92587_1_1,Conditions/weather/phenomena
+f92588_1_1,Conditions/weather/phenomena
+f92634_1_1,Action/decision
+f92634_1_2,Physical environment
+f92646_1_1,Task performance
+f92646_1_2,Task performance
+f92654_1_1,Conditions/weather/phenomena
+f92669_1_4,Task performance
+f92669_1_3,Task performance
+f92669_1_1,Action/decision
+f92669_1_2,Action/decision
+f92723_1_1,Task performance
+f92723_1_2,Conditions/weather/phenomena
+f92740_1_1,Action/decision
+f92740_2_1,Action/decision
+f92752_1_2,Aircraft handling/service
+f92752_1_1,Aircraft structures
+f92765_1_1,Task performance
+f92765_1_2,Action/decision
+f92918_1_2,Task performance
+f92918_1_1,Action/decision
+f92918_1_3,Action/decision
+f93000_1_1,Action/decision
+f93000_1_2,Action/decision
+f93000_2_3,Action/decision
+f93000_2_1,Action/decision
+f93000_2_2,Action/decision
+f93010_1_1,Action/decision
+f93084_1_1,Aircraft handling/service
+f93169_1_1,Conditions/weather/phenomena
+f93343_1_1,Conditions/weather/phenomena
+f93383_1_1,Conditions/weather/phenomena
+f93463_1_1,Task performance
+f93557_1_1,Aircraft power plant
+f93557_1_3,Aircraft power plant
+f93557_1_2,Aircraft power plant
+f93567_1_4,Action/decision
+f93567_1_1,Action/decision
+f93567_1_2,Task performance
+f93567_1_3,Action/decision
+f93662_1_1,Conditions/weather/phenomena
+f93747_1_1,Conditions/weather/phenomena
+f93766_1_1,Aircraft handling/service
+f93767_1_1,Conditions/weather/phenomena
+f93769_1_1,Conditions/weather/phenomena
+f93809_1_1,Action/decision
+f93818_1_1,Conditions/weather/phenomena
+f93864_1_1,Conditions/weather/phenomena
+f93897_1_3,Aircraft structures
+f93897_1_1,Aircraft power plant
+f93897_1_2,Aircraft structures
+f93972_1_1,Conditions/weather/phenomena
+f94087_1_1,Task performance
+f94087_1_3,Aircraft systems
+f94087_1_2,Aircraft systems
+f94180_1_1,Task performance
+f94287_1_3,Conditions/weather/phenomena
+f94287_1_2,Task performance
+f94287_1_1,Action/decision
+f94306_1_1,Aircraft power plant
+f94307_1_2,Task performance
+f94307_1_3,Action/decision
+f94307_1_8,Support/oversight/monitoring
+f94307_1_6,Action/decision
+f94307_1_5,Action/decision
+f94307_1_4,Aircraft oper/perf/capability
+f94307_1_1,Task performance
+f94307_1_7,Action/decision
+f94308_1_1,Aircraft power plant
+f94308_1_5,Task performance
+f94308_1_6,Task performance
+f94308_1_8,Development
+f94308_1_9,Management
+f94308_1_4,Action/decision
+f94308_1_10,Support/oversight/monitoring
+f94308_1_7,Development
+f94308_1_3,Task performance
+f94308_1_2,Aircraft systems
+f94310_1_2,Aircraft systems
+f94310_1_1,Aircraft systems
+f94310_1_3,Management
+f94460_1_1,Aircraft systems
+f94480_1_1,Aircraft power plant
+f94507_1_1,Conditions/weather/phenomena
+f94507_1_2,Conditions/weather/phenomena
+f94512_1_1,Action/decision
+f94512_2_1,Action/decision
+f94641_1_1,Aircraft power plant
+f94720_1_1,Physical environment
+f94745_1_1,Conditions/weather/phenomena
+f94762_1_1,Task performance
+f94762_1_5,Conditions/weather/phenomena
+f94762_1_4,Task performance
+f94762_1_3,Task performance
+f94762_1_2,Action/decision
+f94762_2_1,Action/decision
+f94770_1_1,Task performance
+f94839_1_4,Aircraft systems
+f94839_1_5,Operating environment
+f94839_1_3,Physical environment
+f94839_1_1,Aircraft systems
+f94839_1_2,Conditions/weather/phenomena
+f94878_1_1,Conditions/weather/phenomena
+f94889_1_1,Aircraft power plant
+f94940_1_1,Aircraft systems
+f95020_1_1,Miscellaneous
+f95064_1_1,Conditions/weather/phenomena
+f95132_1_1,Conditions/weather/phenomena
+f95216_1_1,Action/decision
+f95218_1_1,Conditions/weather/phenomena
+f95320_1_1,Aircraft power plant
+f95321_1_2,Aircraft power plant
+f95321_1_1,Aircraft power plant
+f95345_1_1,Aircraft power plant
+f95431_1_5,Action/decision
+f95431_1_1,Task performance
+f95481_1_2,Operating environment
+f95481_1_1,Action/decision
+f95481_2_2,Operating environment
+f95481_2_1,Action/decision
+f95552_1_4,Aircraft power plant
+f95552_1_8,Aircraft power plant
+f95552_1_6,Aircraft structures
+f95552_1_7,Aircraft power plant
+f95632_1_1,Conditions/weather/phenomena
+f95804_1_1,Conditions/weather/phenomena
+f95831_1_1,Action/decision
+f95831_2_1,Action/decision
+f95885_1_1,Conditions/weather/phenomena
+f95957_1_1,Aircraft power plant
+f95980_1_1,Conditions/weather/phenomena
+f96000_1_1,Action/decision
+f96000_2_1,Action/decision
+f96040_1_1,Action/decision
+f96122_1_1,Action/decision
+f96122_2_1,Action/decision
+f96133_1_1,Aircraft handling/service
+f96133_1_2,Support/oversight/monitoring
+f96147_1_1,Task performance
+f96307_1_1,Aircraft handling/service
+f96307_1_3,Fluids/misc hardware
+f96307_1_2,Aircraft power plant
+f96406_1_1,Task performance
+f96406_1_6,Action/decision
+f96406_1_5,Action/decision
+f96406_1_4,Action/decision
+f96468_1_1,Task performance
+f96472_1_1,Action/decision
+f96472_2_1,Action/decision
+f96503_1_1,Task performance
+f96520_1_1,Conditions/weather/phenomena
+f96537_1_1,Aircraft structures
+f96546_1_2,Action/decision
+f96546_1_1,Action/decision
+f96582_1_1,Physical environment
+f96582_1_2,Psychological
+f96614_1_1,Operating environment
+f96614_1_2,Action/decision
+f96738_1_2,Support/oversight/monitoring
+f96738_1_1,Support/oversight/monitoring
+f96802_1_1,Conditions/weather/phenomena
+f97056_1_2,Aircraft structures
+f97056_1_4,Management
+f97056_1_3,Aircraft structures
+f97056_1_1,Aircraft power plant
+f97056_1_5,Action/decision
+f97065_1_4,Task environment
+f97065_1_3,Aircraft power plant
+f97065_1_2,Aircraft power plant
+f97065_1_5,Development
+f97065_1_1,Aircraft power plant
+f97072_1_3,Aircraft systems
+f97072_1_2,Aircraft systems
+f97072_1_1,Aircraft systems
+f97158_1_1,Action/decision
+f97158_2_1,Action/decision
+f97175_1_1,Action/decision
+f97434_1_1,Action/decision
+f97434_1_2,Conditions/weather/phenomena
+f97469_1_1,Task performance
+f97504_1_1,Task performance
+f97653_1_1,Action/decision
+f97877_1_1,Conditions/weather/phenomena
+f97898_1_2,Task performance
+f97980_1_1,Conditions/weather/phenomena
+f98079_1_1,Action/decision
+f98238_1_5,Aircraft oper/perf/capability
+f98238_1_8,Aircraft systems
+f98238_1_4,Action/decision
+f98259_1_1,Task performance
+f98289_1_1,Aircraft power plant
+f98336_1_1,Conditions/weather/phenomena
+f98375_1_1,Miscellaneous
+f98424_1_1,Action/decision
+f98459_1_1,Task performance
+f98460_1_1,Action/decision
+f98494_1_1,Conditions/weather/phenomena
+f98501_1_1,Conditions/weather/phenomena
+f98501_1_2,Conditions/weather/phenomena
+f98501_1_3,Conditions/weather/phenomena
+f98733_1_2,Conditions/weather/phenomena
+f98734_1_1,Task performance
+f98737_1_2,Conditions/weather/phenomena
+f98737_1_4,Action/decision
+f98737_1_5,Task performance
+f98737_1_9,Management
+f98737_1_3,Conditions/weather/phenomena
+f98737_1_7,Experience/knowledge
+f98737_1_6,Support/oversight/monitoring
+f98738_1_3,Conditions/weather/phenomena
+f98739_1_1,Action/decision
+f98874_1_2,Action/decision
+f98874_1_1,Action/decision
+f98914_1_1,Action/decision
+f98914_1_2,Aircraft systems
+f98948_1_1,Conditions/weather/phenomena
+f98963_1_1,Task performance
+f98963_1_2,Physical environment
+f98963_1_4,Aircraft handling/service
+f98982_1_2,Task performance
+f98982_1_1,Conditions/weather/phenomena
+f99006_1_2,Aircraft power plant
+f99006_1_1,Aircraft power plant
+f99013_1_3,Support/oversight/monitoring
+f99013_1_5,Aircraft systems
+f99013_1_15,Task performance
+f99013_1_10,Experience/knowledge
+f99013_1_4,Support/oversight/monitoring
+f99013_1_11,Psychological
+f99013_1_14,Psychological
+f99013_1_17,Aircraft systems
+f99013_1_12,Experience/knowledge
+f99013_1_16,Action/decision
+f99013_1_18,Aircraft systems
+f99013_1_13,Psychological
+f99042_1_1,Conditions/weather/phenomena
+f99050_1_4,Action/decision
+f99050_1_2,Action/decision
+f99050_1_1,Action/decision
+f99050_1_3,Operating environment
+f99050_1_5,Action/decision
+f99052_1_2,Action/decision
+f99058_1_2,Conditions/weather/phenomena
+f99084_1_1,Action/decision
+f99084_2_1,Action/decision
+f99088_1_2,Action/decision
+f99088_2_1,Action/decision
+f99199_1_1,Physical environment
+f99240_1_2,Aircraft oper/perf/capability
+f99240_1_4,Aircraft oper/perf/capability
+f99240_1_3,Aircraft oper/perf/capability
+f99240_1_5,Aircraft oper/perf/capability
+f99240_1_1,Action/decision
+f99249_1_2,Task performance
+f99367_1_5,Management
+f99367_1_4,Physical environment
+f99367_1_1,Experience/knowledge
+f99367_1_11,Action/decision
+f99367_1_9,Aircraft oper/perf/capability
+f99367_1_8,Aircraft oper/perf/capability
+f99367_1_7,Aircraft oper/perf/capability
+f99367_1_6,Psychological
+f99367_1_10,Aircraft oper/perf/capability
+f99367_1_3,Conditions/weather/phenomena
+f99376_1_1,Action/decision
+f99486_1_2,Conditions/weather/phenomena
+f99521_1_1,Task environment
+f99634_1_1,Action/decision
+f99650_1_3,Physical
+f99668_1_1,Action/decision
+f99668_1_3,Task performance
+f99936_1_1,Action/decision
+f99936_1_2,Aircraft handling/service
+f99997_1_2,Conditions/weather/phenomena
+f100018_1_2,Support/oversight/monitoring
+f100018_1_4,Task performance
+f100018_2_2,Support/oversight/monitoring
+f100018_2_3,Task performance
+f100023_1_1,Conditions/weather/phenomena
+f100023_1_2,Action/decision
+f100050_1_3,Aircraft oper/perf/capability
+f100050_1_1,Task performance
+f100050_1_2,Aircraft oper/perf/capability
+f100069_1_2,Conditions/weather/phenomena
+f100174_1_2,Conditions/weather/phenomena
+f100175_1_1,Conditions/weather/phenomena
+f100265_1_1,Conditions/weather/phenomena
+f100437_1_5,Conditions/weather/phenomena
+f100437_1_3,Aircraft oper/perf/capability
+f100437_1_2,Aircraft systems
+f100437_1_1,Task performance
+f100437_1_4,Action/decision
+f100437_1_10,Operating environment
+f100437_1_9,Support/oversight/monitoring
+f100437_1_7,Aircraft systems
+f100437_1_8,Management
+f100437_1_6,Development
+f100507_1_1,Physical environment
+f100540_1_2,Aircraft systems
+f100540_1_6,Action/decision
+f100540_1_5,Action/decision
+f100545_1_1,Conditions/weather/phenomena
+f100545_1_3,Action/decision
+f100545_1_2,Action/decision
+f100698_1_2,Conditions/weather/phenomena
+f100704_1_1,Conditions/weather/phenomena
+f100713_1_1,Conditions/weather/phenomena
+f100734_1_2,Operating environment
+f100783_1_3,Task performance
+f100783_1_1,Aircraft systems
+f100783_1_4,Task performance
+f100783_1_2,Aircraft systems
+f100791_1_1,Task performance
+f100797_1_1,Aircraft structures
+f100859_1_1,Conditions/weather/phenomena
+f100913_1_1,Conditions/weather/phenomena
+f100934_1_3,Physical environment
+f100967_1_1,Aircraft systems
+f101097_1_2,Task performance
+f101318_1_1,Aircraft structures
+f101318_1_2,Aircraft structures
+f101318_1_4,Task performance
+f101318_1_3,Task performance
+f101376_1_3,Action/decision
+f101376_2_2,Action/decision
+f101461_1_1,Conditions/weather/phenomena
+f101598_1_2,Conditions/weather/phenomena
+f101865_1_1,Aircraft systems
+f101965_1_1,Aircraft systems
+f102250_1_3,Conditions/weather/phenomena
+f102250_1_2,Conditions/weather/phenomena
+f102250_1_4,Conditions/weather/phenomena
+f102304_1_1,Action/decision
+f102469_1_1,Conditions/weather/phenomena
+f102620_1_1,Task performance
+f102652_1_2,Development
+f102652_1_1,Aircraft power plant
+f102652_1_3,Aircraft handling/service
+f102652_1_4,Aircraft power plant
+f102768_1_2,Conditions/weather/phenomena
+f102773_1_2,Experience/knowledge
+f102773_1_3,Task performance
+f102835_1_2,Conditions/weather/phenomena
+f102901_1_1,Aircraft systems
+f102901_1_3,Aircraft structures
+f102901_1_4,Task performance
+f103049_1_2,Action/decision
+f103049_1_3,Psychological
+f103049_1_4,Task performance
+f103049_2_4,Task performance
+f103049_2_8,Psychological
+f103049_2_5,Action/decision
+f103049_2_7,Action/decision
+f103134_1_1,Action/decision
+f103134_2_1,Action/decision
+f103164_1_2,Action/decision
+f103275_1_1,Operating environment
+f103275_1_2,Operating environment
+f103275_2_1,Not determined
+f103350_1_1,Conditions/weather/phenomena
+f103407_1_1,Task performance
+f103407_1_9,Action/decision
+f103407_1_8,Aircraft power plant
+f103407_1_4,Task performance
+f103407_1_7,Task performance
+f103407_1_2,Action/decision
+f103420_1_1,Conditions/weather/phenomena
+f103537_1_4,Task performance
+f103537_1_5,Action/decision
+f103537_1_6,Physical
+f103753_1_1,Aircraft oper/perf/capability
+f103756_1_1,Conditions/weather/phenomena
+f103756_1_2,Conditions/weather/phenomena
+f103762_1_1,Action/decision
+f103922_1_1,Action/decision
+f103969_1_2,Action/decision
+f103969_1_3,Aircraft systems
+f103969_1_1,Task performance
+f104013_1_1,Conditions/weather/phenomena
+f104015_1_1,Action/decision
+f104029_1_2,Aircraft power plant
+f104029_1_1,Physical environment
+f104029_1_3,Aircraft power plant
+f104043_1_1,Action/decision
+f104064_1_1,Action/decision
+f104064_2_1,Action/decision
+f104153_1_3,Conditions/weather/phenomena
+f104153_1_1,Conditions/weather/phenomena
+f104153_1_2,Conditions/weather/phenomena
+f104161_1_3,Task performance
+f104161_1_2,Task performance
+f104161_1_5,Aircraft systems
+f104355_1_1,Aircraft structures
+f104393_1_1,Action/decision
+f104463_1_2,Psychological
+f104463_2_1,Action/decision
+f104551_1_9,Psychological
+f104551_1_7,Experience/knowledge
+f104551_1_1,Action/decision
+f104551_1_8,Psychological
+f104551_1_4,Action/decision
+f104596_1_2,Task performance
+f104596_1_1,Aircraft systems
+f105167_1_2,Action/decision
+f105167_1_1,Conditions/weather/phenomena
+f105167_1_3,Conditions/weather/phenomena
+f105216_1_6,Management
+f105216_1_5,Task performance
+f105216_1_4,Physical
+f105216_1_3,Action/decision
+f105216_1_2,Psychological
+f105216_1_1,Action/decision
+f105303_1_2,Aircraft systems
+f105303_1_1,Action/decision
+f105303_1_3,Task performance
+f105307_1_1,Miscellaneous
+f105497_1_3,Aircraft oper/perf/capability
+f105497_1_2,Physical
+f105714_1_7,Action/decision
+f105714_1_4,Aircraft oper/perf/capability
+f105714_1_6,Task performance
+f105738_1_4,Conditions/weather/phenomena
+f105738_1_3,Fluids/misc hardware
+f105738_1_2,Task performance
+f105749_1_1,Aircraft oper/perf/capability
+f105801_1_4,Experience/knowledge
+f105801_1_2,Conditions/weather/phenomena
+f105801_1_3,Conditions/weather/phenomena
+f105843_1_6,Conditions/weather/phenomena
+f105843_1_5,Conditions/weather/phenomena
+f105843_1_4,Conditions/weather/phenomena
+f105884_1_3,Conditions/weather/phenomena
+f105884_1_2,Conditions/weather/phenomena
+f105884_1_1,Conditions/weather/phenomena
+f105895_1_1,Conditions/weather/phenomena
+f105950_1_2,Action/decision
+f105950_2_1,Physical environment
+f105950_2_2,Action/decision
+f106004_1_1,Aircraft systems
+f106077_1_2,Task performance
+f106077_1_1,Aircraft oper/perf/capability
+f106083_1_4,Conditions/weather/phenomena
+f106083_1_3,Conditions/weather/phenomena
+f106083_1_1,Conditions/weather/phenomena
+f106279_1_2,Conditions/weather/phenomena
+f106279_1_3,Conditions/weather/phenomena
+f106279_1_1,Conditions/weather/phenomena
+f106309_1_6,Aircraft oper/perf/capability
+f106309_1_4,Experience/knowledge
+f106309_1_5,Action/decision
+f106309_1_1,Task performance
+f106309_1_2,Aircraft oper/perf/capability
+f106309_1_3,Aircraft oper/perf/capability
+f106329_1_3,Physical environment
+f106329_1_1,Physical environment
+f106329_1_2,Physical environment
+f106401_1_1,Conditions/weather/phenomena
+f106401_1_3,Action/decision
+f106414_1_5,Conditions/weather/phenomena
+f106414_1_6,Conditions/weather/phenomena
+f106414_1_7,Conditions/weather/phenomena
+f106414_1_4,Physical
+f106439_1_5,Conditions/weather/phenomena
+f106439_1_3,Experience/knowledge
+f106439_1_4,Conditions/weather/phenomena
+f106472_1_1,Action/decision
+f106472_1_2,Conditions/weather/phenomena
+f106517_1_3,Task performance
+f106517_1_4,Psychological
+f106517_1_2,Physical
+f106517_1_1,Physical
+f106534_1_1,Task environment
+f106534_2_1,Conditions/weather/phenomena
+f106534_2_2,Action/decision
+f106577_1_6,Aircraft systems
+f106577_1_1,Psychological
+f106577_1_2,Action/decision
+f106577_1_3,Action/decision
+f106577_1_4,Operating environment
+f106577_1_5,Support/oversight/monitoring
+f106577_2_3,Action/decision
+f106577_2_2,Psychological
+f106577_2_1,Action/decision
+f106577_2_4,Operating environment
+f106577_2_6,Aircraft systems
+f106577_2_5,Support/oversight/monitoring
+f106632_1_1,Action/decision
+f106632_1_4,Task performance
+f106632_1_2,Development
+f106632_1_3,Action/decision
+f106632_2_1,Action/decision
+f106680_1_7,Psychological
+f106680_1_1,Action/decision
+f106680_1_8,Aircraft systems
+f106680_1_2,Psychological
+f106680_1_3,Support/oversight/monitoring
+f106680_1_5,Task performance
+f106680_1_6,Support/oversight/monitoring
+f106680_2_6,Support/oversight/monitoring
+f106680_2_2,Psychological
+f106680_2_3,Support/oversight/monitoring
+f106680_2_4,Psychological
+f106680_2_1,Action/decision
+f106680_2_5,Task performance
+f106723_1_1,Conditions/weather/phenomena
+f106723_1_2,Physical
+f106734_1_2,Task performance
+f106734_1_3,Action/decision
+f106744_1_1,Conditions/weather/phenomena
+f106768_1_1,Action/decision
+f106768_2_2,Action/decision
+f106779_1_1,Action/decision
+f106779_2_1,Action/decision
+f106804_1_1,Aircraft systems
+f106806_1_1,Action/decision
+f106806_2_1,Physical environment
+f106815_1_1,Conditions/weather/phenomena
+f106933_1_1,Conditions/weather/phenomena
+f106933_1_3,Conditions/weather/phenomena
+f106964_1_1,Aircraft oper/perf/capability
+f106964_1_2,Aircraft oper/perf/capability
+f106964_1_3,Task performance
+f107036_1_1,Operating environment
+f107126_1_3,Conditions/weather/phenomena
+f107126_1_1,Conditions/weather/phenomena
+f107126_1_2,Physical
+f135369_1_2,Aircraft oper/perf/capability
+f135369_1_3,Task performance
+f135369_1_1,Aircraft oper/perf/capability
+f192290_1_1,Conditions/weather/phenomena
+f192293_1_1,Conditions/weather/phenomena
+f192485_1_3,Task performance
+f192485_1_2,Aircraft systems
+f192485_1_4,Support/oversight/monitoring
+f192485_1_1,Aircraft systems
+f192493_1_4,Support/oversight/monitoring
+f192493_1_3,Aircraft power plant
+f192493_1_2,Task performance
+f192493_1_5,Aircraft power plant
+f192698_1_2,Conditions/weather/phenomena
+f192698_1_1,Conditions/weather/phenomena
+f192742_1_1,Conditions/weather/phenomena
+f192742_1_2,Conditions/weather/phenomena
+f192742_1_3,Experience/knowledge
+f192743_1_3,Experience/knowledge
+f192743_1_2,Conditions/weather/phenomena
+f192743_1_1,Conditions/weather/phenomena
+f192744_1_2,Support/oversight/monitoring
+f192744_1_1,Action/decision
+f192791_1_1,Action/decision
+f192791_1_2,Physical
+f192847_1_2,Support/oversight/monitoring
+f192847_1_4,Action/decision
+f192847_1_5,Task performance
+f192847_2_3,Support/oversight/monitoring
+f192847_2_2,Task performance
+f192847_2_1,Action/decision
+f192860_1_7,Aircraft systems
+f192860_1_8,Aircraft systems
+f192860_1_6,Aircraft systems
+f192860_1_3,Aircraft structures
+f192864_1_1,Conditions/weather/phenomena
+f192864_1_2,Conditions/weather/phenomena
+f192883_1_1,Aircraft systems
+f192903_1_2,Aircraft systems
+f192903_1_3,Aircraft systems
+f192927_1_2,Conditions/weather/phenomena
+f192927_1_4,Experience/knowledge
+f192927_1_3,Experience/knowledge
+f192927_1_5,Physical
+f192927_1_1,Conditions/weather/phenomena
+f192959_1_1,Conditions/weather/phenomena
+f193031_1_3,Experience/knowledge
+f193031_1_2,Conditions/weather/phenomena
+f193031_1_1,Conditions/weather/phenomena
+f193129_1_2,Conditions/weather/phenomena
+f193129_1_3,Conditions/weather/phenomena
+f193179_1_1,Support/oversight/monitoring
+f193179_1_2,Management
+f193196_1_2,Aircraft systems
+f193196_1_1,Aircraft systems
+f193204_1_1,Aircraft systems
+f193204_1_2,Action/decision
+f193272_1_1,Aircraft power plant
+f193272_1_2,Development
+f193272_1_3,Support/oversight/monitoring
+f193314_1_2,Action/decision
+f193314_1_1,Task performance
+f193314_2_1,Task performance
+f193314_2_2,Action/decision
+f193459_1_8,Action/decision
+f193459_1_7,Action/decision
+f193459_1_4,Task performance
+f193459_1_2,Task performance
+f193459_1_5,Conditions/weather/phenomena
+f193459_1_9,Physical environment
+f193459_1_1,Physical environment
+f193561_1_1,Physical environment
+f193617_1_3,Support/oversight/monitoring
+f193617_1_2,Support/oversight/monitoring
+f193617_1_5,Support/oversight/monitoring
+f193617_1_1,Aircraft structures
+f193617_1_4,Support/oversight/monitoring
+f193637_1_1,Action/decision
+f193682_1_2,Task performance
+f193682_1_1,Task performance
+f193765_1_1,Action/decision
+f193765_2_1,Action/decision
+f193768_1_1,Aircraft systems
+f193772_1_1,Aircraft systems
+f193772_1_2,Action/decision
+f193784_1_2,Action/decision
+f193784_1_1,Support/oversight/monitoring
+f193784_1_5,Conditions/weather/phenomena
+f193784_1_3,Experience/knowledge
+f193784_1_4,Experience/knowledge
+f193898_1_4,Action/decision
+f193898_1_3,Task performance
+f193898_1_1,Action/decision
+f193920_1_2,Conditions/weather/phenomena
+f193920_1_1,Conditions/weather/phenomena
+f193963_1_1,Conditions/weather/phenomena
+f193963_1_2,Conditions/weather/phenomena
+f194001_1_1,Conditions/weather/phenomena
+f194028_1_5,Action/decision
+f194028_1_6,Conditions/weather/phenomena
+f194028_1_2,Management
+f194028_1_3,Operating environment
+f194028_1_4,Task performance
+f194029_1_2,Conditions/weather/phenomena
+f194114_1_1,Task performance
+f194114_1_3,Experience/knowledge
+f194114_1_2,Task performance
+f194114_2_2,Task performance
+f194114_2_1,Task performance
+f194114_2_3,Experience/knowledge
+f194114_3_2,Task performance
+f194114_3_1,Task performance
+f194114_3_3,Experience/knowledge
+f194114_4_2,Task performance
+f194114_4_3,Experience/knowledge
+f194114_4_1,Task performance
+f194114_5_1,Task performance
+f194114_5_3,Experience/knowledge
+f194114_5_2,Task performance
+f194158_1_1,Conditions/weather/phenomena
+f194260_1_1,Aircraft power plant
+f194423_1_7,Task performance
+f194423_1_6,Aircraft systems
+f194423_1_3,Aircraft structures
+f194423_1_5,Conditions/weather/phenomena
+f194423_1_8,Support/oversight/monitoring
+f194544_1_2,Task performance
+f194544_1_3,Task performance
+f194718_1_1,Task performance
+f194718_1_2,Task performance
+f194782_1_1,Action/decision
+f194782_1_2,Aircraft structures
+f194782_2_1,Aircraft systems
+f194848_1_2,Conditions/weather/phenomena
+f194848_1_1,Conditions/weather/phenomena
+f194881_1_1,Conditions/weather/phenomena
+f194881_1_2,Task performance
+f194882_1_2,Conditions/weather/phenomena
+f194882_1_1,Action/decision
+f194995_1_1,Conditions/weather/phenomena
+f195021_1_2,Task performance
+f195021_1_1,Aircraft structures
+f195036_1_1,Action/decision
+f195036_2_1,Aircraft structures
+f195092_1_2,Aircraft structures
+f195092_1_1,Action/decision
+f195092_2_1,Aircraft structures
+f195189_1_3,Physical environment
+f195189_1_1,Physical environment
+f195210_1_5,Psychological
+f195210_1_1,Action/decision
+f195210_1_2,Action/decision
+f195210_1_6,Psychological
+f195210_1_4,Task performance
+f195412_1_1,Aircraft oper/perf/capability
+f195412_1_2,Task performance
+f195438_1_1,Conditions/weather/phenomena
+f195438_1_2,Conditions/weather/phenomena
+f195439_1_2,Conditions/weather/phenomena
+f195439_1_3,Conditions/weather/phenomena
+f195444_1_3,Action/decision
+f195444_1_1,Aircraft systems
+f195444_1_2,Aircraft structures
+f195519_1_1,Conditions/weather/phenomena
+f195527_1_3,Aircraft systems
+f195527_1_5,Development
+f195527_1_6,Aircraft power plant
+f195527_1_1,Aircraft power plant
+f195527_1_4,Aircraft power plant
+f195527_1_7,Management
+f195527_1_2,Physical environment
+f195532_1_1,Conditions/weather/phenomena
+f195541_1_1,Conditions/weather/phenomena
+f199406_1_1,Physical environment
+f199406_1_2,Physical environment
+f199449_1_1,Aircraft structures
+f199449_1_6,Management
+f199449_1_2,Aircraft structures
+f199449_1_3,Aircraft structures
+f199530_1_1,Aircraft oper/perf/capability
+f199530_1_2,Task performance
+f199530_1_3,Task environment
+f199538_1_2,Conditions/weather/phenomena
+f199538_1_3,Conditions/weather/phenomena
+f199538_1_1,Aircraft structures
+f199538_1_4,Experience/knowledge
+f199575_1_2,Conditions/weather/phenomena
+f199575_1_1,Conditions/weather/phenomena
+f199620_1_18,Conditions/weather/phenomena
+f199620_1_16,Support/oversight/monitoring
+f199620_1_15,Support/oversight/monitoring
+f199620_1_10,Support/oversight/monitoring
+f199620_1_7,Psychological
+f199620_1_2,Support/oversight/monitoring
+f199620_1_12,Aircraft systems
+f199620_1_9,Management
+f199620_1_4,Management
+f199620_1_3,Support/oversight/monitoring
+f199620_1_8,Task performance
+f199620_1_17,Management
+f199620_1_14,Operating environment
+f199620_1_13,Operating environment
+f199620_1_11,Support/oversight/monitoring
+f199620_1_6,Operating environment
+f199620_1_5,Psychological
+f199620_1_1,Development
+f199620_2_15,Support/oversight/monitoring
+f199620_2_20,Conditions/weather/phenomena
+f199620_2_18,Psychological
+f199620_2_13,Support/oversight/monitoring
+f199620_2_12,Support/oversight/monitoring
+f199620_2_10,Operating environment
+f199620_2_9,Aircraft systems
+f199620_2_8,Management
+f199620_2_1,Development
+f199620_2_3,Support/oversight/monitoring
+f199620_2_4,Support/oversight/monitoring
+f199620_2_5,Management
+f199620_2_11,Operating environment
+f199620_2_17,Task performance
+f199620_2_19,Psychological
+f199620_2_2,Operating environment
+f199620_2_14,Management
+f199620_2_16,Support/oversight/monitoring
+f199632_1_4,Psychological
+f199632_1_5,Action/decision
+f199632_1_2,Aircraft systems
+f199632_1_1,Aircraft power plant
+f199632_1_3,Action/decision
+f199653_1_3,Conditions/weather/phenomena
+f199653_1_4,Operating environment
+f199653_2_1,Psychological
+f199663_1_1,Task performance
+f199663_1_2,Action/decision
+f199703_1_1,Conditions/weather/phenomena
+f199820_1_2,Conditions/weather/phenomena
+f199820_1_1,Conditions/weather/phenomena
+f199887_1_2,Action/decision
+f199887_1_1,Action/decision
+f199887_1_3,Action/decision
+f199959_1_1,Conditions/weather/phenomena
+f199959_1_3,Experience/knowledge
+f199959_1_2,Experience/knowledge
+f200028_1_2,Task environment
+f200028_1_1,Aircraft power plant
+f200028_1_4,Physical
+f200055_1_2,Action/decision
+f200055_1_1,Conditions/weather/phenomena
+f200101_1_2,Conditions/weather/phenomena
+f200304_1_1,Action/decision
+f200337_1_1,Conditions/weather/phenomena
+f200351_1_1,Conditions/weather/phenomena
+f200361_1_1,Conditions/weather/phenomena
+f200362_1_6,Conditions/weather/phenomena
+f200379_1_2,Conditions/weather/phenomena
+f200379_1_3,Conditions/weather/phenomena
+f200488_1_1,Aircraft oper/perf/capability
+f200488_1_3,Task performance
+f200574_1_8,Action/decision
+f200574_1_10,Conditions/weather/phenomena
+f200574_2_2,Aircraft handling/service
+f200574_2_1,Experience/knowledge
+f200619_1_1,Action/decision
+f200620_1_8,Conditions/weather/phenomena
+f200620_1_9,Conditions/weather/phenomena
+f200627_1_1,Conditions/weather/phenomena
+f200627_1_2,Experience/knowledge
+f200627_1_3,Experience/knowledge
+f200627_1_4,Experience/knowledge
+f200663_1_2,Aircraft systems
+f200663_1_1,Aircraft systems
+f200742_1_3,Action/decision
+f200742_1_1,Action/decision
+f200898_1_2,Task performance
+f200899_1_3,Action/decision
+f200899_1_2,Conditions/weather/phenomena
+f200930_1_1,Conditions/weather/phenomena
+f201001_1_2,Conditions/weather/phenomena
+f201780_1_1,Conditions/weather/phenomena
+f201780_1_2,Conditions/weather/phenomena
+f202069_1_1,Aircraft systems
+f202083_1_1,Conditions/weather/phenomena
+f202083_2_1,Conditions/weather/phenomena
+f202083_2_2,Psychological
+f202310_1_2,Task performance
+f202310_1_1,Action/decision
+f202353_1_1,Physical environment
+f202353_1_2,Task performance
+f202424_1_2,Action/decision
+f202424_1_1,Action/decision
+f202424_1_3,Aircraft structures
+f202559_1_3,Conditions/weather/phenomena
+f202559_1_1,Task performance
+f202559_1_2,Aircraft oper/perf/capability
+f202559_1_4,Conditions/weather/phenomena
+f202695_1_3,Action/decision
+f202695_1_2,Experience/knowledge
+f202695_1_1,Task performance
+f202707_1_1,Conditions/weather/phenomena
+f202707_1_4,Experience/knowledge
+f202707_1_3,Experience/knowledge
+f202707_1_2,Experience/knowledge
+f202721_1_2,Experience/knowledge
+f202721_1_3,Experience/knowledge
+f202721_1_1,Conditions/weather/phenomena
+f202835_1_3,Conditions/weather/phenomena
+f202835_1_4,Conditions/weather/phenomena
+f203395_1_1,Task performance
+f203395_1_2,Psychological
+f203395_1_3,Action/decision
+f203413_1_1,Conditions/weather/phenomena
+f203413_1_2,Conditions/weather/phenomena
+f203413_1_3,Conditions/weather/phenomena

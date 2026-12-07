@@ -1,0 +1,940 @@
+s73185_1_1,Powerplant sys/comp malf/fail
+s73240_1_3,Aircraft structural failure
+s73240_1_1,Birdstrike
+s73240_1_4,Evacuation
+s73240_1_2,Ditching
+s73279_1_1,Collision with terr/obj (non-CFIT) 
+s73279_1_2,Aerodynamic stall/spin
+s73351_1_1,Stall warn/stick-shaker/pusher
+s73351_1_3,Attempted remediation/recovery
+s73351_1_4,Loss of control in flight
+s73351_1_2,Aerodynamic stall/spin
+s73377_1_1,Ground collision
+s73390_1_1,Air traffic event
+s73421_1_1,Fire/smoke (non-impact)
+s73579_1_1,Turbulence encounter
+s73693_1_1,Turbulence encounter
+s73693_1_2,Cabin safety event
+s73707_1_1,Ground handling event
+s73707_1_2,Ground collision
+s73775_1_1,Tailstrike
+s73789_1_1,Abnormal runway contact
+s73830_1_1,Miscellaneous/other
+s73830_1_4,Evacuation
+s73830_1_2,Fire/smoke (non-impact)
+s73830_1_3,Fire/smoke (post-impact)
+s73886_1_1,Ground collision
+s73916_1_1,Turbulence encounter
+s73960_1_1,Near midair/TCAS alert/loss of separation
+s73960_2_1,Near midair/TCAS alert/loss of separation
+s74001_1_1,Fire/smoke (non-impact)
+s74022_1_1,Landing gear collapse
+s74026_1_1,Runway incursion veh/AC/person
+s74026_1_2,Runway incursion veh/AC/person
+s74026_2_1,Runway incursion veh/AC/person
+s74081_1_1,Runway incursion veh/AC/person
+s74250_1_1,Turbulence encounter
+s74266_1_1,Emergency descent initiated
+s74266_1_2,Aircraft structural failure
+s74357_1_1,Turbulence encounter
+s74362_1_1,Turbulence encounter
+s74388_1_1,Turbulence encounter
+s74404_1_1,Aircraft maintenance event
+s74404_1_2,Aircraft maintenance event
+s74404_1_3,Aircraft structural failure
+s74453_1_1,Turbulence encounter
+s74461_1_1,Turbulence encounter
+s74462_1_1,Runway incursion veh/AC/person
+s74462_2_1,Runway incursion veh/AC/person
+s74483_1_1,Turbulence encounter
+s74617_1_2,Cabin safety event
+s74617_1_1,Turbulence encounter
+s74683_1_1,Aircraft structural failure
+s74697_1_1,Electrical system malf/failure
+s74701_1_1,Fire/smoke (non-impact)
+s74770_1_1,Landing gear collapse
+s74777_1_1,Abnormal runway contact
+s74805_1_1,Cabin safety event
+s74928_1_4,Medical event
+s74928_1_1,Airport occurrence
+s74928_1_3,Wrong surface or wrong airport
+s74929_1_1,Turbulence encounter
+s74940_1_1,Air traffic event
+s74973_1_1,Turbulence encounter
+s74981_1_3,Cabin safety event
+s74981_1_1,Collision avoidance alert
+s74981_1_2,Abrupt maneuver
+s74997_1_1,Birdstrike
+s75064_1_1,Birdstrike
+s75064_1_2,Powerplant sys/comp malf/fail
+s75093_1_1,Turbulence encounter
+s75163_1_1,Dragged wing/rotor/float/other
+s75179_1_1,Runway incursion veh/AC/person
+s75196_1_1,Ground collision
+s75207_1_2,Flight control sys malf/fail
+s75207_1_1,Flight control sys malf/fail
+s75258_1_1,Landing gear not configured
+s75258_1_2,Sys/Comp malf/fail (non-power)
+s75267_1_1,Fire/smoke (non-impact)
+s75293_1_1,Miscellaneous/other
+s75365_1_2,Abrupt maneuver
+s75365_1_1,Collision avoidance alert
+s75370_1_2,Ground collision
+s75388_1_3,Aircraft structural failure
+s75388_1_1,Aircraft inspection event
+s75388_1_2,Aircraft inspection event
+s75393_1_1,Clear air turbulence encounter
+s75481_1_1,Turbulence encounter
+s75490_1_1,Other weather encounter
+s75490_1_2,Flight control sys malf/fail
+s75525_1_2,Near midair/TCAS alert/loss of separation
+s75525_1_1,Abrupt maneuver
+s75525_2_2,Airport occurrence
+s75525_2_1,Attempted remediation/recovery
+s75585_1_1,Near midair/TCAS alert/loss of separation
+s75585_2_1,Near midair/TCAS alert/loss of separation
+s75605_1_1,Near midair/TCAS alert/loss of separation
+s75605_2_1,Near midair/TCAS alert/loss of separation
+s75649_1_1,Clear air turbulence encounter
+s75710_1_1,Ground handling event
+s75802_1_1,Air traffic event
+s75802_2_1,Air traffic event
+s75830_1_1,Turbulence encounter
+s75831_1_1,Flight control sys malf/fail
+s75832_1_1,Cabin safety event
+s75905_1_1,Part(s) separation from AC
+s75909_1_1,Air traffic event
+s75909_2_1,Air traffic event
+s75952_1_1,Windshear or thunderstorm
+s75952_1_2,Turbulence encounter
+s75964_1_1,Near midair/TCAS alert/loss of separation
+s75964_2_1,Near midair/TCAS alert/loss of separation
+s75990_1_1,Near midair/TCAS alert/loss of separation
+s75990_2_1,Near midair/TCAS alert/loss of separation
+s76023_1_1,Fire/smoke (non-impact)
+s76055_1_1,Flight control sys malf/fail
+s76081_1_1,Sys/Comp malf/fail (non-power)
+s76081_1_2,Landing gear not configured
+s76105_1_1,Air traffic event
+s76105_2_1,Air traffic event
+s76110_1_1,Turbulence encounter
+s76224_1_1,Ground collision
+s76224_2_1,Ground collision
+s76340_1_1,Fire/smoke (non-impact)
+s76498_1_1,Inflight upset
+s76498_1_2,Turbulence encounter
+s76628_1_2,Ground handling event
+s76628_1_1,Prop/jet/rotor blast/suction
+s76666_1_1,Clear air turbulence encounter
+s76699_1_1,Fire/smoke (non-impact)
+s76871_1_1,Fire/smoke (non-impact)
+s76871_1_3,Sys/Comp malf/fail (non-power)
+s76871_1_2,Evacuation
+s76906_1_2,Abrupt maneuver
+s76906_1_1,Collision avoidance alert
+s76906_1_3,Near midair/TCAS alert/loss of separation
+s76925_1_1,Birdstrike
+s77100_1_2,Miscellaneous/other
+s77100_1_1,Miscellaneous/other
+s77224_1_1,Air traffic event
+s77224_2_1,Air traffic event
+s77318_1_1,Near midair/TCAS alert/loss of separation
+s77318_2_1,Near midair/TCAS alert/loss of separation
+s77425_1_1,Landing gear not configured
+s77425_1_2,Abnormal runway contact
+s77447_1_1,Landing gear not configured
+s77501_1_1,Miscellaneous/other
+s77615_1_1,Sys/Comp malf/fail (non-power)
+s77615_1_2,Aircraft maintenance event
+s77615_1_3,Sys/Comp malf/fail (non-power)
+s77677_1_1,Aircraft structural failure
+s77725_1_1,Ground handling event
+s77726_1_1,Ground collision
+s77755_1_1,Birdstrike
+s77795_1_1,Near midair/TCAS alert/loss of separation
+s77795_2_1,Near midair/TCAS alert/loss of separation
+s77823_1_1,Birdstrike
+s77874_1_2,Ground handling event
+s77874_1_1,Sys/Comp malf/fail (non-power)
+s77907_1_1,Preflight or dispatch event
+s77907_1_2,Turbulence encounter
+s77931_1_1,Cabin safety event
+s77934_1_1,Turbulence encounter
+s77963_1_1,Ground collision
+s77963_2_1,Ground collision
+s77974_1_1,Air traffic event
+s77974_2_1,Air traffic event
+s78035_1_1,Ground handling event
+s78035_2_1,Ground handling event
+s78072_1_1,Flight control sys malf/fail
+s78072_1_2,Powerplant sys/comp malf/fail
+s78072_1_3,Runway excursion
+s78108_1_2,Powerplant sys/comp malf/fail
+s78108_1_3,Engine shutdown
+s78108_1_1,Fire/smoke (non-impact)
+s78199_1_2,Abrupt maneuver
+s78199_1_1,Collision avoidance alert
+s78285_1_1,Runway excursion
+s78285_1_2,Collision with terr/obj (non-CFIT) 
+s78289_1_1,Runway incursion veh/AC/person
+s78311_1_1,Fire/smoke (non-impact)
+s78390_1_2,Cabin safety event
+s78390_1_1,Turbulence encounter
+s78397_1_2,Ground collision
+s78397_1_1,Ground handling event
+s78457_1_1,Turbulence encounter
+s78572_1_2,Fire/smoke (non-impact)
+s78572_1_1,Powerplant sys/comp malf/fail
+s78572_1_4,Engine shutdown
+s78572_1_3,Loss of engine power (total)
+s78572_1_5,Sys/Comp malf/fail (non-power)
+s78574_1_2,Runway excursion
+s78574_1_1,Loss of control on ground
+s78652_1_1,Hard landing
+s78655_1_1,Air traffic event
+s78668_1_2,Air traffic event
+s78668_1_1,Preflight or dispatch event
+s78703_1_1,Turbulence encounter
+s78707_1_1,Cabin safety event
+s78712_1_1,Comm system malf/failure
+s78712_1_2,Near midair/TCAS alert/loss of separation
+s78712_2_1,Near midair/TCAS alert/loss of separation
+s78737_1_1,Aircraft structural failure
+s78755_1_2,Part(s) separation from AC
+s78755_1_1,Aircraft servicing event
+s78757_1_2,Fire/smoke (non-impact)
+s78757_1_3,Runway excursion
+s78757_1_1,Electrical system malf/failure
+s78782_1_1,Ground handling event
+s78796_1_1,Fire/smoke (non-impact)
+s78835_1_1,Ground collision
+s78835_2_1,Ground collision
+s78886_1_1,Turbulence encounter
+s78892_1_1,Turbulence encounter
+s78971_1_1,Miscellaneous/other
+s78971_1_2,Cabin safety event
+s78976_1_1,Landing area overshoot
+s79002_1_1,Tailstrike
+s79069_1_1,Airport occurrence
+s79072_1_2,Turbulence encounter
+s79072_1_1,Windshear or thunderstorm
+s79093_1_1,Ground collision
+s79093_2_1,Ground collision
+s79121_1_1,Landing gear collapse
+s79125_1_1,Air traffic event
+s79125_2_1,Air traffic event
+s79212_1_1,Turbulence encounter
+s79293_1_1,Aircraft maintenance event
+s79293_1_2,Sys/Comp malf/fail (non-power)
+s79293_1_3,Part(s) separation from AC
+s79316_1_1,Turbulence encounter
+s79318_1_1,Sys/Comp malf/fail (non-power)
+s79318_1_2,Landing gear not configured
+s80775_1_1,Turbulence encounter
+s80835_1_2,Fire/smoke (non-impact)
+s80835_1_1,Powerplant sys/comp malf/fail
+s80839_1_1,Ground handling event
+s80858_1_1,Air traffic event
+s80858_2_1,Air traffic event
+s80911_1_1,Turbulence encounter
+s80926_1_1,Near midair/TCAS alert/loss of separation
+s80953_1_2,Ground handling event
+s80953_1_1,Ground handling event
+s81120_1_1,Ground collision
+s81120_2_1,Ground collision
+s81288_1_1,Turbulence encounter
+s81417_1_1,Uncontained engine failure
+s81417_1_2,Loss of engine power (partial)
+s81436_1_1,Air traffic event
+s81436_2_1,Air traffic event
+s81641_1_2,Runway excursion
+s81641_1_1,Loss of control on ground
+s81683_1_1,Landing gear not configured
+s81764_1_1,Turbulence encounter
+s81764_1_2,Windshear or thunderstorm
+s81900_1_1,Birdstrike
+s81941_1_1,Clear air turbulence encounter
+s82022_1_1,Uncontained engine failure
+s82022_1_2,Loss of engine power (partial)
+s82098_1_1,Ground handling event
+s82120_1_1,Turbulence encounter
+s82120_1_2,Cabin safety event
+s82141_1_1,Uncontained engine failure
+s82185_1_1,Fire/smoke (non-impact)
+s82465_1_1,Turbulence encounter
+s82481_1_1,Turbulence encounter
+s82486_1_1,Runway incursion veh/AC/person
+s82486_2_1,Runway incursion veh/AC/person
+s82515_1_1,Ground collision
+s82515_2_1,Ground collision
+s82620_1_1,Miscellaneous/other
+s82696_1_1,Ground handling event
+s82832_1_1,Windshear or thunderstorm
+s82833_1_1,Aircraft servicing event
+s82849_1_1,Fire/smoke (non-impact)
+s82916_1_2,Flight control sys malf/fail
+s82916_1_1,Inflight upset
+s82938_1_3,Fire/smoke (non-impact)
+s82938_1_2,Powerplant sys/comp malf/fail
+s82938_1_1,Uncontained engine failure
+s82938_1_4,Engine shutdown
+s82945_1_1,Turbulence encounter
+s82961_1_1,Birdstrike
+s82964_1_1,Turbulence encounter
+s82993_1_1,Turbulence encounter
+s83014_1_1,Cabin safety event
+s83018_1_1,Turbulence encounter
+s83099_1_1,Aircraft inspection event
+s83099_1_2,Sys/Comp malf/fail (non-power)
+s83101_1_1,Aircraft inspection event
+s83101_1_2,Sys/Comp malf/fail (non-power)
+s83196_1_1,Turbulence encounter
+s83331_1_1,Landing gear not configured
+s83351_1_1,Turbulence encounter
+s83410_1_1,Turbulence encounter
+s83518_1_2,Near midair/TCAS alert/loss of separation
+s83518_1_1,Air traffic event
+s83603_1_2,Cabin safety event
+s83603_1_1,Turbulence encounter
+s83801_1_1,Ground collision
+s83801_2_1,Ground collision
+s83805_1_2,Sys/Comp malf/fail (non-power)
+s83805_1_1,Aircraft inspection event
+s83891_1_1,Turbulence encounter
+s83927_1_1,Turbulence encounter
+s83950_1_1,Turbulence encounter
+s84047_1_1,Sys/Comp malf/fail (non-power)
+s84369_1_1,Sys/Comp malf/fail (non-power)
+s84369_1_3,Evacuation
+s84369_1_2,Fire/smoke (non-impact)
+s84479_1_1,Aircraft structural failure
+s84479_1_2,Miscellaneous/other
+s84541_1_1,Birdstrike
+s84594_1_1,Turbulence encounter
+s84594_1_2,Cabin safety event
+s84946_1_1,Aerodynamic stall/spin
+s85132_1_1,Turbulence encounter
+s85253_1_1,Aircraft servicing event
+s85360_1_1,Cabin safety event
+s85533_1_1,Uncontained engine failure
+s85913_1_1,Miscellaneous/other
+s85952_1_1,Collision with terr/obj (non-CFIT) 
+s85952_1_2,Ground collision
+s86093_1_1,Tailstrike
+s86261_1_1,Cabin safety event
+s86268_1_1,Aerodynamic stall/spin
+s86270_1_1,Turbulence encounter
+s86396_1_2,Off-field or emergency landing
+s86396_1_1,Fire/smoke (non-impact)
+s86416_1_1,Tailstrike
+s86417_1_1,Birdstrike
+s86601_1_1,Tailstrike
+s86758_1_3,Flight control sys malf/fail
+s86758_1_2,Loss of control in flight
+s86758_1_1,Aircraft loading event
+s86792_1_1,Ground collision
+s86792_2_1,Ground collision
+s86861_1_1,Ground collision
+s86905_1_1,Cabin safety event
+s86932_1_2,Cabin safety event
+s86939_1_2,Abnormal runway contact
+s86939_1_1,Sys/Comp malf/fail (non-power)
+s87196_1_1,Ground collision
+s87472_1_1,Turbulence encounter
+s87548_1_2,Landing gear collapse
+s87548_1_1,Hard landing
+s87780_1_1,Controlled flight into terr/obj (CFIT)
+s87932_1_1,Landing gear collapse
+s88165_1_1,Turbulence encounter
+s88222_1_1,Powerplant sys/comp malf/fail
+s88290_1_2,Landing gear collapse
+s88290_1_1,Landing gear not configured
+s88458_1_1,Clear air turbulence encounter
+s88465_1_2,Wrong surface or wrong airport
+s88465_1_1,Navigation error
+s88574_1_2,Miscellaneous/other
+s88574_1_1,Aircraft loading event
+s88584_1_1,Birdstrike
+s88637_1_1,Birdstrike
+s88654_1_1,Tailstrike
+s88662_1_1,Cabin safety event
+s88664_1_1,Turbulence encounter
+s88667_1_5,Wrong surface or wrong airport
+s88667_1_3,Navigation error
+s88667_1_4,Air traffic event
+s88755_1_1,Ground handling event
+s88786_1_3,Hard landing
+s88786_1_1,Structural icing
+s88786_1_2,Aerodynamic stall/spin
+s88794_1_1,Turbulence encounter
+s88921_1_1,Landing gear collapse
+s88921_1_2,Abnormal runway contact
+s88944_1_1,Cabin safety event
+s89111_1_1,Air traffic event
+s89111_2_2,Air traffic event
+s89111_2_1,Near midair/TCAS alert/loss of separation
+s89175_1_1,Cabin safety event
+s89211_1_1,Landing gear collapse
+s89220_1_1,Turbulence encounter
+s89220_1_2,Air traffic event
+s89300_1_1,Birdstrike
+s89346_1_1,Hazardous material leak/spill
+s89346_1_2,Aircraft structural failure
+s89484_1_1,Cabin safety event
+s89499_1_2,Abnormal runway contact
+s89499_1_1,Tailstrike
+s89527_1_1,Cabin safety event
+s89657_1_1,Fire/smoke (non-impact)
+s89657_1_3,Engine shutdown
+s89657_1_2,Powerplant sys/comp malf/fail
+s89657_1_4,Loss of engine power (total)
+s89657_1_5,Electrical system malf/failure
+s89806_1_1,Tailstrike
+s89879_1_1,Ground collision
+s89880_1_1,Ground handling event
+s89887_1_1,Birdstrike
+s89910_1_1,Air traffic event
+s89910_1_2,Near midair/TCAS alert/loss of separation
+s89956_1_1,Aircraft wake turb encounter
+s89973_1_1,Cabin safety event
+s89983_1_1,Cabin safety event
+s90092_1_1,Abnormal runway contact
+s90094_1_1,Loss of engine power (partial)
+s90094_1_2,Engine shutdown
+s90094_1_4,Cabin safety event
+s90094_1_3,Fire/smoke (non-impact)
+s90120_1_1,Loss of engine power (total)
+s90120_1_3,Fire/smoke (non-impact)
+s90120_1_2,Powerplant sys/comp malf/fail
+s90189_1_1,Ground collision
+s90212_1_1,Ground collision
+s90212_2_1,Ground collision
+s90240_1_1,Other weather encounter
+s90240_1_2,Flight instrument malf/fail
+s90269_1_1,Aircraft loading event
+s90269_1_2,Pressure/environ sys malf/fail
+s90290_1_1,Ground collision
+s90290_2_1,Ground collision
+s90413_1_1,Ground collision
+s90413_2_1,Ground collision
+s90493_1_2,Cabin safety event
+s90493_1_1,Turbulence encounter
+s90507_1_1,Birdstrike
+s90607_1_1,Turbulence encounter
+s90712_1_2,Landing gear not configured
+s90712_1_1,Sys/Comp malf/fail (non-power)
+s90743_1_1,Runway incursion veh/AC/person
+s90743_2_1,Runway incursion veh/AC/person
+s90744_1_1,Turbulence encounter
+s90773_1_1,Evacuation
+s90773_1_2,Sys/Comp malf/fail (non-power)
+s90822_1_3,Collision with terr/obj (non-CFIT) 
+s90822_1_2,Runway excursion
+s90822_1_1,Loss of control on ground
+s90870_1_2,Sys/Comp malf/fail (non-power)
+s90870_1_1,Sys/Comp malf/fail (non-power)
+s91036_1_1,Near midair/TCAS alert/loss of separation
+s91036_2_1,Runway incursion veh/AC/person
+s91067_1_1,Birdstrike
+s91139_1_1,Ground collision
+s91151_1_1,Sys/Comp malf/fail (non-power)
+s91151_1_2,Off-field or emergency landing
+s91225_1_1,Cabin safety event
+s91314_1_1,Fire/smoke (non-impact)
+s91327_1_1,Fire/smoke (non-impact)
+s91327_1_2,Evacuation
+s91347_1_1,Turbulence encounter
+s91477_1_1,Cabin safety event
+s91478_1_1,Cabin safety event
+s91577_1_1,Cabin safety event
+s91711_1_1,Ground collision
+s91756_1_1,Turbulence encounter
+s91756_1_2,Other weather encounter
+s91770_1_1,Turbulence encounter
+s91811_1_1,Windshear or thunderstorm
+s91844_1_1,Prop/jet/rotor blast/suction
+s92107_1_1,Turbulence encounter
+s92117_1_1,Loss of engine power (partial)
+s92117_1_2,Engine shutdown
+s92218_1_1,Cabin safety event
+s92219_1_1,Miscellaneous/other
+s92227_1_1,Turbulence encounter
+s92257_1_1,Fire/smoke (non-impact)
+s92303_1_1,Turbulence encounter
+s92360_1_1,Turbulence encounter
+s92381_1_1,Turbulence encounter
+s92433_1_1,Turbulence encounter
+s92458_1_2,Landing gear collapse
+s92458_1_1,Collision with terr/obj (non-CFIT) 
+s92491_1_1,Wrong surface or wrong airport
+s92535_1_1,Turbulence encounter
+s92563_1_1,Turbulence encounter
+s92587_1_1,Turbulence encounter
+s92588_1_1,Clear air turbulence encounter
+s92634_1_1,Ground collision
+s92646_1_1,Runway incursion veh/AC/person
+s92654_1_1,Turbulence encounter
+s92669_1_1,Runway incursion veh/AC/person
+s92723_1_1,Turbulence encounter
+s92740_1_1,Ground collision
+s92740_2_1,Ground collision
+s92752_1_1,Aircraft structural failure
+s92765_1_1,Abnormal runway contact
+s92918_1_1,Tailstrike
+s93000_1_1,Runway incursion veh/AC/person
+s93000_2_1,Airport occurrence
+s93010_1_2,Ground handling event
+s93084_1_1,Ground handling event
+s93169_1_1,Turbulence encounter
+s93343_1_1,Clear air turbulence encounter
+s93383_1_1,Turbulence encounter
+s93463_1_1,Cabin safety event
+s93557_1_3,Powerplant sys/comp malf/fail
+s93557_1_1,Sys/Comp malf/fail (non-power)
+s93557_1_4,Fire/smoke (non-impact)
+s93557_1_5,Engine shutdown
+s93557_1_2,Aircraft maintenance event
+s93567_1_2,Wrong surface or wrong airport
+s93567_1_1,Runway incursion veh/AC/person
+s93662_1_1,Turbulence encounter
+s93747_1_1,Turbulence encounter
+s93766_1_1,Ground handling event
+s93767_1_1,Turbulence encounter
+s93769_1_1,Turbulence encounter
+s93809_1_1,Aircraft servicing event
+s93818_1_1,Turbulence encounter
+s93864_1_1,Turbulence encounter
+s93897_1_2,Pressure/environ sys malf/fail
+s93897_1_3,Powerplant sys/comp malf/fail
+s93972_1_1,Turbulence encounter
+s94087_1_4,Evacuation
+s94087_1_2,Sys/Comp malf/fail (non-power)
+s94087_1_1,Aircraft maintenance event
+s94087_1_3,Landing gear not configured
+s94180_1_1,Cabin safety event
+s94287_1_1,Runway incursion veh/AC/person
+s94306_1_2,Fire/smoke (non-impact)
+s94306_1_1,Powerplant sys/comp malf/fail
+s94307_1_1,Landing area overshoot
+s94307_1_2,Runway excursion
+s94308_1_2,Fire/smoke (non-impact)
+s94308_1_1,Uncontained engine failure
+s94308_1_3,Evacuation
+s94310_1_2,Landing gear collapse
+s94310_1_5,Explosion (post-impact)
+s94310_1_3,Runway excursion
+s94310_1_1,Miscellaneous/other
+s94310_1_4,Fire/smoke (post-impact)
+s94460_1_1,Landing gear collapse
+s94480_1_2,Uncontained engine failure
+s94480_1_1,Powerplant sys/comp malf/fail
+s94480_1_3,Engine shutdown
+s94507_1_1,Turbulence encounter
+s94512_1_1,Runway incursion veh/AC/person
+s94512_2_1,Runway incursion veh/AC/person
+s94641_1_1,Powerplant sys/comp malf/fail
+s94641_1_2,Engine shutdown
+s94720_1_1,Wildlife encounter (non-bird)
+s94745_1_1,Turbulence encounter
+s94762_1_2,Wrong surface or wrong airport
+s94762_1_1,Air traffic event
+s94762_2_1,Air traffic event
+s94770_1_1,Ground handling event
+s94839_1_1,Flight control sys malf/fail
+s94878_1_1,Turbulence encounter
+s94889_1_2,Powerplant sys/comp malf/fail
+s94889_1_3,Fire/smoke (non-impact)
+s94889_1_1,Engine shutdown
+s94940_1_1,Cabin safety event
+s95020_1_1,Cabin safety event
+s95064_1_1,Turbulence encounter
+s95132_1_1,Turbulence encounter
+s95216_1_1,Tailstrike
+s95218_1_1,Turbulence encounter
+s95320_1_1,Loss of engine power (total)
+s95321_1_2,Loss of engine power (total)
+s95321_1_1,Uncontained engine failure
+s95321_1_3,Engine shutdown
+s95321_1_4,Powerplant sys/comp malf/fail
+s95345_1_1,Powerplant sys/comp malf/fail
+s95431_1_1,Abnormal runway contact
+s95431_1_2,Tailstrike
+s95481_1_1,Ground collision
+s95481_2_1,Ground collision
+s95552_1_6,Powerplant sys/comp malf/fail
+s95552_1_5,Fire/smoke (non-impact)
+s95632_1_1,Turbulence encounter
+s95804_1_1,Turbulence encounter
+s95831_1_1,Ground collision
+s95831_2_1,Ground collision
+s95885_1_3,Turbulence encounter
+s95885_1_2,Abrupt maneuver
+s95885_1_1,Collision avoidance alert
+s95957_1_1,Fire/smoke (non-impact)
+s95957_1_2,Powerplant sys/comp malf/fail
+s95980_1_1,Turbulence encounter
+s96000_1_1,Ground collision
+s96000_2_1,Ground collision
+s96040_1_1,Ground collision
+s96122_1_1,Ground collision
+s96122_2_1,Ground collision
+s96133_1_1,Ground handling event
+s96147_1_1,Cabin safety event
+s96307_1_3,Fire/smoke (non-impact)
+s96307_1_4,Flight control sys malf/fail
+s96307_1_1,Powerplant sys/comp malf/fail
+s96307_1_2,Loss of engine power (partial)
+s96406_1_2,Near midair/TCAS alert/loss of separation
+s96468_1_1,Ground handling event
+s96472_1_1,Ground collision
+s96472_2_1,Ground collision
+s96503_1_1,Cabin safety event
+s96520_1_1,Turbulence encounter
+s96537_1_1,Sys/Comp malf/fail (non-power)
+s96546_1_2,Air traffic event
+s96546_1_1,Terrain avoidance alert
+s96546_1_3,Navigation error
+s96582_1_1,Ground handling event
+s96614_1_1,Wrong surface or wrong airport
+s96738_1_1,Powerplant sys/comp malf/fail
+s96802_1_1,Turbulence encounter
+s97056_1_1,Powerplant sys/comp malf/fail
+s97065_1_1,Fire/smoke (non-impact)
+s97072_1_3,Evacuation
+s97072_1_2,Landing gear collapse
+s97072_1_1,Sys/Comp malf/fail (non-power)
+s97158_1_1,Ground collision
+s97158_2_1,Ground collision
+s97175_1_1,Ground collision
+s97434_1_1,Turbulence encounter
+s97469_1_1,Cabin safety event
+s97504_1_1,Cabin safety event
+s97653_1_2,Air traffic event
+s97653_1_1,Runway incursion veh/AC/person
+s97877_1_2,Turbulence encounter
+s97898_1_1,Hard landing
+s97980_1_1,Turbulence encounter
+s98079_1_1,Tailstrike
+s98238_1_1,Abnormal runway contact
+s98259_1_1,Abrupt maneuver
+s98289_1_2,Engine shutdown
+s98289_1_3,Loss of engine power (partial)
+s98289_1_4,Uncontained engine failure
+s98336_1_1,Aircraft wake turb encounter
+s98375_1_1,Cabin safety event
+s98424_1_1,Cabin safety event
+s98459_1_1,Cabin safety event
+s98460_1_1,Cabin safety event
+s98494_1_1,Turbulence encounter
+s98501_1_1,Turbulence encounter
+s98733_1_1,Turbulence encounter
+s98734_1_1,Ground handling event
+s98737_1_1,Runway excursion
+s98738_1_1,Turbulence encounter
+s98739_1_1,Cabin safety event
+s98874_1_1,Tailstrike
+s98914_1_1,Landing gear not configured
+s98948_1_1,Turbulence encounter
+s98963_1_1,Ground handling event
+s98982_1_1,Turbulence encounter
+s99006_1_2,Engine shutdown
+s99006_1_1,Powerplant sys/comp malf/fail
+s99013_1_1,Loss of control in flight
+s99042_1_1,Turbulence encounter
+s99050_1_1,Wrong surface or wrong airport
+s99052_1_1,Cabin safety event
+s99058_1_2,Turbulence encounter
+s99084_1_1,Ground collision
+s99084_2_1,Ground collision
+s99088_1_1,Ground collision
+s99088_2_1,Ground collision
+s99199_1_1,Birdstrike
+s99240_1_1,Abnormal runway contact
+s99240_1_2,Runway excursion
+s99249_1_1,Cabin safety event
+s99367_1_4,Other weather encounter
+s99367_1_1,Runway excursion
+s99367_1_2,Landing area overshoot
+s99376_1_2,Ground collision
+s99376_1_1,Collision with terr/obj (non-CFIT) 
+s99486_1_1,Turbulence encounter
+s99521_1_2,Cabin safety event
+s99634_1_1,Hard landing
+s99650_1_1,Ground handling event
+s99668_1_1,Tailstrike
+s99936_1_1,Ground handling event
+s99997_1_1,Turbulence encounter
+s100018_1_1,Airport occurrence
+s100018_2_1,Airport occurrence
+s100023_1_1,Tailstrike
+s100050_1_3,Landing gear collapse
+s100050_1_2,Collision during takeoff/land
+s100050_1_1,Landing area undershoot
+s100050_1_4,Runway excursion
+s100069_1_1,Clear air turbulence encounter
+s100174_1_1,Turbulence encounter
+s100175_1_1,Turbulence encounter
+s100265_1_1,Turbulence encounter
+s100437_1_1,Runway excursion
+s100507_1_1,Birdstrike
+s100540_1_2,Loss of control in flight
+s100540_1_1,Flight control sys malf/fail
+s100545_1_1,Runway excursion
+s100698_1_1,Turbulence encounter
+s100704_1_1,Turbulence encounter
+s100713_1_1,Turbulence encounter
+s100734_1_2,Abrupt maneuver
+s100734_1_1,Cabin safety event
+s100783_1_1,Landing gear collapse
+s100791_1_1,Ground collision
+s100797_1_1,Birdstrike
+s100859_1_1,Turbulence encounter
+s100913_1_1,Turbulence encounter
+s100934_1_1,Ground collision
+s100967_1_1,Electrical system malf/failure
+s101097_1_1,Tailstrike
+s101318_1_1,Part(s) separation from AC
+s101376_1_1,Ground handling event
+s101376_2_1,Ground collision
+s101461_1_1,Turbulence encounter
+s101598_1_1,Turbulence encounter
+s101865_1_1,Sys/Comp malf/fail (non-power)
+s101865_1_2,Landing gear collapse
+s101965_1_1,Fire/smoke (non-impact)
+s102250_1_2,Turbulence encounter
+s102304_1_1,Cabin safety event
+s102469_1_1,Turbulence encounter
+s102620_1_4,Abrupt maneuver
+s102652_1_2,Powerplant sys/comp malf/fail
+s102768_1_1,Turbulence encounter
+s102773_1_1,Cabin safety event
+s102835_1_1,Turbulence encounter
+s102901_1_1,Fire/smoke (non-impact)
+s103049_1_1,Air traffic event
+s103049_2_1,Near midair/TCAS alert/loss of separation
+s103134_1_1,Ground collision
+s103134_2_1,Ground collision
+s103164_1_1,Ground collision
+s103275_1_5,Abrupt maneuver
+s103275_1_1,Runway incursion veh/AC/person
+s103275_1_2,Comm system malf/failure
+s103275_1_3,Course deviation
+s103275_1_4,Air traffic event
+s103275_2_1,Air traffic event
+s103350_1_1,Turbulence encounter
+s103407_1_2,Loss of engine power (partial)
+s103407_1_3,Ditching
+s103420_1_1,Turbulence encounter
+s103537_1_2,Abrupt maneuver
+s103753_1_1,Evacuation
+s103756_1_1,Turbulence encounter
+s103762_1_1,Tailstrike
+s103922_1_1,Ground collision
+s103969_1_3,Preflight or dispatch event
+s103969_1_4,Miscellaneous/other
+s104013_1_1,Turbulence encounter
+s104015_1_1,Tailstrike
+s104029_1_2,Fire/smoke (non-impact)
+s104029_1_3,Powerplant sys/comp malf/fail
+s104029_1_4,Loss of engine power (partial)
+s104029_1_6,Birdstrike
+s104029_1_5,Engine shutdown
+s104043_1_1,Tailstrike
+s104064_1_1,Ground collision
+s104064_2_1,Ground collision
+s104153_1_1,Turbulence encounter
+s104161_1_3,Comm system malf/failure
+s104355_1_1,Aircraft structural failure
+s104393_1_1,Tailstrike
+s104463_1_3,Ground collision
+s104463_2_1,Ground collision
+s104551_1_1,Tailstrike
+s104596_1_1,Landing gear collapse
+s105167_1_1,Turbulence encounter
+s105216_1_1,Wrong surface or wrong airport
+s105303_1_1,Wrong surface or wrong airport
+s105307_1_1,Cabin safety event
+s105497_1_2,Abnormal runway contact
+s105714_1_2,Tailstrike
+s105738_1_1,Flight control sys malf/fail
+s105749_1_1,Runway excursion
+s105801_1_1,Turbulence encounter
+s105843_1_1,Turbulence encounter
+s105884_1_1,Turbulence encounter
+s105895_1_1,Turbulence encounter
+s105950_1_2,Ground collision
+s105950_2_1,Ground collision
+s106004_1_1,Flight control sys malf/fail
+s106077_1_1,Runway excursion
+s106083_1_1,Turbulence encounter
+s106279_1_1,Turbulence encounter
+s106309_1_2,Abrupt maneuver
+s106329_1_1,Birdstrike
+s106401_1_1,Turbulence encounter
+s106414_1_1,Turbulence encounter
+s106439_1_1,Turbulence encounter
+s106472_1_1,Turbulence encounter
+s106517_1_2,Ground handling event
+s106517_1_1,Prop/jet/rotor blast/suction
+s106534_1_2,Ground collision
+s106534_2_1,Ground collision
+s106577_1_1,Runway incursion veh/AC/person
+s106577_1_2,Runway incursion veh/AC/person
+s106577_2_1,Runway incursion veh/AC/person
+s106632_1_1,Runway incursion veh/AC/person
+s106632_2_1,Runway incursion veh/AC/person
+s106680_1_1,Runway incursion veh/AC/person
+s106680_2_1,Near midair/TCAS alert/loss of separation
+s106723_1_2,Turbulence encounter
+s106734_1_1,Altitude deviation
+s106744_1_1,Turbulence encounter
+s106768_1_1,Air traffic event
+s106768_2_2,Runway incursion veh/AC/person
+s106768_2_1,Air traffic event
+s106779_1_1,Runway incursion veh/AC/person
+s106804_1_2,Ground handling event
+s106806_1_2,Runway incursion veh/AC/person
+s106815_1_1,Turbulence encounter
+s106933_1_1,Turbulence encounter
+s106964_1_2,Tailstrike
+s107036_1_1,Tailstrike
+s107126_1_1,Turbulence encounter
+s135369_1_1,Tailstrike
+s192290_1_1,Turbulence encounter
+s192293_1_1,Turbulence encounter
+s192485_1_1,Landing gear not configured
+s192485_1_3,Sys/Comp malf/fail (non-power)
+s192485_1_2,Abnormal runway contact
+s192493_1_2,Fire/smoke (non-impact)
+s192698_1_1,Turbulence encounter
+s192742_1_1,Turbulence encounter
+s192743_1_1,Turbulence encounter
+s192744_1_1,Hard landing
+s192791_1_3,Near midair/TCAS alert/loss of separation
+s192791_1_4,Abrupt maneuver
+s192791_1_2,Air traffic event
+s192847_1_2,Air traffic event
+s192847_2_1,Air traffic event
+s192860_1_4,Aircraft maintenance event
+s192860_1_3,Landing gear not configured
+s192860_1_2,Aircraft structural failure
+s192860_1_1,Landing gear not configured
+s192864_1_1,Turbulence encounter
+s192883_1_1,Electrical system malf/failure
+s192903_1_2,Sys/Comp malf/fail (non-power)
+s192903_1_1,Landing gear collapse
+s192927_1_1,Turbulence encounter
+s192959_1_1,Turbulence encounter
+s193031_1_1,Turbulence encounter
+s193129_1_1,Turbulence encounter
+s193179_1_2,Cabin safety event
+s193179_1_1,Turbulence encounter
+s193196_1_1,Abnormal runway contact
+s193204_1_2,Fire/smoke (non-impact)
+s193272_1_3,Fire/smoke (non-impact)
+s193272_1_2,Powerplant sys/comp malf/fail
+s193314_1_1,Air traffic event
+s193314_2_1,Air traffic event
+s193459_1_2,Ground collision
+s193561_1_1,Birdstrike
+s193617_1_2,Part(s) separation from AC
+s193637_1_1,Tailstrike
+s193682_1_2,Fire/smoke (non-impact)
+s193765_1_1,Ground collision
+s193765_2_1,Ground collision
+s193768_1_1,Flight control sys malf/fail
+s193772_1_1,Runway excursion
+s193784_1_1,Turbulence encounter
+s193898_1_2,Loss of control on ground
+s193898_1_1,Landing gear collapse
+s193920_1_1,Turbulence encounter
+s193963_1_1,Turbulence encounter
+s194001_1_1,Turbulence encounter
+s194028_1_1,Turbulence encounter
+s194029_1_1,Turbulence encounter
+s194114_1_1,Runway incursion veh/AC/person
+s194114_2_1,Runway incursion veh/AC/person
+s194114_3_1,Runway incursion veh/AC/person
+s194114_4_2,Runway incursion veh/AC/person
+s194114_5_1,Runway incursion veh/AC/person
+s194158_1_1,Turbulence encounter
+s194260_1_1,Uncontained engine failure
+s194423_1_1,Flight control sys malf/fail
+s194544_1_1,Wrong surface or wrong airport
+s194718_1_1,Abrupt maneuver
+s194782_1_2,Ground collision
+s194782_2_1,Ground collision
+s194848_1_1,Turbulence encounter
+s194881_1_1,Turbulence encounter
+s194882_1_1,Turbulence encounter
+s194995_1_1,Turbulence encounter
+s195021_1_1,Miscellaneous/other
+s195036_1_1,Ground collision
+s195036_2_1,Ground collision
+s195092_1_1,Ground collision
+s195092_2_1,Ground collision
+s195189_1_2,Abrupt maneuver
+s195189_1_1,Near midair/TCAS alert/loss of separation
+s195210_1_2,Wrong surface or wrong airport
+s195412_1_1,Tailstrike
+s195438_1_1,Turbulence encounter
+s195439_1_1,Turbulence encounter
+s195444_1_1,Aircraft structural failure
+s195444_1_2,Part(s) separation from AC
+s195519_1_1,Turbulence encounter
+s195527_1_2,Birdstrike
+s195532_1_1,Turbulence encounter
+s195541_1_1,Turbulence encounter
+s199406_1_1,Turbulence encounter
+s199449_1_1,Aircraft structural failure
+s199530_1_3,Evacuation
+s199530_1_5,Loss of engine power (partial)
+s199538_1_1,Tailstrike
+s199575_1_1,Turbulence encounter
+s199620_1_1,Midair collision
+s199620_2_1,Midair collision
+s199632_1_1,Powerplant sys/comp malf/fail
+s199653_1_1,Ground collision
+s199653_2_1,Ground collision
+s199663_1_1,Ground collision
+s199703_1_1,Turbulence encounter
+s199820_1_1,Turbulence encounter
+s199887_1_1,Wrong surface or wrong airport
+s199959_1_1,Turbulence encounter
+s200028_1_3,Loss of engine power (partial)
+s200028_1_2,Evacuation
+s200055_1_1,Turbulence encounter
+s200101_1_1,Windshear or thunderstorm
+s200101_1_2,Other weather encounter
+s200304_1_2,Abrupt maneuver
+s200337_1_1,Turbulence encounter
+s200351_1_1,Turbulence encounter
+s200361_1_1,Turbulence encounter
+s200362_1_1,Turbulence encounter
+s200379_1_1,Turbulence encounter
+s200488_1_1,Tailstrike
+s200574_1_1,Ground collision
+s200574_2_1,Ground collision
+s200619_1_1,Prop/jet/rotor blast/suction
+s200620_1_2,Turbulence encounter
+s200627_1_1,Turbulence encounter
+s200663_1_2,Sys/Comp malf/fail (non-power)
+s200742_1_1,Tailstrike
+s200898_1_1,Near midair/TCAS alert/loss of separation
+s200899_1_1,Turbulence encounter
+s200930_1_1,Turbulence encounter
+s201001_1_1,Turbulence encounter
+s201780_1_1,Turbulence encounter
+s202069_1_1,Flight control sys malf/fail
+s202083_1_1,Ground collision
+s202083_2_1,Ground collision
+s202310_1_1,Hard landing
+s202353_1_1,Loss of control on ground
+s202424_1_1,Tailstrike
+s202559_1_1,Abnormal runway contact
+s202695_1_1,Prop/jet/rotor blast/suction
+s202707_1_1,Turbulence encounter
+s202721_1_1,Turbulence encounter
+s202835_1_1,Turbulence encounter
+s203395_1_1,Tailstrike
+s203413_1_1,Turbulence encounter

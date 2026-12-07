@@ -1,0 +1,1612 @@
+f73185_1_3,Manufacturer
+f73185_1_2,Manufacturer
+f73185_1_1,Fatigue/wear/corrosion
+f73240_1_3,Related operating info
+f73240_1_4,Not attained/maintained
+f73240_1_6,Not specified
+f73240_1_8,Related operating info
+f73240_1_9,Not specified
+f73240_1_10,Design
+f73240_1_5,Effect on personnel
+f73240_1_2,FAA/Regulator
+f73240_1_11,Passenger
+f73240_1_7,Airport
+f73240_1_1,Effect on equipment
+f73279_1_1,Flight crew
+f73279_1_2,Not attained/maintained
+f73279_1_4,Pilot
+f73279_1_9,Emergency services
+f73279_1_10,Effect on operation
+f73279_1_6,Pilot
+f73279_1_7,Pilot
+f73279_1_5,Flight crew
+f73279_1_3,Effect on equipment
+f73279_1_8,Flight crew
+f73351_1_1,Incorrect use/operation
+f73351_1_15,Availability of related info
+f73351_1_7,Not specified
+f73351_1_5,Pilot
+f73351_1_3,Flight crew
+f73351_1_4,Flight crew
+f73351_1_11,Operator
+f73351_1_12,Operator
+f73351_1_13,FAA/Regulator
+f73351_1_14,Operator
+f73351_1_9,Unknown/Not determined
+f73351_1_8,Not installed/available
+f73351_1_6,Operator
+f73351_1_2,Pilot
+f73377_1_2,Awareness of condition
+f73377_1_3,Effect on operation
+f73377_1_1,Flight crew
+f73390_1_1,ATC personnel
+f73390_1_3,ATC personnel
+f73390_1_2,ATC personnel
+f73421_1_1,Malfunction
+f73579_1_2,Operator
+f73579_1_3,Not specified
+f73579_1_1,Cabin crew
+f73693_1_3,Effect on personnel
+f73693_1_1,Compliance w/ procedure
+f73693_1_2,Passenger
+f73707_1_1,Incorrect use/operation
+f73707_1_3,Contributed to outcome
+f73707_1_2,Flight crew
+f73775_1_1,Incorrect use/operation
+f73775_1_3,Incorrect use/operation
+f73775_1_4,Copilot
+f73775_1_5,Effect on operation
+f73775_1_2,Copilot
+f73789_1_2,Pilot
+f73789_1_1,Pilot
+f73789_1_3,Pilot
+f73789_1_4,Operator
+f73830_1_4,Not specified
+f73830_1_2,Pilot
+f73830_1_3,Not specified
+f73830_1_1,Incorrect use/operation
+f73886_1_1,Flight crew
+f73886_1_2,Incorrect use/operation
+f73916_1_1,Effect on personnel
+f73960_1_1,ATC personnel
+f73960_2_1,ATC personnel
+f74001_1_1,Malfunction
+f74022_1_2,Fluid condition
+f74022_1_1,Malfunction
+f74026_1_1,ATC personnel
+f74026_2_1,ATC personnel
+f74081_1_1,Effect on personnel
+f74081_1_3,Other
+f74081_1_2,Other
+f74081_1_4,Other
+f74250_1_1,Not specified
+f74250_1_2,Passenger
+f74266_1_1,Fatigue/wear/corrosion
+f74266_1_2,Failure
+f74357_1_1,Effect on personnel
+f74362_1_1,Effect on personnel
+f74362_1_2,Response/compensation
+f74362_1_3,Passenger
+f74388_1_1,Effect on personnel
+f74404_1_1,Damaged/degraded
+f74404_1_2,Fatigue/wear/corrosion
+f74404_1_3,Incorrect service/maintenance
+f74453_1_1,Effect on personnel
+f74461_1_1,Contributed to outcome
+f74462_1_1,ATC personnel
+f74462_1_2,ATC personnel
+f74462_2_1,ATC personnel
+f74462_2_2,ATC personnel
+f74483_1_1,Effect on personnel
+f74617_1_2,Awareness of condition
+f74617_1_4,Flt operations/dispatcher
+f74617_1_6,Flight crew
+f74617_1_7,ATC personnel
+f74617_1_1,Effect on operation
+f74617_1_5,Flight crew
+f74617_1_3,Flt operations/dispatcher
+f74683_1_1,Fatigue/wear/corrosion
+f74697_1_1,Damaged/degraded
+f74701_1_2,Damaged/degraded
+f74701_1_1,Manufacturer
+f74770_1_1,Fatigue/wear/corrosion
+f74770_1_2,Failure
+f74777_1_1,Unknown/Not determined
+f74805_1_1,Cabin crew
+f74928_1_2,Flight crew
+f74928_1_5,Contributed to outcome
+f74928_1_6,Decision related to condition
+f74928_1_3,Availability of related info
+f74928_1_9,Not specified
+f74928_1_1,Flight crew
+f74928_1_4,Availability of related info
+f74928_1_7,Instructor/check pilot
+f74928_1_8,Flight crew
+f74929_1_1,Effect on personnel
+f74940_1_1,Flight crew
+f74940_1_2,Flight crew
+f74940_1_5,Not specified
+f74973_1_1,Effect on personnel
+f74981_1_4,Operator
+f74981_1_2,Pilot
+f74981_1_1,Pilot
+f74981_1_3,Pilot
+f74981_1_5,Operator
+f74997_1_1,Effect on operation
+f75064_1_1,Effect on equipment
+f75093_1_1,Effect on personnel
+f75163_1_2,Effect on operation
+f75163_1_1,Pilot
+f75179_1_1,ATC personnel
+f75179_1_2,ATC personnel
+f75196_1_1,Other
+f75207_1_5,Not specified
+f75207_1_3,Incorrect service/maintenance
+f75207_1_4,Unintentional use/operation
+f75207_1_2,Malfunction
+f75207_1_1,Fatigue/wear/corrosion
+f75258_1_2,Operator
+f75258_1_1,Malfunction
+f75258_1_4,Capability exceeded
+f75258_1_3,Incorrect use/operation
+f75267_1_1,Incorrect service/maintenance
+f75267_1_2,Failure
+f75293_1_3,Flight crew
+f75293_1_2,Flight crew
+f75293_1_1,Incorrect use/operation
+f75293_1_4,Pilot
+f75365_1_3,Compliance w/ procedure
+f75365_1_2,Pilot
+f75365_1_1,Incorrect use/operation
+f75370_1_1,Flight crew
+f75370_1_2,Ground crew
+f75388_1_3,Incorrect service/maintenance
+f75388_1_2,Fatigue/wear/corrosion
+f75388_1_1,Damaged/degraded
+f75393_1_1,Effect on personnel
+f75481_1_1,Not specified
+f75490_1_1,Effect on equipment
+f75490_1_2,Design
+f75490_1_3,Damaged/degraded
+f75525_1_1,Pilot
+f75525_2_1,Pilot of other aircraft
+f75585_1_2,ATC personnel
+f75585_1_3,ATC personnel
+f75585_1_1,ATC personnel
+f75585_1_4,ATC
+f75585_2_1,ATC personnel
+f75585_2_2,ATC personnel
+f75585_2_4,ATC
+f75585_2_3,ATC personnel
+f75605_1_1,ATC
+f75605_1_2,ATC personnel
+f75605_2_1,ATC
+f75605_2_2,ATC personnel
+f75649_1_1,Effect on personnel
+f75710_1_1,Ground crew
+f75710_1_3,Contributed to outcome
+f75710_1_2,Ground crew
+f75802_1_2,ATC personnel
+f75802_1_1,ATC personnel
+f75802_2_2,ATC personnel
+f75802_2_1,ATC personnel
+f75830_1_1,Effect on personnel
+f75831_1_1,Malfunction
+f75831_1_2,Effect on equipment
+f75832_1_1,Cabin crew
+f75905_1_2,Failure
+f75905_1_1,Malfunction
+f75909_1_1,ATC personnel
+f75909_2_1,ATC personnel
+f75952_1_1,Effect on personnel
+f75952_1_4,Not used/operated
+f75952_1_2,Effect on operation
+f75952_1_3,Not specified
+f75964_1_2,ATC
+f75964_1_1,ATC personnel
+f75964_2_2,ATC
+f75964_2_1,ATC personnel
+f75990_1_1,ATC personnel
+f75990_2_1,ATC personnel
+f76023_1_2,Maintenance provider
+f76023_1_4,Design
+f76023_1_1,Incorrect service/maintenance
+f76023_1_3,Manufacturer
+f76023_1_5,FAA/Regulator
+f76055_1_3,Damaged/degraded
+f76055_1_1,Fatigue/wear/corrosion
+f76055_1_2,Failure
+f76081_1_1,Malfunction
+f76081_1_2,Unknown/Not determined
+f76105_1_1,ATC personnel
+f76105_1_4,ATC personnel
+f76105_1_3,ATC personnel
+f76105_1_2,Cabin crew
+f76105_2_1,ATC personnel
+f76105_2_2,Cabin crew
+f76105_2_3,ATC personnel
+f76105_2_4,ATC personnel
+f76110_1_1,Awareness of condition
+f76224_1_1,Flight crew
+f76224_1_2,Flight crew
+f76224_2_2,Pilot of other aircraft
+f76224_2_1,Pilot of other aircraft
+f76340_1_1,Malfunction
+f76340_1_2,Unknown/Not determined
+f76498_1_3,Effect on operation
+f76498_1_2,Flight crew
+f76498_1_1,ATC personnel
+f76628_1_1,Ground crew
+f76628_1_2,Effect on equipment
+f76666_1_1,Effect on personnel
+f76699_1_1,Not specified
+f76871_1_1,Effect on equipment
+f76906_1_1,Not attained/maintained
+f76925_1_1,Contributed to outcome
+f76925_1_2,Flight crew
+f77100_1_1,Copilot
+f77100_1_2,Copilot
+f77224_1_2,ATC personnel
+f77224_1_3,ATC personnel
+f77224_1_1,Pilot of other aircraft
+f77224_2_2,ATC personnel
+f77224_2_1,Pilot
+f77224_2_3,ATC personnel
+f77318_1_3,ATC
+f77318_1_5,ATC personnel
+f77318_1_2,ATC personnel
+f77318_1_4,ATC personnel
+f77318_1_6,Pilot of other aircraft
+f77318_1_1,ATC personnel
+f77318_2_6,Pilot
+f77318_2_4,ATC personnel
+f77318_2_2,ATC personnel
+f77318_2_1,ATC personnel
+f77318_2_5,ATC
+f77318_2_3,ATC personnel
+f77425_1_1,Malfunction
+f77447_1_1,Malfunction
+f77501_1_1,Passenger
+f77615_1_1,Malfunction
+f77677_1_2,Manufacturer
+f77677_1_1,Fatigue/wear/corrosion
+f77725_1_1,Ground crew
+f77726_1_3,Not specified
+f77726_1_2,Maintenance personnel
+f77726_1_1,Maintenance personnel
+f77755_1_1,Effect on equipment
+f77795_1_3,ATC personnel
+f77795_1_2,ATC personnel
+f77795_1_1,ATC personnel
+f77795_2_2,ATC personnel
+f77795_2_3,ATC personnel
+f77795_2_1,ATC personnel
+f77823_1_1,Effect on equipment
+f77874_1_1,Inoperative
+f77874_1_5,Effect on equipment
+f77874_1_2,Ground crew
+f77874_1_4,Not specified
+f77874_1_3,Operator
+f77907_1_1,Effect on personnel
+f77931_1_1,Passenger
+f77934_1_1,Contributed to outcome
+f77963_1_2,Copilot
+f77963_1_1,Copilot
+f77963_2_2,Pilot of other aircraft
+f77963_2_1,Pilot of other aircraft
+f77974_1_1,ATC personnel
+f77974_2_1,ATC personnel
+f78035_1_1,Ground crew
+f78035_2_1,Ground crew
+f78072_1_4,Malfunction
+f78072_1_1,Malfunction
+f78072_1_2,Pilot
+f78072_1_6,Manufacturer
+f78072_1_3,Pilot
+f78072_1_5,Pilot
+f78108_1_2,Maintenance personnel
+f78108_1_1,Incorrect service/maintenance
+f78199_1_3,ATC personnel
+f78199_1_2,ATC personnel
+f78199_1_1,ATC personnel
+f78285_1_1,Pilot
+f78285_1_2,Decision related to condition
+f78289_1_1,Airport personnel
+f78311_1_1,Malfunction
+f78390_1_1,Effect on personnel
+f78397_1_1,Ground crew
+f78457_1_2,Accuracy of related info
+f78457_1_1,Effect on equipment
+f78572_1_4,Flight crew
+f78572_1_6,Design
+f78572_1_3,Inoperative
+f78572_1_2,Damaged/degraded
+f78572_1_1,Damaged/degraded
+f78572_1_5,Design
+f78574_1_1,Unknown/Not determined
+f78574_1_2,Not attained/maintained
+f78652_1_1,Pilot
+f78655_1_2,ATC personnel
+f78655_1_4,ATC
+f78655_1_3,ATC personnel
+f78655_1_1,ATC personnel
+f78668_1_2,Flight crew
+f78668_1_4,ATC personnel
+f78668_1_1,Pilot
+f78668_1_3,ATC personnel
+f78703_1_1,Effect on personnel
+f78707_1_1,Cabin crew
+f78712_1_1,Flight crew
+f78712_1_2,ATC personnel
+f78712_2_1,ATC personnel
+f78712_2_2,Flight crew
+f78737_1_2,Incorrect service/maintenance
+f78737_1_1,Cabin crew
+f78755_1_1,Incorrect service/maintenance
+f78755_1_2,Maintenance personnel
+f78757_1_1,Incorrect use/operation
+f78757_1_2,Pilot
+f78757_1_3,Pilot
+f78782_1_2,Airport personnel
+f78782_1_4,Contributed to outcome
+f78782_1_1,Airport
+f78782_1_5,Compliance w/ procedure
+f78782_1_3,Damaged/degraded
+f78796_1_1,Damaged/degraded
+f78835_1_2,Flight crew
+f78835_1_1,Ability to respond/compensate
+f78835_1_3,Pilot of other aircraft
+f78835_2_1,Ability to respond/compensate
+f78835_2_2,Pilot of other aircraft
+f78835_2_3,Pilot
+f78886_1_1,Contributed to outcome
+f78892_1_1,Effect on personnel
+f78971_1_1,Cabin crew
+f78976_1_2,Flight crew
+f78976_1_1,Flight crew
+f78976_1_5,Incorrect use/operation
+f78976_1_6,Incorrect use/operation
+f78976_1_3,Flight crew
+f78976_1_7,Flight crew
+f78976_1_4,Flight crew
+f79002_1_3,Copilot
+f79002_1_1,Pilot
+f79002_1_2,Pilot
+f79069_1_1,Contributed to outcome
+f79072_1_1,Effect on personnel
+f79093_1_1,Pilot
+f79093_2_1,Pilot of other aircraft
+f79121_1_4,Inadequate inspection
+f79121_1_2,Not specified
+f79121_1_3,Design
+f79121_1_1,Failure
+f79125_1_1,ATC personnel
+f79125_1_2,ATC personnel
+f79125_2_2,ATC personnel
+f79125_2_1,ATC personnel
+f79212_1_2,Passenger
+f79212_1_1,Effect on personnel
+f79293_1_2,Failure
+f79293_1_6,Maintenance personnel
+f79293_1_3,Inadequate inspection
+f79293_1_1,Damaged/degraded
+f79293_1_4,Operator
+f79293_1_5,Maintenance personnel
+f79316_1_1,Effect on personnel
+f79318_1_3,Design
+f79318_1_7,Incorrect service/maintenance
+f79318_1_1,Malfunction
+f79318_1_6,Damaged/degraded
+f79318_1_4,Fluid condition
+f79318_1_2,Fatigue/wear/corrosion
+f79318_1_5,Incorrect use/operation
+f80775_1_1,Effect on personnel
+f80835_1_3,Manufacturer
+f80835_1_2,Related maintenance info
+f80835_1_1,Capability exceeded
+f80839_1_1,Incorrect use/operation
+f80858_1_1,ATC personnel
+f80858_2_1,ATC personnel
+f80911_1_1,Effect on personnel
+f80926_1_1,Pilot
+f80926_1_2,Ability to respond/compensate
+f80953_1_1,Ground crew
+f81120_1_1,Pilot of other aircraft
+f81120_1_2,Pilot of other aircraft
+f81120_2_1,Flight crew
+f81120_2_2,Flight crew
+f81288_1_1,Awareness of condition
+f81417_1_1,Failure
+f81436_1_1,ATC personnel
+f81436_1_2,ATC personnel
+f81436_2_1,ATC personnel
+f81436_2_2,ATC personnel
+f81641_1_1,Malfunction
+f81683_1_2,Maintenance personnel
+f81683_1_3,Maintenance personnel
+f81683_1_1,Maintenance personnel
+f81764_1_1,Passenger
+f81764_1_2,Contributed to outcome
+f81900_1_4,Capability exceeded
+f81900_1_1,Damaged/degraded
+f81900_1_3,Damaged/degraded
+f81900_1_2,Capability exceeded
+f81900_1_5,Effect on equipment
+f81941_1_1,Effect on personnel
+f81941_1_2,Cabin crew
+f82022_1_4,Inadequate inspection
+f82022_1_1,Incorrect service/maintenance
+f82022_1_2,Fatigue/wear/corrosion
+f82022_1_3,Failure
+f82098_1_2,Ground crew
+f82098_1_1,Not specified
+f82120_1_1,Passenger
+f82120_1_2,Effect on operation
+f82141_1_6,Design
+f82141_1_2,Capability exceeded
+f82141_1_3,Failure
+f82141_1_5,Related maintenance info
+f82141_1_1,Damaged/degraded
+f82141_1_4,Fatigue/wear/corrosion
+f82185_1_3,Manufacturer
+f82185_1_2,Damaged/degraded
+f82185_1_1,Capability exceeded
+f82185_1_4,Manufacturer
+f82185_1_5,Manufacturer
+f82465_1_1,Effect on personnel
+f82465_1_2,Pilot
+f82481_1_1,Effect on equipment
+f82486_1_3,ATC personnel
+f82486_1_1,ATC personnel
+f82486_1_2,ATC personnel
+f82486_2_2,ATC personnel
+f82486_2_3,ATC personnel
+f82486_2_1,ATC personnel
+f82515_1_2,Pilot of other aircraft
+f82515_1_1,Pilot of other aircraft
+f82515_2_1,Pilot
+f82515_2_2,Pilot
+f82620_1_3,Other
+f82620_1_2,Other
+f82620_1_1,Other institution/organization
+f82696_1_1,Contributed to outcome
+f82696_1_2,Ground crew
+f82832_1_5,Flight crew
+f82832_1_2,Awareness of condition
+f82832_1_1,Decision related to condition
+f82832_1_4,ATC personnel
+f82832_1_3,ATC personnel
+f82833_1_1,Ground crew
+f82849_1_1,Incorrect service/maintenance
+f82849_1_2,Manufacturer
+f82916_1_3,Maintenance personnel
+f82916_1_1,Maintenance personnel
+f82916_1_2,Maintenance personnel
+f82938_1_1,Maintenance personnel
+f82938_1_2,Maintenance personnel
+f82938_1_3,Related maintenance info
+f82945_1_3,Not used/operated
+f82945_1_2,Cabin crew
+f82945_1_1,Contributed to outcome
+f82961_1_1,Effect on equipment
+f82964_1_1,Effect on personnel
+f82993_1_1,Cabin crew
+f82993_1_2,Effect on operation
+f83014_1_2,Cabin crew
+f83014_1_1,Passenger
+f83018_1_1,Effect on personnel
+f83099_1_1,Failure
+f83099_1_2,Manufacturer
+f83101_1_2,Manufacturer
+f83101_1_1,Failure
+f83196_1_1,Effect on personnel
+f83331_1_3,Not specified
+f83331_1_2,Training organization
+f83331_1_1,Flight crew
+f83351_1_1,Effect on personnel
+f83410_1_1,Effect on personnel
+f83518_1_2,ATC
+f83518_1_1,Airport
+f83603_1_1,Effect on personnel
+f83603_1_2,Incorrect use/operation
+f83603_1_3,ATC personnel
+f83603_1_4,Operator
+f83801_1_1,Flight crew
+f83801_1_2,Flight crew
+f83801_2_2,Pilot of other aircraft
+f83801_2_1,Pilot of other aircraft
+f83805_1_1,Failure
+f83805_1_2,Manufacturer
+f83891_1_1,Effect on personnel
+f83927_1_1,Effect on personnel
+f83950_1_2,Effect on operation
+f83950_1_1,Pilot
+f84047_1_3,Inoperative
+f84047_1_4,Not installed/available
+f84047_1_2,Capability exceeded
+f84047_1_1,Damaged/degraded
+f84369_1_1,Failure
+f84369_1_2,Decision related to condition
+f84369_1_3,Passenger
+f84479_1_3,Incorrect use/operation
+f84479_1_1,Incorrect service/maintenance
+f84479_1_2,Incorrect use/operation
+f84541_1_1,Effect on operation
+f84594_1_1,Passenger
+f84594_1_2,Decision related to condition
+f84946_1_5,Operator
+f84946_1_4,Flight crew
+f84946_1_3,Flight crew
+f84946_1_2,Flight crew
+f84946_1_1,Not attained/maintained
+f84946_1_6,FAA/Regulator
+f85132_1_1,Effect on personnel
+f85253_1_1,Effect on equipment
+f85360_1_2,Cabin crew
+f85360_1_1,Effect on personnel
+f85533_1_2,Fatigue/wear/corrosion
+f85533_1_1,Incorrect service/maintenance
+f85913_1_1,Effect on personnel
+f85952_1_1,Operator
+f85952_1_2,Ground crew
+f86093_1_3,Flight crew
+f86093_1_1,Pilot
+f86093_1_2,Flight crew
+f86261_1_2,Incorrect use/operation
+f86261_1_1,Effect on personnel
+f86268_1_2,Pilot
+f86268_1_1,Pilot
+f86268_1_3,Pilot
+f86270_1_1,Effect on equipment
+f86270_1_2,Not installed/available
+f86396_1_1,Damaged/degraded
+f86396_1_2,Manufacturer
+f86416_1_1,Flight crew
+f86417_1_1,Effect on equipment
+f86601_1_2,Pilot
+f86601_1_1,Capability exceeded
+f86758_1_3,FAA/Regulator
+f86758_1_4,Other
+f86758_1_6,Damaged/degraded
+f86758_1_1,Operator
+f86758_1_2,Other
+f86758_1_5,Damaged/degraded
+f86758_1_7,Attain/maintain not possible
+f86792_1_1,Related operating info
+f86792_2_2,Pilot
+f86792_2_1,Related operating info
+f86861_1_1,Ground crew
+f86861_1_2,Ground crew
+f86905_1_2,Cabin crew
+f86905_1_1,Cabin crew
+f86932_1_1,Cabin crew
+f86939_1_1,Malfunction
+f86939_1_2,Operator
+f87196_1_1,Pilot
+f87472_1_1,Effect on personnel
+f87548_1_2,Pilot
+f87548_1_1,Not attained/maintained
+f87548_1_3,Pilot
+f87780_1_12,FAA/Regulator
+f87780_1_11,Operator
+f87780_1_9,Pilot
+f87780_1_8,Copilot
+f87780_1_1,Not attained/maintained
+f87780_1_4,Flight crew
+f87780_1_5,Pilot
+f87780_1_10,Copilot
+f87780_1_7,Accuracy of related info
+f87780_1_13,Related maintenance info
+f87780_1_6,Awareness of condition
+f87780_1_3,Incorrect use/operation
+f87780_1_2,Flight crew
+f87932_1_1,Malfunction
+f87932_1_2,Unknown/Not determined
+f88165_1_1,Contributed to outcome
+f88222_1_1,Fatigue/wear/corrosion
+f88290_1_3,Flight crew
+f88290_1_2,Flight crew
+f88290_1_1,Flight crew
+f88290_1_4,Flight crew
+f88458_1_1,Effect on personnel
+f88465_1_1,Flight crew
+f88574_1_1,Incorrect use/operation
+f88584_1_1,Effect on equipment
+f88637_1_1,Effect on equipment
+f88637_1_2,Damaged/degraded
+f88637_1_3,Damaged/degraded
+f88654_1_1,Pilot
+f88662_1_1,Malfunction
+f88664_1_1,Effect on personnel
+f88667_1_1,Flight crew
+f88667_1_4,ATC personnel
+f88667_1_5,Effect on operation
+f88667_1_2,Flight crew
+f88667_1_3,Flight crew
+f88755_1_1,Airport personnel
+f88786_1_8,Not used/operated
+f88786_1_9,Unknown/Not determined
+f88786_1_6,Training organization
+f88786_1_5,Awareness of condition
+f88786_1_4,Flight crew
+f88794_1_1,Effect on personnel
+f88921_1_3,Pilot
+f88921_1_1,Pilot
+f88921_1_2,Flight crew
+f88921_1_4,Incorrect use/operation
+f88944_1_1,Effect on personnel
+f89111_1_4,ATC personnel
+f89111_1_1,ATC personnel
+f89111_1_3,ATC personnel
+f89111_1_2,ATC personnel
+f89111_1_5,Ability to respond/compensate
+f89111_2_3,ATC personnel
+f89111_2_2,ATC personnel
+f89111_2_1,ATC personnel
+f89175_1_1,Cabin crew
+f89211_1_2,Pilot
+f89211_1_1,Pilot
+f89220_1_3,Flight crew
+f89220_1_5,ATC
+f89220_1_1,ATC personnel
+f89220_1_4,ATC
+f89220_1_2,Flight crew
+f89300_1_1,Contributed to outcome
+f89346_1_2,Manufacturer
+f89346_1_1,Fatigue/wear/corrosion
+f89484_1_1,Malfunction
+f89499_1_1,Pilot
+f89499_1_2,Response/compensation
+f89527_1_1,Cabin crew
+f89657_1_2,Maintenance personnel
+f89657_1_7,Related maintenance info
+f89657_1_1,Maintenance personnel
+f89657_1_3,Incorrect service/maintenance
+f89657_1_6,Failure
+f89657_1_5,Failure
+f89657_1_4,Incorrect service/maintenance
+f89806_1_1,Pilot
+f89879_1_1,Ground crew
+f89879_1_2,Ground crew
+f89880_1_1,Ground crew
+f89880_1_2,Contributed to outcome
+f89880_1_3,Effect on operation
+f89887_1_1,Effect on equipment
+f89910_1_1,ATC personnel
+f89910_1_2,ATC
+f89910_1_3,FAA/Regulator
+f89956_1_1,Effect on operation
+f89973_1_1,Capability exceeded
+f89983_1_1,Capability exceeded
+f90092_1_1,Copilot
+f90092_1_2,Copilot
+f90094_1_2,Manufacturer
+f90094_1_3,Not specified
+f90094_1_1,Fatigue/wear/corrosion
+f90120_1_1,Maintenance personnel
+f90189_1_1,Ground crew
+f90212_1_1,Pilot of other aircraft
+f90212_2_1,Pilot
+f90240_1_2,Capability exceeded
+f90240_1_1,Failure
+f90269_1_1,Incorrect use/operation
+f90290_1_1,Pilot of other aircraft
+f90290_1_2,Not specified
+f90290_2_1,Pilot
+f90290_2_2,Not specified
+f90413_1_1,Pilot
+f90413_2_1,Pilot of other aircraft
+f90493_1_1,Effect on personnel
+f90507_1_1,Contributed to outcome
+f90607_1_1,Effect on personnel
+f90712_1_1,Malfunction
+f90712_1_4,Maintenance personnel
+f90743_1_1,ATC personnel
+f90743_2_1,Pilot
+f90743_2_2,ATC personnel
+f90744_1_1,Effect on personnel
+f90773_1_1,Failure
+f90773_1_2,Inadequate inspection
+f90822_1_5,Operator
+f90822_1_8,Manufacturer
+f90822_1_7,Availability of related info
+f90822_1_3,Pilot
+f90822_1_2,Capability exceeded
+f90822_1_6,Cabin crew
+f90822_1_4,Pilot
+f90822_1_1,Incorrect use/operation
+f90870_1_1,Failure
+f91036_1_1,ATC personnel
+f91036_2_1,ATC personnel
+f91067_1_1,Effect on equipment
+f91139_1_1,Pilot
+f91151_1_1,Failure
+f91151_1_2,Design
+f91225_1_2,Effect on operation
+f91225_1_1,Cabin crew
+f91225_1_3,Cabin crew
+f91314_1_2,Flight crew
+f91314_1_1,Failure
+f91327_1_1,Flight crew
+f91327_1_2,Emergency services personnel
+f91327_1_4,Flight crew
+f91327_1_3,Flight crew
+f91347_1_1,Contributed to outcome
+f91347_1_2,Effect on operation
+f91477_1_1,Cabin crew
+f91478_1_1,Cabin crew
+f91577_1_2,Damaged/degraded
+f91577_1_1,Passenger
+f91577_1_3,Related operating info
+f91711_1_2,Ground crew
+f91711_1_1,Ground crew
+f91711_1_3,Ground crew
+f91711_1_4,Ground crew
+f91756_1_2,ATC personnel
+f91756_1_1,Pilot
+f91756_1_3,Flt operations/dispatcher
+f91770_1_2,Effect on operation
+f91770_1_1,Cabin crew
+f91811_1_2,Pilot
+f91811_1_1,Effect on operation
+f91844_1_1,Incorrect use/operation
+f92107_1_1,Effect on personnel
+f92117_1_1,Fatigue/wear/corrosion
+f92218_1_1,Cabin crew
+f92219_1_1,Other
+f92227_1_1,Effect on personnel
+f92257_1_2,Cabin crew
+f92257_1_3,Flight crew
+f92257_1_1,Incorrect service/maintenance
+f92303_1_1,Effect on personnel
+f92360_1_1,Effect on personnel
+f92381_1_1,Effect on personnel
+f92433_1_1,Effect on personnel
+f92458_1_5,ATC personnel
+f92458_1_3,Pilot
+f92458_1_1,Contributed to outcome
+f92458_1_4,Not specified
+f92458_1_2,ATC
+f92491_1_1,Effect on personnel
+f92491_1_2,Flight crew
+f92535_1_1,Effect on personnel
+f92563_1_1,Effect on personnel
+f92587_1_1,Effect on personnel
+f92588_1_1,Effect on personnel
+f92634_1_1,Ground crew
+f92634_1_2,Effect on operation
+f92646_1_1,ATC personnel
+f92646_1_2,ATC personnel
+f92654_1_1,Effect on personnel
+f92669_1_4,Maintenance personnel
+f92669_1_3,ATC personnel
+f92669_1_1,Flight crew
+f92669_1_2,ATC personnel
+f92723_1_1,Passenger
+f92723_1_2,Effect on personnel
+f92740_1_1,Flight crew
+f92740_2_1,Pilot of other aircraft
+f92752_1_2,Related maintenance info
+f92752_1_1,Fatigue/wear/corrosion
+f92765_1_1,Flight crew
+f92765_1_2,Pilot
+f92918_1_2,Pilot
+f92918_1_1,Pilot
+f92918_1_3,Copilot
+f93000_1_1,ATC personnel
+f93000_1_2,Flight crew
+f93000_2_3,Flight crew
+f93000_2_1,ATC personnel
+f93000_2_2,ATC personnel
+f93010_1_1,Ground crew
+f93084_1_1,Incorrect use/operation
+f93169_1_1,Effect on personnel
+f93343_1_1,Effect on personnel
+f93383_1_1,Effect on personnel
+f93463_1_1,Cabin crew
+f93557_1_1,Incorrect service/maintenance
+f93557_1_3,Damaged/degraded
+f93557_1_2,Related maintenance info
+f93567_1_4,ATC personnel
+f93567_1_1,Flight crew
+f93567_1_2,Flight crew
+f93567_1_3,ATC personnel
+f93662_1_1,Effect on personnel
+f93747_1_1,Effect on personnel
+f93766_1_1,Incorrect use/operation
+f93767_1_1,Effect on personnel
+f93769_1_1,Effect on personnel
+f93809_1_1,Other
+f93818_1_1,Effect on personnel
+f93864_1_1,Effect on personnel
+f93897_1_3,Damaged/degraded
+f93897_1_1,Fatigue/wear/corrosion
+f93897_1_2,Damaged/degraded
+f93972_1_1,Effect on personnel
+f94087_1_1,Maintenance personnel
+f94087_1_3,Malfunction
+f94087_1_2,Failure
+f94180_1_1,Cabin crew
+f94287_1_3,Effect on personnel
+f94287_1_2,ATC personnel
+f94287_1_1,ATC personnel
+f94306_1_1,Failure
+f94307_1_2,Flight crew
+f94307_1_3,Flight crew
+f94307_1_8,Operator
+f94307_1_6,Pilot
+f94307_1_5,Copilot
+f94307_1_4,Not specified
+f94307_1_1,Copilot
+f94307_1_7,Pilot
+f94308_1_1,Failure
+f94308_1_5,Flight crew
+f94308_1_6,Cabin crew
+f94308_1_8,Manufacturer
+f94308_1_9,FAA/Regulator
+f94308_1_4,Flight crew
+f94308_1_10,FAA/Regulator
+f94308_1_7,Manufacturer
+f94308_1_3,Cabin crew
+f94308_1_2,Damaged/degraded
+f94310_1_2,Inadequate inspection
+f94310_1_1,Fatigue/wear/corrosion
+f94310_1_3,Operator
+f94460_1_1,Failure
+f94480_1_1,Failure
+f94507_1_1,Effect on personnel
+f94507_1_2,Awareness of condition
+f94512_1_1,Pilot
+f94512_2_1,Pilot of other aircraft
+f94641_1_1,Failure
+f94720_1_1,Effect on equipment
+f94745_1_1,Effect on personnel
+f94762_1_1,ATC personnel
+f94762_1_5,Contributed to outcome
+f94762_1_4,ATC personnel
+f94762_1_3,Pilot
+f94762_1_2,ATC personnel
+f94762_2_1,ATC personnel
+f94770_1_1,Ground crew
+f94839_1_4,Incorrect service/maintenance
+f94839_1_5,Accuracy of related info
+f94839_1_3,Effect on equipment
+f94839_1_1,Damaged/degraded
+f94839_1_2,Effect on equipment
+f94878_1_1,Effect on personnel
+f94889_1_1,Failure
+f94940_1_1,Failure
+f95020_1_1,Cabin crew
+f95064_1_1,Effect on personnel
+f95132_1_1,Effect on personnel
+f95216_1_1,Copilot
+f95218_1_1,Effect on personnel
+f95320_1_1,Fatigue/wear/corrosion
+f95321_1_2,Fatigue/wear/corrosion
+f95321_1_1,Failure
+f95345_1_1,Fatigue/wear/corrosion
+f95431_1_5,Flight crew
+f95431_1_1,Copilot
+f95481_1_2,Effect on operation
+f95481_1_1,Flight crew
+f95481_2_2,Effect on operation
+f95481_2_1,Pilot of other aircraft
+f95552_1_4,Inadequate inspection
+f95552_1_8,Design
+f95552_1_6,Failure
+f95552_1_7,Capability exceeded
+f95632_1_1,Effect on personnel
+f95804_1_1,Effect on personnel
+f95831_1_1,Pilot
+f95831_2_1,Pilot of other aircraft
+f95885_1_1,Effect on personnel
+f95957_1_1,Incorrect service/maintenance
+f95980_1_1,Effect on personnel
+f96000_1_1,Flight crew
+f96000_2_1,Pilot of other aircraft
+f96040_1_1,Ground crew
+f96122_1_1,Pilot
+f96122_2_1,Pilot of other aircraft
+f96133_1_1,Not serviced/maintained
+f96133_1_2,Training organization
+f96147_1_1,Cabin crew
+f96307_1_1,Not serviced/maintained
+f96307_1_3,Unknown/Not determined
+f96307_1_2,Not specified
+f96406_1_1,Copilot
+f96406_1_6,Pilot
+f96406_1_5,Copilot
+f96406_1_4,Flight crew
+f96468_1_1,Flight crew
+f96472_1_1,Flight crew
+f96472_2_1,Pilot of other aircraft
+f96503_1_1,Flight crew
+f96520_1_1,Effect on personnel
+f96537_1_1,Failure
+f96546_1_2,ATC personnel
+f96546_1_1,Flight crew
+f96582_1_1,Contributed to outcome
+f96582_1_2,Ground crew
+f96614_1_1,Contributed to outcome
+f96614_1_2,Flight crew
+f96738_1_2,Maintenance provider
+f96738_1_1,Maintenance provider
+f96802_1_1,Effect on personnel
+f97056_1_2,Damaged/degraded
+f97056_1_4,FAA/Regulator
+f97056_1_3,Damaged/degraded
+f97056_1_1,Fatigue/wear/corrosion
+f97056_1_5,Cabin crew
+f97065_1_4,Decision related to condition
+f97065_1_3,Damaged/degraded
+f97065_1_2,Design
+f97065_1_5,Manufacturer
+f97065_1_1,Failure
+f97072_1_3,Failure
+f97072_1_2,Fatigue/wear/corrosion
+f97072_1_1,Inadequate inspection
+f97158_1_1,Pilot of other aircraft
+f97158_2_1,Pilot
+f97175_1_1,Ground crew
+f97434_1_1,Passenger
+f97434_1_2,Effect on personnel
+f97469_1_1,Cabin crew
+f97504_1_1,Cabin crew
+f97653_1_1,ATC personnel
+f97877_1_1,Effect on personnel
+f97898_1_2,Flight crew
+f97980_1_1,Effect on personnel
+f98079_1_1,Pilot
+f98238_1_5,Not attained/maintained
+f98238_1_8,Failure
+f98238_1_4,Flight crew
+f98259_1_1,Pilot
+f98289_1_1,Design
+f98336_1_1,Effect on personnel
+f98375_1_1,Passenger
+f98424_1_1,Ground crew
+f98459_1_1,Cabin crew
+f98460_1_1,Passenger
+f98494_1_1,Effect on personnel
+f98501_1_1,Effect on personnel
+f98501_1_2,Awareness of condition
+f98501_1_3,Ability to respond/compensate
+f98733_1_2,Effect on operation
+f98734_1_1,Pilot
+f98737_1_2,Decision related to condition
+f98737_1_4,Flight crew
+f98737_1_5,Flight crew
+f98737_1_9,Operator
+f98737_1_3,Decision related to condition
+f98737_1_7,Flight crew
+f98737_1_6,Operator
+f98738_1_3,Effect on operation
+f98739_1_1,Cabin crew
+f98874_1_2,Copilot
+f98874_1_1,Flight crew
+f98914_1_1,Pilot
+f98914_1_2,Malfunction
+f98948_1_1,Effect on personnel
+f98963_1_1,Ground crew
+f98963_1_2,Effect on operation
+f98963_1_4,Incorrect use/operation
+f98982_1_2,Flight crew
+f98982_1_1,Effect on personnel
+f99006_1_2,Incorrect service/maintenance
+f99006_1_1,Failure
+f99013_1_3,Not specified
+f99013_1_5,Unintentional use/operation
+f99013_1_15,Copilot
+f99013_1_10,Copilot
+f99013_1_4,FAA/Regulator
+f99013_1_11,Copilot
+f99013_1_14,Copilot
+f99013_1_17,Design
+f99013_1_12,Copilot
+f99013_1_16,Copilot
+f99013_1_18,Design
+f99013_1_13,Pilot
+f99042_1_1,Effect on personnel
+f99050_1_4,Other
+f99050_1_2,Pilot
+f99050_1_1,Flight crew
+f99050_1_3,Accuracy of related info
+f99050_1_5,Flight crew
+f99052_1_2,Cabin crew
+f99058_1_2,Effect on personnel
+f99084_1_1,Ground crew
+f99084_2_1,Ground crew
+f99088_1_2,Pilot
+f99088_2_1,Pilot of other aircraft
+f99199_1_1,Effect on equipment
+f99240_1_2,Incorrect use/operation
+f99240_1_4,Not attained/maintained
+f99240_1_3,Incorrect use/operation
+f99240_1_5,Not attained/maintained
+f99240_1_1,Pilot
+f99249_1_2,Maintenance personnel
+f99367_1_5,Not specified
+f99367_1_4,Effect on equipment
+f99367_1_1,Copilot
+f99367_1_11,Flight crew
+f99367_1_9,Not attained/maintained
+f99367_1_8,Not attained/maintained
+f99367_1_7,Capability exceeded
+f99367_1_6,Pilot
+f99367_1_10,Not attained/maintained
+f99367_1_3,Effect on equipment
+f99376_1_1,Ground crew
+f99486_1_2,Effect on personnel
+f99521_1_1,Effect on personnel
+f99634_1_1,Copilot
+f99650_1_3,Ground crew
+f99668_1_1,Copilot
+f99668_1_3,Flight crew
+f99936_1_1,Ground crew
+f99936_1_2,Incorrect use/operation
+f99997_1_2,Effect on personnel
+f100018_1_2,Operator
+f100018_1_4,Ground crew
+f100018_2_2,Operator
+f100018_2_3,Ground crew
+f100023_1_1,Decision related to condition
+f100023_1_2,Pilot
+f100050_1_3,Attain/maintain not possible
+f100050_1_1,Pilot
+f100050_1_2,Not attained/maintained
+f100069_1_2,Effect on personnel
+f100174_1_2,Effect on personnel
+f100175_1_1,Effect on personnel
+f100265_1_1,Effect on personnel
+f100437_1_5,Decision related to condition
+f100437_1_3,Attain/maintain not possible
+f100437_1_2,Incorrect service/maintenance
+f100437_1_1,Other
+f100437_1_4,Pilot
+f100437_1_10,Decision related to condition
+f100437_1_9,FAA/Regulator
+f100437_1_7,Design
+f100437_1_8,Operator
+f100437_1_6,Manufacturer
+f100507_1_1,Effect on equipment
+f100540_1_2,Incorrect service/maintenance
+f100540_1_6,Maintenance personnel
+f100540_1_5,Pilot
+f100545_1_1,Effect on equipment
+f100545_1_3,ATC personnel
+f100545_1_2,Airport personnel
+f100698_1_2,Effect on personnel
+f100704_1_1,Effect on personnel
+f100713_1_1,Effect on personnel
+f100734_1_2,Effect on personnel
+f100783_1_3,Maintenance personnel
+f100783_1_1,Fatigue/wear/corrosion
+f100783_1_4,Maintenance personnel
+f100783_1_2,Incorrect service/maintenance
+f100791_1_1,Ground crew
+f100797_1_1,Damaged/degraded
+f100859_1_1,Effect on personnel
+f100913_1_1,Effect on personnel
+f100934_1_3,Not specified
+f100967_1_1,Failure
+f101097_1_2,Pilot
+f101318_1_1,Damaged/degraded
+f101318_1_2,Incorrect service/maintenance
+f101318_1_4,Maintenance personnel
+f101318_1_3,Maintenance personnel
+f101376_1_3,Ground crew
+f101376_2_2,Ground crew
+f101461_1_1,Effect on personnel
+f101598_1_2,Effect on personnel
+f101865_1_1,Malfunction
+f101965_1_1,Failure
+f102250_1_3,Effect on operation
+f102250_1_2,Effect on personnel
+f102250_1_4,Awareness of condition
+f102304_1_1,Cabin crew
+f102469_1_1,Effect on personnel
+f102620_1_1,Flight crew
+f102652_1_2,Manufacturer
+f102652_1_1,Failure
+f102652_1_3,Inadequate inspection
+f102652_1_4,Fatigue/wear/corrosion
+f102768_1_2,Effect on personnel
+f102773_1_2,Cabin crew
+f102773_1_3,Cabin crew
+f102835_1_2,Effect on personnel
+f102901_1_1,Malfunction
+f102901_1_3,Incorrect service/maintenance
+f102901_1_4,Maintenance personnel
+f103049_1_2,ATC personnel
+f103049_1_3,ATC personnel
+f103049_1_4,ATC personnel
+f103049_2_4,Pilot
+f103049_2_8,ATC personnel
+f103049_2_5,Pilot
+f103049_2_7,Pilot
+f103134_1_1,Pilot of other aircraft
+f103134_2_1,Flight crew
+f103164_1_2,Pilot
+f103275_1_1,Timing of related info
+f103275_1_2,Ability to respond/compensate
+f103275_2_1,Unknown/Not determined
+f103350_1_1,Effect on personnel
+f103407_1_1,Flight crew
+f103407_1_9,Flight crew
+f103407_1_8,Damaged/degraded
+f103407_1_4,Flight crew
+f103407_1_7,Flight crew
+f103407_1_2,Flight crew
+f103420_1_1,Effect on personnel
+f103537_1_4,Other
+f103537_1_5,Pilot
+f103537_1_6,Cabin crew
+f103753_1_1,Related operating info
+f103756_1_1,Awareness of condition
+f103756_1_2,Effect on personnel
+f103762_1_1,Flight crew
+f103922_1_1,Ground crew
+f103969_1_2,Flight crew
+f103969_1_3,Not used/operated
+f103969_1_1,Flight crew
+f104013_1_1,Effect on personnel
+f104015_1_1,Flight crew
+f104029_1_2,Damaged/degraded
+f104029_1_1,Effect on equipment
+f104029_1_3,Capability exceeded
+f104043_1_1,Pilot
+f104064_1_1,Flight crew
+f104064_2_1,Other
+f104153_1_3,Awareness of condition
+f104153_1_1,Effect on personnel
+f104153_1_2,Effect on operation
+f104161_1_3,Pilot
+f104161_1_2,Ground crew
+f104161_1_5,Malfunction
+f104355_1_1,Incorrect service/maintenance
+f104393_1_1,Pilot
+f104463_1_2,Flight crew
+f104463_2_1,Flight crew
+f104551_1_9,Flight crew
+f104551_1_7,Flight crew
+f104551_1_1,Pilot
+f104551_1_8,Flight crew
+f104551_1_4,Pilot
+f104596_1_2,Maintenance personnel
+f104596_1_1,Fatigue/wear/corrosion
+f105167_1_2,Cabin crew
+f105167_1_1,Contributed to outcome
+f105167_1_3,Effect on personnel
+f105216_1_6,Operator
+f105216_1_5,Flight crew
+f105216_1_4,Flight crew
+f105216_1_3,Flight crew
+f105216_1_2,ATC personnel
+f105216_1_1,Flight crew
+f105303_1_2,Malfunction
+f105303_1_1,Flight crew
+f105303_1_3,Flight crew
+f105307_1_1,Passenger
+f105497_1_3,Unknown/Not determined
+f105497_1_2,Cabin crew
+f105714_1_7,Flight crew
+f105714_1_4,Not attained/maintained
+f105714_1_6,Flight crew
+f105738_1_4,Effect on equipment
+f105738_1_3,Fluid management
+f105738_1_2,Maintenance personnel
+f105749_1_1,Unknown/Not determined
+f105801_1_4,Flight crew
+f105801_1_2,Effect on personnel
+f105801_1_3,Awareness of condition
+f105843_1_6,Contributed to outcome
+f105843_1_5,Awareness of condition
+f105843_1_4,Effect on personnel
+f105884_1_3,Contributed to outcome
+f105884_1_2,Awareness of condition
+f105884_1_1,Effect on personnel
+f105895_1_1,Effect on personnel
+f105950_1_2,Pilot
+f105950_2_1,Effect on equipment
+f105950_2_2,Pilot of other aircraft
+f106004_1_1,Unknown/Not determined
+f106077_1_2,Pilot
+f106077_1_1,Unknown/Not determined
+f106083_1_4,Contributed to outcome
+f106083_1_3,Awareness of condition
+f106083_1_1,Effect on personnel
+f106279_1_2,Awareness of condition
+f106279_1_3,Effect on personnel
+f106279_1_1,Effect on operation
+f106309_1_6,Incorrect use/operation
+f106309_1_4,Cabin crew
+f106309_1_5,Copilot
+f106309_1_1,Copilot
+f106309_1_2,Not attained/maintained
+f106309_1_3,Incorrect use/operation
+f106329_1_3,Ability to respond/compensate
+f106329_1_1,Effect on equipment
+f106329_1_2,Availability of related info
+f106401_1_1,Effect on personnel
+f106401_1_3,Cabin crew
+f106414_1_5,Effect on personnel
+f106414_1_6,Awareness of condition
+f106414_1_7,Contributed to outcome
+f106414_1_4,Cabin crew
+f106439_1_5,Awareness of condition
+f106439_1_3,Flight crew
+f106439_1_4,Effect on personnel
+f106472_1_1,Flight crew
+f106472_1_2,Contributed to outcome
+f106517_1_3,Ground crew
+f106517_1_4,Ground crew
+f106517_1_2,Ground crew
+f106517_1_1,Ground crew
+f106534_1_1,Compliance w/ procedure
+f106534_2_1,Awareness of condition
+f106534_2_2,Flight crew
+f106577_1_6,Design
+f106577_1_1,Pilot of other aircraft
+f106577_1_2,Pilot of other aircraft
+f106577_1_3,ATC personnel
+f106577_1_4,Timing of related info
+f106577_1_5,Operator
+f106577_2_3,ATC personnel
+f106577_2_2,Flight crew
+f106577_2_1,Flight crew
+f106577_2_4,Timing of related info
+f106577_2_6,Design
+f106577_2_5,Operator
+f106632_1_1,Pilot
+f106632_1_4,Pilot
+f106632_1_2,Airport
+f106632_1_3,ATC personnel
+f106632_2_1,Pilot of other aircraft
+f106680_1_7,Flight crew
+f106680_1_1,ATC personnel
+f106680_1_8,Design
+f106680_1_2,ATC personnel
+f106680_1_3,ATC
+f106680_1_5,Flight crew
+f106680_1_6,FAA/Regulator
+f106680_2_6,FAA/Regulator
+f106680_2_2,ATC personnel
+f106680_2_3,ATC
+f106680_2_4,Pilot of other aircraft
+f106680_2_1,ATC personnel
+f106680_2_5,Pilot of other aircraft
+f106723_1_1,Effect on personnel
+f106723_1_2,Cabin crew
+f106734_1_2,Pilot
+f106734_1_3,Pilot
+f106744_1_1,Effect on personnel
+f106768_1_1,ATC personnel
+f106768_2_2,ATC personnel
+f106779_1_1,ATC personnel
+f106779_2_1,ATC personnel
+f106804_1_1,Malfunction
+f106806_1_1,Flight crew
+f106806_2_1,Effect on operation
+f106815_1_1,Effect on personnel
+f106933_1_1,Effect on personnel
+f106933_1_3,Effect on operation
+f106964_1_1,Not attained/maintained
+f106964_1_2,Not attained/maintained
+f106964_1_3,Copilot
+f107036_1_1,Ability to respond/compensate
+f107126_1_3,Effect on personnel
+f107126_1_1,Accuracy of related info
+f107126_1_2,Cabin crew
+f135369_1_2,Not attained/maintained
+f135369_1_3,Pilot
+f135369_1_1,Not attained/maintained
+f192290_1_1,Effect on personnel
+f192293_1_1,Effect on personnel
+f192485_1_3,Other
+f192485_1_2,Fatigue/wear/corrosion
+f192485_1_4,Maintenance provider
+f192485_1_1,Failure
+f192493_1_4,Maintenance provider
+f192493_1_3,Incorrect service/maintenance
+f192493_1_2,Maintenance personnel
+f192493_1_5,Design
+f192698_1_2,Awareness of condition
+f192698_1_1,Effect on personnel
+f192742_1_1,Effect on personnel
+f192742_1_2,Awareness of condition
+f192742_1_3,Flight crew
+f192743_1_3,Flight crew
+f192743_1_2,Awareness of condition
+f192743_1_1,Effect on personnel
+f192744_1_2,Operator
+f192744_1_1,Copilot
+f192791_1_1,Flight crew
+f192791_1_2,Cabin crew
+f192847_1_2,ATC
+f192847_1_4,ATC personnel
+f192847_1_5,ATC personnel
+f192847_2_3,ATC
+f192847_2_2,ATC personnel
+f192847_2_1,ATC personnel
+f192860_1_7,Incorrect service/maintenance
+f192860_1_8,Failure
+f192860_1_6,Fatigue/wear/corrosion
+f192860_1_3,Failure
+f192864_1_1,Effect on personnel
+f192864_1_2,Awareness of condition
+f192883_1_1,Fatigue/wear/corrosion
+f192903_1_2,Fatigue/wear/corrosion
+f192903_1_3,Incorrect service/maintenance
+f192927_1_2,Awareness of condition
+f192927_1_4,Flight crew
+f192927_1_3,Cabin crew
+f192927_1_5,Cabin crew
+f192927_1_1,Effect on personnel
+f192959_1_1,Effect on personnel
+f193031_1_3,Flight crew
+f193031_1_2,Awareness of condition
+f193031_1_1,Effect on personnel
+f193129_1_2,Awareness of condition
+f193129_1_3,Effect on personnel
+f193179_1_1,Maintenance provider
+f193179_1_2,Maintenance provider
+f193196_1_2,Damaged/degraded
+f193196_1_1,Failure
+f193204_1_1,Incorrect use/operation
+f193204_1_2,Flight crew
+f193272_1_1,Malfunction
+f193272_1_2,Manufacturer
+f193272_1_3,Manufacturer
+f193314_1_2,ATC personnel
+f193314_1_1,ATC personnel
+f193314_2_1,ATC personnel
+f193314_2_2,ATC personnel
+f193459_1_8,Ground crew
+f193459_1_7,Pilot
+f193459_1_4,Flight crew
+f193459_1_2,Ground crew
+f193459_1_5,Effect on operation
+f193459_1_9,Effect on operation
+f193459_1_1,Compliance w/ procedure
+f193561_1_1,Effect on equipment
+f193617_1_3,Manufacturer
+f193617_1_2,Manufacturer
+f193617_1_5,FAA/Regulator
+f193617_1_1,Not installed/available
+f193617_1_4,FAA/Regulator
+f193637_1_1,Copilot
+f193682_1_2,Maintenance personnel
+f193682_1_1,Maintenance personnel
+f193765_1_1,Ground crew
+f193765_2_1,Flight crew
+f193768_1_1,Malfunction
+f193772_1_1,Incorrect service/maintenance
+f193772_1_2,Maintenance personnel
+f193784_1_2,ATC personnel
+f193784_1_1,ATC
+f193784_1_5,Effect on personnel
+f193784_1_3,Flight crew
+f193784_1_4,Cabin crew
+f193898_1_4,Flight crew
+f193898_1_3,Flight crew
+f193898_1_1,Pilot
+f193920_1_2,Awareness of condition
+f193920_1_1,Effect on personnel
+f193963_1_1,Effect on personnel
+f193963_1_2,Contributed to outcome
+f194001_1_1,Effect on personnel
+f194028_1_5,ATC personnel
+f194028_1_6,Effect on personnel
+f194028_1_2,ATC
+f194028_1_3,Effect on operation
+f194028_1_4,ATC personnel
+f194029_1_2,Effect on personnel
+f194114_1_1,ATC personnel
+f194114_1_3,ATC personnel
+f194114_1_2,ATC personnel
+f194114_2_2,ATC personnel
+f194114_2_1,ATC personnel
+f194114_2_3,ATC personnel
+f194114_3_2,ATC personnel
+f194114_3_1,ATC personnel
+f194114_3_3,ATC personnel
+f194114_4_2,ATC personnel
+f194114_4_3,ATC personnel
+f194114_4_1,ATC personnel
+f194114_5_1,ATC personnel
+f194114_5_3,ATC personnel
+f194114_5_2,ATC personnel
+f194158_1_1,Effect on personnel
+f194260_1_1,Failure
+f194423_1_7,Maintenance personnel
+f194423_1_6,Damaged/degraded
+f194423_1_3,Damaged/degraded
+f194423_1_5,Effect on equipment
+f194423_1_8,Maintenance provider
+f194544_1_2,Flight crew
+f194544_1_3,Flt operations/dispatcher
+f194718_1_1,Pilot
+f194718_1_2,Cabin crew
+f194782_1_1,Flight crew
+f194782_1_2,Damaged/degraded
+f194782_2_1,Damaged/degraded
+f194848_1_2,Awareness of condition
+f194848_1_1,Effect on personnel
+f194881_1_1,Effect on personnel
+f194881_1_2,Flight crew
+f194882_1_2,Effect on personnel
+f194882_1_1,Passenger
+f194995_1_1,Effect on personnel
+f195021_1_2,Maintenance personnel
+f195021_1_1,Fatigue/wear/corrosion
+f195036_1_1,Flight crew
+f195036_2_1,Damaged/degraded
+f195092_1_2,Damaged/degraded
+f195092_1_1,Flight crew
+f195092_2_1,Damaged/degraded
+f195189_1_3,Effect on personnel
+f195189_1_1,Effect on equipment
+f195210_1_5,Flight crew
+f195210_1_1,Flight crew
+f195210_1_2,Flight crew
+f195210_1_6,Flight crew
+f195210_1_4,ATC personnel
+f195412_1_1,Not attained/maintained
+f195412_1_2,Pilot
+f195438_1_1,Effect on personnel
+f195438_1_2,Awareness of condition
+f195439_1_2,Awareness of condition
+f195439_1_3,Effect on personnel
+f195444_1_3,Flight crew
+f195444_1_1,Failure
+f195444_1_2,Damaged/degraded
+f195519_1_1,Effect on personnel
+f195527_1_3,Design
+f195527_1_5,Manufacturer
+f195527_1_6,Design
+f195527_1_1,Damaged/degraded
+f195527_1_4,Design
+f195527_1_7,Manufacturer
+f195527_1_2,Effect on equipment
+f195532_1_1,Effect on personnel
+f195541_1_1,Effect on personnel
+f199406_1_1,Awareness of condition
+f199406_1_2,Effect on personnel
+f199449_1_1,Fatigue/wear/corrosion
+f199449_1_6,Manufacturer
+f199449_1_2,Failure
+f199449_1_3,Inadequate inspection
+f199530_1_1,Related operating info
+f199530_1_2,Passenger
+f199530_1_3,Effect on equipment
+f199538_1_2,Contributed to outcome
+f199538_1_3,Ability to respond/compensate
+f199538_1_1,Damaged/degraded
+f199538_1_4,Flight crew
+f199575_1_2,Awareness of condition
+f199575_1_1,Effect on personnel
+f199620_1_18,Contributed to outcome
+f199620_1_16,FAA/Regulator
+f199620_1_15,Other institution/organization
+f199620_1_10,Other institution/organization
+f199620_1_7,ATC personnel
+f199620_1_2,FAA/Regulator
+f199620_1_12,Capability exceeded
+f199620_1_9,ATC
+f199620_1_4,ATC
+f199620_1_3,FAA/Regulator
+f199620_1_8,ATC personnel
+f199620_1_17,FAA/Regulator
+f199620_1_14,Contributed to outcome
+f199620_1_13,Contributed to outcome
+f199620_1_11,Other institution/organization
+f199620_1_6,Contributed to outcome
+f199620_1_5,Pilot of other aircraft
+f199620_1_1,FAA/Regulator
+f199620_2_15,Other institution/organization
+f199620_2_20,Contributed to outcome
+f199620_2_18,ATC personnel
+f199620_2_13,FAA/Regulator
+f199620_2_12,Other institution/organization
+f199620_2_10,Contributed to outcome
+f199620_2_9,Capability exceeded
+f199620_2_8,ATC
+f199620_2_1,FAA/Regulator
+f199620_2_3,FAA/Regulator
+f199620_2_4,FAA/Regulator
+f199620_2_5,ATC
+f199620_2_11,Contributed to outcome
+f199620_2_17,ATC personnel
+f199620_2_19,Flight crew
+f199620_2_2,Contributed to outcome
+f199620_2_14,FAA/Regulator
+f199620_2_16,Other institution/organization
+f199632_1_4,Passenger
+f199632_1_5,Passenger
+f199632_1_2,Damaged/degraded
+f199632_1_1,Failure
+f199632_1_3,Cabin crew
+f199653_1_3,Effect on operation
+f199653_1_4,Contributed to outcome
+f199653_2_1,Flight crew
+f199663_1_1,Ground crew
+f199663_1_2,Ground crew
+f199703_1_1,Effect on personnel
+f199820_1_2,Effect on personnel
+f199820_1_1,Awareness of condition
+f199887_1_2,Pilot
+f199887_1_1,Pilot
+f199887_1_3,Pilot
+f199959_1_1,Effect on personnel
+f199959_1_3,Flight crew
+f199959_1_2,Cabin crew
+f200028_1_2,Contributed to outcome
+f200028_1_1,Failure
+f200028_1_4,Cabin crew
+f200055_1_2,Cabin crew
+f200055_1_1,Effect on personnel
+f200101_1_2,Effect on equipment
+f200304_1_1,Pilot
+f200337_1_1,Effect on personnel
+f200351_1_1,Effect on personnel
+f200361_1_1,Effect on personnel
+f200362_1_6,Effect on personnel
+f200379_1_2,Awareness of condition
+f200379_1_3,Effect on personnel
+f200488_1_1,Not attained/maintained
+f200488_1_3,Copilot
+f200574_1_8,Flight crew
+f200574_1_10,Effect on operation
+f200574_2_2,Incorrect use/operation
+f200574_2_1,Ground crew
+f200619_1_1,Ground crew
+f200620_1_8,Effect on operation
+f200620_1_9,Awareness of condition
+f200627_1_1,Effect on personnel
+f200627_1_2,Flight crew
+f200627_1_3,Cabin crew
+f200627_1_4,Passenger
+f200663_1_2,Failure
+f200663_1_1,Failure
+f200742_1_3,Pilot
+f200742_1_1,Flight crew
+f200898_1_2,Flight crew
+f200899_1_3,Passenger
+f200899_1_2,Effect on personnel
+f200930_1_1,Effect on personnel
+f201001_1_2,Effect on personnel
+f201780_1_1,Effect on personnel
+f201780_1_2,Availability of related info
+f202069_1_1,Fatigue/wear/corrosion
+f202083_1_1,Contributed to outcome
+f202083_2_1,Contributed to outcome
+f202083_2_2,Flight crew
+f202310_1_2,Flight crew
+f202310_1_1,Flight crew
+f202353_1_1,Effect on operation
+f202353_1_2,Pilot
+f202424_1_2,Copilot
+f202424_1_1,Copilot
+f202424_1_3,Damaged/degraded
+f202559_1_3,Response/compensation
+f202559_1_1,Pilot
+f202559_1_2,Not attained/maintained
+f202559_1_4,Response/compensation
+f202695_1_3,Pilot
+f202695_1_2,Ground crew
+f202695_1_1,Ground crew
+f202707_1_1,Effect on personnel
+f202707_1_4,ATC personnel
+f202707_1_3,Flight crew
+f202707_1_2,Cabin crew
+f202721_1_2,Flight crew
+f202721_1_3,Cabin crew
+f202721_1_1,Effect on personnel
+f202835_1_3,Awareness of condition
+f202835_1_4,Effect on personnel
+f203395_1_1,Copilot
+f203395_1_2,Pilot
+f203395_1_3,Copilot
+f203413_1_1,Effect on personnel
+f203413_1_2,Effect on operation
+f203413_1_3,Awareness of condition

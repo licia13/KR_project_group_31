@@ -1,0 +1,940 @@
+s73185_1_1,System/Component Failure (Powerplant)
+s73240_1_3,System/Component Failure (Non-Powerplant)
+s73240_1_1,Birdstrike
+s73240_1_4,Evacuation
+s73240_1_2,Other
+s73279_1_1,Other
+s73279_1_2,Loss Of Control (Inflight)
+s73351_1_1,Other
+s73351_1_3,Other
+s73351_1_4,Loss Of Control (Inflight)
+s73351_1_2,Loss Of Control (Inflight)
+s73377_1_1,Ground Collision
+s73390_1_1,Air Traffic
+s73421_1_1,Fire
+s73579_1_1,Turbulence
+s73693_1_1,Turbulence
+s73693_1_2,Cabin Safety
+s73707_1_1,Ground Handling
+s73707_1_2,Ground Collision
+s73775_1_1,Abnormal Runway Contact
+s73789_1_1,Abnormal Runway Contact
+s73830_1_1,Other
+s73830_1_4,Evacuation
+s73830_1_2,Fire
+s73830_1_3,Fire
+s73886_1_1,Ground Collision
+s73916_1_1,Turbulence
+s73960_1_1,Midair
+s73960_2_1,Midair
+s74001_1_1,Fire
+s74022_1_1,Abnormal Runway Contact
+s74026_1_1,Runway Incursion
+s74026_1_2,Runway Incursion
+s74026_2_1,Runway Incursion
+s74081_1_1,Runway Incursion
+s74250_1_1,Turbulence
+s74266_1_1,Other
+s74266_1_2,System/Component Failure (Non-Powerplant)
+s74357_1_1,Turbulence
+s74362_1_1,Turbulence
+s74388_1_1,Turbulence
+s74404_1_1,Other
+s74404_1_2,Other
+s74404_1_3,System/Component Failure (Non-Powerplant)
+s74453_1_1,Turbulence
+s74461_1_1,Turbulence
+s74462_1_1,Runway Incursion
+s74462_2_1,Runway Incursion
+s74483_1_1,Turbulence
+s74617_1_2,Cabin Safety
+s74617_1_1,Turbulence
+s74683_1_1,System/Component Failure (Non-Powerplant)
+s74697_1_1,System/Component Failure (Non-Powerplant)
+s74701_1_1,Fire
+s74770_1_1,Abnormal Runway Contact
+s74777_1_1,Abnormal Runway Contact
+s74805_1_1,Cabin Safety
+s74928_1_4,Medical Event
+s74928_1_1,Airport Occurrence
+s74928_1_3,Navigation Error
+s74929_1_1,Turbulence
+s74940_1_1,Air Traffic
+s74973_1_1,Turbulence
+s74981_1_3,Cabin Safety
+s74981_1_1,Other
+s74981_1_2,Abrupt Maneuver
+s74997_1_1,Birdstrike
+s75064_1_1,Birdstrike
+s75064_1_2,System/Component Failure (Powerplant)
+s75093_1_1,Turbulence
+s75163_1_1,Abnormal Runway Contact
+s75179_1_1,Runway Incursion
+s75196_1_1,Ground Collision
+s75207_1_2,System/Component Failure (Non-Powerplant)
+s75207_1_1,System/Component Failure (Non-Powerplant)
+s75258_1_1,Abnormal Runway Contact
+s75258_1_2,System/Component Failure (Non-Powerplant)
+s75267_1_1,Fire
+s75293_1_1,Other
+s75365_1_2,Abrupt Maneuver
+s75365_1_1,Other
+s75370_1_2,Ground Collision
+s75388_1_3,System/Component Failure (Non-Powerplant)
+s75388_1_1,Other
+s75388_1_2,Other
+s75393_1_1,Turbulence
+s75481_1_1,Turbulence
+s75490_1_1,Other
+s75490_1_2,System/Component Failure (Non-Powerplant)
+s75525_1_2,Midair
+s75525_1_1,Abrupt Maneuver
+s75525_2_2,Airport Occurrence
+s75525_2_1,Other
+s75585_1_1,Midair
+s75585_2_1,Midair
+s75605_1_1,Midair
+s75605_2_1,Midair
+s75649_1_1,Turbulence
+s75710_1_1,Ground Handling
+s75802_1_1,Air Traffic
+s75802_2_1,Air Traffic
+s75830_1_1,Turbulence
+s75831_1_1,System/Component Failure (Non-Powerplant)
+s75832_1_1,Cabin Safety
+s75905_1_1,System/Component Failure (Non-Powerplant)
+s75909_1_1,Air Traffic
+s75909_2_1,Air Traffic
+s75952_1_1,Windshear/Thunderstorm
+s75952_1_2,Turbulence
+s75964_1_1,Midair
+s75964_2_1,Midair
+s75990_1_1,Midair
+s75990_2_1,Midair
+s76023_1_1,Fire
+s76055_1_1,System/Component Failure (Non-Powerplant)
+s76081_1_1,System/Component Failure (Non-Powerplant)
+s76081_1_2,Abnormal Runway Contact
+s76105_1_1,Air Traffic
+s76105_2_1,Air Traffic
+s76110_1_1,Turbulence
+s76224_1_1,Ground Collision
+s76224_2_1,Ground Collision
+s76340_1_1,Fire
+s76498_1_1,Abrupt Maneuver
+s76498_1_2,Turbulence
+s76628_1_2,Ground Handling
+s76628_1_1,Ground Handling
+s76666_1_1,Turbulence
+s76699_1_1,Fire
+s76871_1_1,Fire
+s76871_1_3,System/Component Failure (Non-Powerplant)
+s76871_1_2,Evacuation
+s76906_1_2,Abrupt Maneuver
+s76906_1_1,Other
+s76906_1_3,Midair
+s76925_1_1,Birdstrike
+s77100_1_2,Other
+s77100_1_1,Other
+s77224_1_1,Air Traffic
+s77224_2_1,Air Traffic
+s77318_1_1,Midair
+s77318_2_1,Midair
+s77425_1_1,Abnormal Runway Contact
+s77425_1_2,Abnormal Runway Contact
+s77447_1_1,Abnormal Runway Contact
+s77501_1_1,Other
+s77615_1_1,System/Component Failure (Non-Powerplant)
+s77615_1_2,Other
+s77615_1_3,System/Component Failure (Non-Powerplant)
+s77677_1_1,System/Component Failure (Non-Powerplant)
+s77725_1_1,Ground Handling
+s77726_1_1,Ground Collision
+s77755_1_1,Birdstrike
+s77795_1_1,Midair
+s77795_2_1,Midair
+s77823_1_1,Birdstrike
+s77874_1_2,Ground Handling
+s77874_1_1,System/Component Failure (Non-Powerplant)
+s77907_1_1,Other
+s77907_1_2,Turbulence
+s77931_1_1,Cabin Safety
+s77934_1_1,Turbulence
+s77963_1_1,Ground Collision
+s77963_2_1,Ground Collision
+s77974_1_1,Air Traffic
+s77974_2_1,Air Traffic
+s78035_1_1,Ground Handling
+s78035_2_1,Ground Handling
+s78072_1_1,System/Component Failure (Non-Powerplant)
+s78072_1_2,System/Component Failure (Powerplant)
+s78072_1_3,Runway Excursion
+s78108_1_2,System/Component Failure (Powerplant)
+s78108_1_3,Other
+s78108_1_1,Fire
+s78199_1_2,Abrupt Maneuver
+s78199_1_1,Other
+s78285_1_1,Runway Excursion
+s78285_1_2,Other
+s78289_1_1,Runway Incursion
+s78311_1_1,Fire
+s78390_1_2,Cabin Safety
+s78390_1_1,Turbulence
+s78397_1_2,Ground Collision
+s78397_1_1,Ground Handling
+s78457_1_1,Turbulence
+s78572_1_2,Fire
+s78572_1_1,System/Component Failure (Powerplant)
+s78572_1_4,Other
+s78572_1_3,System/Component Failure (Powerplant)
+s78572_1_5,System/Component Failure (Non-Powerplant)
+s78574_1_2,Runway Excursion
+s78574_1_1,Loss Of Control (Ground)
+s78652_1_1,Abnormal Runway Contact
+s78655_1_1,Air Traffic
+s78668_1_2,Air Traffic
+s78668_1_1,Other
+s78703_1_1,Turbulence
+s78707_1_1,Cabin Safety
+s78712_1_1,System/Component Failure (Non-Powerplant)
+s78712_1_2,Midair
+s78712_2_1,Midair
+s78737_1_1,System/Component Failure (Non-Powerplant)
+s78755_1_2,System/Component Failure (Non-Powerplant)
+s78755_1_1,Ground Handling
+s78757_1_2,Fire
+s78757_1_3,Runway Excursion
+s78757_1_1,System/Component Failure (Non-Powerplant)
+s78782_1_1,Ground Handling
+s78796_1_1,Fire
+s78835_1_1,Ground Collision
+s78835_2_1,Ground Collision
+s78886_1_1,Turbulence
+s78892_1_1,Turbulence
+s78971_1_1,Other
+s78971_1_2,Cabin Safety
+s78976_1_1,Undershoot/Overshoot
+s79002_1_1,Abnormal Runway Contact
+s79069_1_1,Airport Occurrence
+s79072_1_2,Turbulence
+s79072_1_1,Windshear/Thunderstorm
+s79093_1_1,Ground Collision
+s79093_2_1,Ground Collision
+s79121_1_1,Abnormal Runway Contact
+s79125_1_1,Air Traffic
+s79125_2_1,Air Traffic
+s79212_1_1,Turbulence
+s79293_1_1,Other
+s79293_1_2,System/Component Failure (Non-Powerplant)
+s79293_1_3,System/Component Failure (Non-Powerplant)
+s79316_1_1,Turbulence
+s79318_1_1,System/Component Failure (Non-Powerplant)
+s79318_1_2,Abnormal Runway Contact
+s80775_1_1,Turbulence
+s80835_1_2,Fire
+s80835_1_1,System/Component Failure (Powerplant)
+s80839_1_1,Ground Handling
+s80858_1_1,Air Traffic
+s80858_2_1,Air Traffic
+s80911_1_1,Turbulence
+s80926_1_1,Midair
+s80953_1_2,Ground Handling
+s80953_1_1,Ground Handling
+s81120_1_1,Ground Collision
+s81120_2_1,Ground Collision
+s81288_1_1,Turbulence
+s81417_1_1,System/Component Failure (Powerplant)
+s81417_1_2,System/Component Failure (Powerplant)
+s81436_1_1,Air Traffic
+s81436_2_1,Air Traffic
+s81641_1_2,Runway Excursion
+s81641_1_1,Loss Of Control (Ground)
+s81683_1_1,Abnormal Runway Contact
+s81764_1_1,Turbulence
+s81764_1_2,Windshear/Thunderstorm
+s81900_1_1,Birdstrike
+s81941_1_1,Turbulence
+s82022_1_1,System/Component Failure (Powerplant)
+s82022_1_2,System/Component Failure (Powerplant)
+s82098_1_1,Ground Handling
+s82120_1_1,Turbulence
+s82120_1_2,Cabin Safety
+s82141_1_1,System/Component Failure (Powerplant)
+s82185_1_1,Fire
+s82465_1_1,Turbulence
+s82481_1_1,Turbulence
+s82486_1_1,Runway Incursion
+s82486_2_1,Runway Incursion
+s82515_1_1,Ground Collision
+s82515_2_1,Ground Collision
+s82620_1_1,Other
+s82696_1_1,Ground Handling
+s82832_1_1,Windshear/Thunderstorm
+s82833_1_1,Ground Handling
+s82849_1_1,Fire
+s82916_1_2,System/Component Failure (Non-Powerplant)
+s82916_1_1,Abrupt Maneuver
+s82938_1_3,Fire
+s82938_1_2,System/Component Failure (Powerplant)
+s82938_1_1,System/Component Failure (Powerplant)
+s82938_1_4,Other
+s82945_1_1,Turbulence
+s82961_1_1,Birdstrike
+s82964_1_1,Turbulence
+s82993_1_1,Turbulence
+s83014_1_1,Cabin Safety
+s83018_1_1,Turbulence
+s83099_1_1,Other
+s83099_1_2,System/Component Failure (Non-Powerplant)
+s83101_1_1,Other
+s83101_1_2,System/Component Failure (Non-Powerplant)
+s83196_1_1,Turbulence
+s83331_1_1,Abnormal Runway Contact
+s83351_1_1,Turbulence
+s83410_1_1,Turbulence
+s83518_1_2,Midair
+s83518_1_1,Air Traffic
+s83603_1_2,Cabin Safety
+s83603_1_1,Turbulence
+s83801_1_1,Ground Collision
+s83801_2_1,Ground Collision
+s83805_1_2,System/Component Failure (Non-Powerplant)
+s83805_1_1,Other
+s83891_1_1,Turbulence
+s83927_1_1,Turbulence
+s83950_1_1,Turbulence
+s84047_1_1,System/Component Failure (Non-Powerplant)
+s84369_1_1,System/Component Failure (Non-Powerplant)
+s84369_1_3,Evacuation
+s84369_1_2,Fire
+s84479_1_1,System/Component Failure (Non-Powerplant)
+s84479_1_2,Other
+s84541_1_1,Birdstrike
+s84594_1_1,Turbulence
+s84594_1_2,Cabin Safety
+s84946_1_1,Loss Of Control (Inflight)
+s85132_1_1,Turbulence
+s85253_1_1,Ground Handling
+s85360_1_1,Cabin Safety
+s85533_1_1,System/Component Failure (Powerplant)
+s85913_1_1,Other
+s85952_1_1,Other
+s85952_1_2,Ground Collision
+s86093_1_1,Abnormal Runway Contact
+s86261_1_1,Cabin Safety
+s86268_1_1,Loss Of Control (Inflight)
+s86270_1_1,Turbulence
+s86396_1_2,Other
+s86396_1_1,Fire
+s86416_1_1,Abnormal Runway Contact
+s86417_1_1,Birdstrike
+s86601_1_1,Abnormal Runway Contact
+s86758_1_3,System/Component Failure (Non-Powerplant)
+s86758_1_2,Loss Of Control (Inflight)
+s86758_1_1,Ground Handling
+s86792_1_1,Ground Collision
+s86792_2_1,Ground Collision
+s86861_1_1,Ground Collision
+s86905_1_1,Cabin Safety
+s86932_1_2,Cabin Safety
+s86939_1_2,Abnormal Runway Contact
+s86939_1_1,System/Component Failure (Non-Powerplant)
+s87196_1_1,Ground Collision
+s87472_1_1,Turbulence
+s87548_1_2,Abnormal Runway Contact
+s87548_1_1,Abnormal Runway Contact
+s87780_1_1,CFIT
+s87932_1_1,Abnormal Runway Contact
+s88165_1_1,Turbulence
+s88222_1_1,System/Component Failure (Powerplant)
+s88290_1_2,Abnormal Runway Contact
+s88290_1_1,Abnormal Runway Contact
+s88458_1_1,Turbulence
+s88465_1_2,Navigation Error
+s88465_1_1,Navigation Error
+s88574_1_2,Other
+s88574_1_1,Ground Handling
+s88584_1_1,Birdstrike
+s88637_1_1,Birdstrike
+s88654_1_1,Abnormal Runway Contact
+s88662_1_1,Cabin Safety
+s88664_1_1,Turbulence
+s88667_1_5,Navigation Error
+s88667_1_3,Navigation Error
+s88667_1_4,Air Traffic
+s88755_1_1,Ground Handling
+s88786_1_3,Abnormal Runway Contact
+s88786_1_1,Icing
+s88786_1_2,Loss Of Control (Inflight)
+s88794_1_1,Turbulence
+s88921_1_1,Abnormal Runway Contact
+s88921_1_2,Abnormal Runway Contact
+s88944_1_1,Cabin Safety
+s89111_1_1,Air Traffic
+s89111_2_2,Air Traffic
+s89111_2_1,Midair
+s89175_1_1,Cabin Safety
+s89211_1_1,Abnormal Runway Contact
+s89220_1_1,Turbulence
+s89220_1_2,Air Traffic
+s89300_1_1,Birdstrike
+s89346_1_1,Other
+s89346_1_2,System/Component Failure (Non-Powerplant)
+s89484_1_1,Cabin Safety
+s89499_1_2,Abnormal Runway Contact
+s89499_1_1,Abnormal Runway Contact
+s89527_1_1,Cabin Safety
+s89657_1_1,Fire
+s89657_1_3,Other
+s89657_1_2,System/Component Failure (Powerplant)
+s89657_1_4,System/Component Failure (Powerplant)
+s89657_1_5,System/Component Failure (Non-Powerplant)
+s89806_1_1,Abnormal Runway Contact
+s89879_1_1,Ground Collision
+s89880_1_1,Ground Handling
+s89887_1_1,Birdstrike
+s89910_1_1,Air Traffic
+s89910_1_2,Midair
+s89956_1_1,Turbulence
+s89973_1_1,Cabin Safety
+s89983_1_1,Cabin Safety
+s90092_1_1,Abnormal Runway Contact
+s90094_1_1,System/Component Failure (Powerplant)
+s90094_1_2,Other
+s90094_1_4,Cabin Safety
+s90094_1_3,Fire
+s90120_1_1,System/Component Failure (Powerplant)
+s90120_1_3,Fire
+s90120_1_2,System/Component Failure (Powerplant)
+s90189_1_1,Ground Collision
+s90212_1_1,Ground Collision
+s90212_2_1,Ground Collision
+s90240_1_1,Other
+s90240_1_2,System/Component Failure (Non-Powerplant)
+s90269_1_1,Ground Handling
+s90269_1_2,System/Component Failure (Non-Powerplant)
+s90290_1_1,Ground Collision
+s90290_2_1,Ground Collision
+s90413_1_1,Ground Collision
+s90413_2_1,Ground Collision
+s90493_1_2,Cabin Safety
+s90493_1_1,Turbulence
+s90507_1_1,Birdstrike
+s90607_1_1,Turbulence
+s90712_1_2,Abnormal Runway Contact
+s90712_1_1,System/Component Failure (Non-Powerplant)
+s90743_1_1,Runway Incursion
+s90743_2_1,Runway Incursion
+s90744_1_1,Turbulence
+s90773_1_1,Evacuation
+s90773_1_2,System/Component Failure (Non-Powerplant)
+s90822_1_3,Other
+s90822_1_2,Runway Excursion
+s90822_1_1,Loss Of Control (Ground)
+s90870_1_2,System/Component Failure (Non-Powerplant)
+s90870_1_1,System/Component Failure (Non-Powerplant)
+s91036_1_1,Midair
+s91036_2_1,Runway Incursion
+s91067_1_1,Birdstrike
+s91139_1_1,Ground Collision
+s91151_1_1,System/Component Failure (Non-Powerplant)
+s91151_1_2,Other
+s91225_1_1,Cabin Safety
+s91314_1_1,Fire
+s91327_1_1,Fire
+s91327_1_2,Evacuation
+s91347_1_1,Turbulence
+s91477_1_1,Cabin Safety
+s91478_1_1,Cabin Safety
+s91577_1_1,Cabin Safety
+s91711_1_1,Ground Collision
+s91756_1_1,Turbulence
+s91756_1_2,Other
+s91770_1_1,Turbulence
+s91811_1_1,Windshear/Thunderstorm
+s91844_1_1,Ground Handling
+s92107_1_1,Turbulence
+s92117_1_1,System/Component Failure (Powerplant)
+s92117_1_2,Other
+s92218_1_1,Cabin Safety
+s92219_1_1,Other
+s92227_1_1,Turbulence
+s92257_1_1,Fire
+s92303_1_1,Turbulence
+s92360_1_1,Turbulence
+s92381_1_1,Turbulence
+s92433_1_1,Turbulence
+s92458_1_2,Abnormal Runway Contact
+s92458_1_1,Other
+s92491_1_1,Navigation Error
+s92535_1_1,Turbulence
+s92563_1_1,Turbulence
+s92587_1_1,Turbulence
+s92588_1_1,Turbulence
+s92634_1_1,Ground Collision
+s92646_1_1,Runway Incursion
+s92654_1_1,Turbulence
+s92669_1_1,Runway Incursion
+s92723_1_1,Turbulence
+s92740_1_1,Ground Collision
+s92740_2_1,Ground Collision
+s92752_1_1,System/Component Failure (Non-Powerplant)
+s92765_1_1,Abnormal Runway Contact
+s92918_1_1,Abnormal Runway Contact
+s93000_1_1,Runway Incursion
+s93000_2_1,Airport Occurrence
+s93010_1_2,Ground Handling
+s93084_1_1,Ground Handling
+s93169_1_1,Turbulence
+s93343_1_1,Turbulence
+s93383_1_1,Turbulence
+s93463_1_1,Cabin Safety
+s93557_1_3,System/Component Failure (Powerplant)
+s93557_1_1,System/Component Failure (Non-Powerplant)
+s93557_1_4,Fire
+s93557_1_5,Other
+s93557_1_2,Other
+s93567_1_2,Navigation Error
+s93567_1_1,Runway Incursion
+s93662_1_1,Turbulence
+s93747_1_1,Turbulence
+s93766_1_1,Ground Handling
+s93767_1_1,Turbulence
+s93769_1_1,Turbulence
+s93809_1_1,Ground Handling
+s93818_1_1,Turbulence
+s93864_1_1,Turbulence
+s93897_1_2,System/Component Failure (Non-Powerplant)
+s93897_1_3,System/Component Failure (Powerplant)
+s93972_1_1,Turbulence
+s94087_1_4,Evacuation
+s94087_1_2,System/Component Failure (Non-Powerplant)
+s94087_1_1,Other
+s94087_1_3,Abnormal Runway Contact
+s94180_1_1,Cabin Safety
+s94287_1_1,Runway Incursion
+s94306_1_2,Fire
+s94306_1_1,System/Component Failure (Powerplant)
+s94307_1_1,Undershoot/Overshoot
+s94307_1_2,Runway Excursion
+s94308_1_2,Fire
+s94308_1_1,System/Component Failure (Powerplant)
+s94308_1_3,Evacuation
+s94310_1_2,Abnormal Runway Contact
+s94310_1_5,Fire
+s94310_1_3,Runway Excursion
+s94310_1_1,Other
+s94310_1_4,Fire
+s94460_1_1,Abnormal Runway Contact
+s94480_1_2,System/Component Failure (Powerplant)
+s94480_1_1,System/Component Failure (Powerplant)
+s94480_1_3,Other
+s94507_1_1,Turbulence
+s94512_1_1,Runway Incursion
+s94512_2_1,Runway Incursion
+s94641_1_1,System/Component Failure (Powerplant)
+s94641_1_2,Other
+s94720_1_1,Wildlife Encounter (non-bird)
+s94745_1_1,Turbulence
+s94762_1_2,Navigation Error
+s94762_1_1,Air Traffic
+s94762_2_1,Air Traffic
+s94770_1_1,Ground Handling
+s94839_1_1,System/Component Failure (Non-Powerplant)
+s94878_1_1,Turbulence
+s94889_1_2,System/Component Failure (Powerplant)
+s94889_1_3,Fire
+s94889_1_1,Other
+s94940_1_1,Cabin Safety
+s95020_1_1,Cabin Safety
+s95064_1_1,Turbulence
+s95132_1_1,Turbulence
+s95216_1_1,Abnormal Runway Contact
+s95218_1_1,Turbulence
+s95320_1_1,System/Component Failure (Powerplant)
+s95321_1_2,System/Component Failure (Powerplant)
+s95321_1_1,System/Component Failure (Powerplant)
+s95321_1_3,Other
+s95321_1_4,System/Component Failure (Powerplant)
+s95345_1_1,System/Component Failure (Powerplant)
+s95431_1_1,Abnormal Runway Contact
+s95431_1_2,Abnormal Runway Contact
+s95481_1_1,Ground Collision
+s95481_2_1,Ground Collision
+s95552_1_6,System/Component Failure (Powerplant)
+s95552_1_5,Fire
+s95632_1_1,Turbulence
+s95804_1_1,Turbulence
+s95831_1_1,Ground Collision
+s95831_2_1,Ground Collision
+s95885_1_3,Turbulence
+s95885_1_2,Abrupt Maneuver
+s95885_1_1,Other
+s95957_1_1,Fire
+s95957_1_2,System/Component Failure (Powerplant)
+s95980_1_1,Turbulence
+s96000_1_1,Ground Collision
+s96000_2_1,Ground Collision
+s96040_1_1,Ground Collision
+s96122_1_1,Ground Collision
+s96122_2_1,Ground Collision
+s96133_1_1,Ground Handling
+s96147_1_1,Cabin Safety
+s96307_1_3,Fire
+s96307_1_4,System/Component Failure (Non-Powerplant)
+s96307_1_1,System/Component Failure (Powerplant)
+s96307_1_2,System/Component Failure (Powerplant)
+s96406_1_2,Midair
+s96468_1_1,Ground Handling
+s96472_1_1,Ground Collision
+s96472_2_1,Ground Collision
+s96503_1_1,Cabin Safety
+s96520_1_1,Turbulence
+s96537_1_1,System/Component Failure (Non-Powerplant)
+s96546_1_2,Air Traffic
+s96546_1_1,Other
+s96546_1_3,Navigation Error
+s96582_1_1,Ground Handling
+s96614_1_1,Navigation Error
+s96738_1_1,System/Component Failure (Powerplant)
+s96802_1_1,Turbulence
+s97056_1_1,System/Component Failure (Powerplant)
+s97065_1_1,Fire
+s97072_1_3,Evacuation
+s97072_1_2,Abnormal Runway Contact
+s97072_1_1,System/Component Failure (Non-Powerplant)
+s97158_1_1,Ground Collision
+s97158_2_1,Ground Collision
+s97175_1_1,Ground Collision
+s97434_1_1,Turbulence
+s97469_1_1,Cabin Safety
+s97504_1_1,Cabin Safety
+s97653_1_2,Air Traffic
+s97653_1_1,Runway Incursion
+s97877_1_2,Turbulence
+s97898_1_1,Abnormal Runway Contact
+s97980_1_1,Turbulence
+s98079_1_1,Abnormal Runway Contact
+s98238_1_1,Abnormal Runway Contact
+s98259_1_1,Abrupt Maneuver
+s98289_1_2,Other
+s98289_1_3,System/Component Failure (Powerplant)
+s98289_1_4,System/Component Failure (Powerplant)
+s98336_1_1,Turbulence
+s98375_1_1,Cabin Safety
+s98424_1_1,Cabin Safety
+s98459_1_1,Cabin Safety
+s98460_1_1,Cabin Safety
+s98494_1_1,Turbulence
+s98501_1_1,Turbulence
+s98733_1_1,Turbulence
+s98734_1_1,Ground Handling
+s98737_1_1,Runway Excursion
+s98738_1_1,Turbulence
+s98739_1_1,Cabin Safety
+s98874_1_1,Abnormal Runway Contact
+s98914_1_1,Abnormal Runway Contact
+s98948_1_1,Turbulence
+s98963_1_1,Ground Handling
+s98982_1_1,Turbulence
+s99006_1_2,Other
+s99006_1_1,System/Component Failure (Powerplant)
+s99013_1_1,Loss Of Control (Inflight)
+s99042_1_1,Turbulence
+s99050_1_1,Navigation Error
+s99052_1_1,Cabin Safety
+s99058_1_2,Turbulence
+s99084_1_1,Ground Collision
+s99084_2_1,Ground Collision
+s99088_1_1,Ground Collision
+s99088_2_1,Ground Collision
+s99199_1_1,Birdstrike
+s99240_1_1,Abnormal Runway Contact
+s99240_1_2,Runway Excursion
+s99249_1_1,Cabin Safety
+s99367_1_4,Other
+s99367_1_1,Runway Excursion
+s99367_1_2,Undershoot/Overshoot
+s99376_1_2,Ground Collision
+s99376_1_1,Other
+s99486_1_1,Turbulence
+s99521_1_2,Cabin Safety
+s99634_1_1,Abnormal Runway Contact
+s99650_1_1,Ground Handling
+s99668_1_1,Abnormal Runway Contact
+s99936_1_1,Ground Handling
+s99997_1_1,Turbulence
+s100018_1_1,Airport Occurrence
+s100018_2_1,Airport Occurrence
+s100023_1_1,Abnormal Runway Contact
+s100050_1_3,Abnormal Runway Contact
+s100050_1_2,Collision During Takeoff/Land
+s100050_1_1,Undershoot/Overshoot
+s100050_1_4,Runway Excursion
+s100069_1_1,Turbulence
+s100174_1_1,Turbulence
+s100175_1_1,Turbulence
+s100265_1_1,Turbulence
+s100437_1_1,Runway Excursion
+s100507_1_1,Birdstrike
+s100540_1_2,Loss Of Control (Inflight)
+s100540_1_1,System/Component Failure (Non-Powerplant)
+s100545_1_1,Runway Excursion
+s100698_1_1,Turbulence
+s100704_1_1,Turbulence
+s100713_1_1,Turbulence
+s100734_1_2,Abrupt Maneuver
+s100734_1_1,Cabin Safety
+s100783_1_1,Abnormal Runway Contact
+s100791_1_1,Ground Collision
+s100797_1_1,Birdstrike
+s100859_1_1,Turbulence
+s100913_1_1,Turbulence
+s100934_1_1,Ground Collision
+s100967_1_1,System/Component Failure (Non-Powerplant)
+s101097_1_1,Abnormal Runway Contact
+s101318_1_1,System/Component Failure (Non-Powerplant)
+s101376_1_1,Ground Handling
+s101376_2_1,Ground Collision
+s101461_1_1,Turbulence
+s101598_1_1,Turbulence
+s101865_1_1,System/Component Failure (Non-Powerplant)
+s101865_1_2,Abnormal Runway Contact
+s101965_1_1,Fire
+s102250_1_2,Turbulence
+s102304_1_1,Cabin Safety
+s102469_1_1,Turbulence
+s102620_1_4,Abrupt Maneuver
+s102652_1_2,System/Component Failure (Powerplant)
+s102768_1_1,Turbulence
+s102773_1_1,Cabin Safety
+s102835_1_1,Turbulence
+s102901_1_1,Fire
+s103049_1_1,Air Traffic
+s103049_2_1,Midair
+s103134_1_1,Ground Collision
+s103134_2_1,Ground Collision
+s103164_1_1,Ground Collision
+s103275_1_5,Abrupt Maneuver
+s103275_1_1,Runway Incursion
+s103275_1_2,System/Component Failure (Non-Powerplant)
+s103275_1_3,Navigation Error
+s103275_1_4,Air Traffic
+s103275_2_1,Air Traffic
+s103350_1_1,Turbulence
+s103407_1_2,System/Component Failure (Powerplant)
+s103407_1_3,Other
+s103420_1_1,Turbulence
+s103537_1_2,Abrupt Maneuver
+s103753_1_1,Evacuation
+s103756_1_1,Turbulence
+s103762_1_1,Abnormal Runway Contact
+s103922_1_1,Ground Collision
+s103969_1_3,Other
+s103969_1_4,Other
+s104013_1_1,Turbulence
+s104015_1_1,Abnormal Runway Contact
+s104029_1_2,Fire
+s104029_1_3,System/Component Failure (Powerplant)
+s104029_1_4,System/Component Failure (Powerplant)
+s104029_1_6,Birdstrike
+s104029_1_5,Other
+s104043_1_1,Abnormal Runway Contact
+s104064_1_1,Ground Collision
+s104064_2_1,Ground Collision
+s104153_1_1,Turbulence
+s104161_1_3,System/Component Failure (Non-Powerplant)
+s104355_1_1,System/Component Failure (Non-Powerplant)
+s104393_1_1,Abnormal Runway Contact
+s104463_1_3,Ground Collision
+s104463_2_1,Ground Collision
+s104551_1_1,Abnormal Runway Contact
+s104596_1_1,Abnormal Runway Contact
+s105167_1_1,Turbulence
+s105216_1_1,Navigation Error
+s105303_1_1,Navigation Error
+s105307_1_1,Cabin Safety
+s105497_1_2,Abnormal Runway Contact
+s105714_1_2,Abnormal Runway Contact
+s105738_1_1,System/Component Failure (Non-Powerplant)
+s105749_1_1,Runway Excursion
+s105801_1_1,Turbulence
+s105843_1_1,Turbulence
+s105884_1_1,Turbulence
+s105895_1_1,Turbulence
+s105950_1_2,Ground Collision
+s105950_2_1,Ground Collision
+s106004_1_1,System/Component Failure (Non-Powerplant)
+s106077_1_1,Runway Excursion
+s106083_1_1,Turbulence
+s106279_1_1,Turbulence
+s106309_1_2,Abrupt Maneuver
+s106329_1_1,Birdstrike
+s106401_1_1,Turbulence
+s106414_1_1,Turbulence
+s106439_1_1,Turbulence
+s106472_1_1,Turbulence
+s106517_1_2,Ground Handling
+s106517_1_1,Ground Handling
+s106534_1_2,Ground Collision
+s106534_2_1,Ground Collision
+s106577_1_1,Runway Incursion
+s106577_1_2,Runway Incursion
+s106577_2_1,Runway Incursion
+s106632_1_1,Runway Incursion
+s106632_2_1,Runway Incursion
+s106680_1_1,Runway Incursion
+s106680_2_1,Midair
+s106723_1_2,Turbulence
+s106734_1_1,Navigation Error
+s106744_1_1,Turbulence
+s106768_1_1,Air Traffic
+s106768_2_2,Runway Incursion
+s106768_2_1,Air Traffic
+s106779_1_1,Runway Incursion
+s106804_1_2,Ground Handling
+s106806_1_2,Runway Incursion
+s106815_1_1,Turbulence
+s106933_1_1,Turbulence
+s106964_1_2,Abnormal Runway Contact
+s107036_1_1,Abnormal Runway Contact
+s107126_1_1,Turbulence
+s135369_1_1,Abnormal Runway Contact
+s192290_1_1,Turbulence
+s192293_1_1,Turbulence
+s192485_1_1,Abnormal Runway Contact
+s192485_1_3,System/Component Failure (Non-Powerplant)
+s192485_1_2,Abnormal Runway Contact
+s192493_1_2,Fire
+s192698_1_1,Turbulence
+s192742_1_1,Turbulence
+s192743_1_1,Turbulence
+s192744_1_1,Abnormal Runway Contact
+s192791_1_3,Midair
+s192791_1_4,Abrupt Maneuver
+s192791_1_2,Air Traffic
+s192847_1_2,Air Traffic
+s192847_2_1,Air Traffic
+s192860_1_4,Other
+s192860_1_3,Abnormal Runway Contact
+s192860_1_2,System/Component Failure (Non-Powerplant)
+s192860_1_1,Abnormal Runway Contact
+s192864_1_1,Turbulence
+s192883_1_1,System/Component Failure (Non-Powerplant)
+s192903_1_2,System/Component Failure (Non-Powerplant)
+s192903_1_1,Abnormal Runway Contact
+s192927_1_1,Turbulence
+s192959_1_1,Turbulence
+s193031_1_1,Turbulence
+s193129_1_1,Turbulence
+s193179_1_2,Cabin Safety
+s193179_1_1,Turbulence
+s193196_1_1,Abnormal Runway Contact
+s193204_1_2,Fire
+s193272_1_3,Fire
+s193272_1_2,System/Component Failure (Powerplant)
+s193314_1_1,Air Traffic
+s193314_2_1,Air Traffic
+s193459_1_2,Ground Collision
+s193561_1_1,Birdstrike
+s193617_1_2,System/Component Failure (Non-Powerplant)
+s193637_1_1,Abnormal Runway Contact
+s193682_1_2,Fire
+s193765_1_1,Ground Collision
+s193765_2_1,Ground Collision
+s193768_1_1,System/Component Failure (Non-Powerplant)
+s193772_1_1,Runway Excursion
+s193784_1_1,Turbulence
+s193898_1_2,Loss Of Control (Ground)
+s193898_1_1,Abnormal Runway Contact
+s193920_1_1,Turbulence
+s193963_1_1,Turbulence
+s194001_1_1,Turbulence
+s194028_1_1,Turbulence
+s194029_1_1,Turbulence
+s194114_1_1,Runway Incursion
+s194114_2_1,Runway Incursion
+s194114_3_1,Runway Incursion
+s194114_4_2,Runway Incursion
+s194114_5_1,Runway Incursion
+s194158_1_1,Turbulence
+s194260_1_1,System/Component Failure (Powerplant)
+s194423_1_1,System/Component Failure (Non-Powerplant)
+s194544_1_1,Navigation Error
+s194718_1_1,Abrupt Maneuver
+s194782_1_2,Ground Collision
+s194782_2_1,Ground Collision
+s194848_1_1,Turbulence
+s194881_1_1,Turbulence
+s194882_1_1,Turbulence
+s194995_1_1,Turbulence
+s195021_1_1,Other
+s195036_1_1,Ground Collision
+s195036_2_1,Ground Collision
+s195092_1_1,Ground Collision
+s195092_2_1,Ground Collision
+s195189_1_2,Abrupt Maneuver
+s195189_1_1,Midair
+s195210_1_2,Navigation Error
+s195412_1_1,Abnormal Runway Contact
+s195438_1_1,Turbulence
+s195439_1_1,Turbulence
+s195444_1_1,System/Component Failure (Non-Powerplant)
+s195444_1_2,System/Component Failure (Non-Powerplant)
+s195519_1_1,Turbulence
+s195527_1_2,Birdstrike
+s195532_1_1,Turbulence
+s195541_1_1,Turbulence
+s199406_1_1,Turbulence
+s199449_1_1,System/Component Failure (Non-Powerplant)
+s199530_1_3,Evacuation
+s199530_1_5,System/Component Failure (Powerplant)
+s199538_1_1,Abnormal Runway Contact
+s199575_1_1,Turbulence
+s199620_1_1,Midair
+s199620_2_1,Midair
+s199632_1_1,System/Component Failure (Powerplant)
+s199653_1_1,Ground Collision
+s199653_2_1,Ground Collision
+s199663_1_1,Ground Collision
+s199703_1_1,Turbulence
+s199820_1_1,Turbulence
+s199887_1_1,Navigation Error
+s199959_1_1,Turbulence
+s200028_1_3,System/Component Failure (Powerplant)
+s200028_1_2,Evacuation
+s200055_1_1,Turbulence
+s200101_1_1,Windshear/Thunderstorm
+s200101_1_2,Other
+s200304_1_2,Abrupt Maneuver
+s200337_1_1,Turbulence
+s200351_1_1,Turbulence
+s200361_1_1,Turbulence
+s200362_1_1,Turbulence
+s200379_1_1,Turbulence
+s200488_1_1,Abnormal Runway Contact
+s200574_1_1,Ground Collision
+s200574_2_1,Ground Collision
+s200619_1_1,Ground Handling
+s200620_1_2,Turbulence
+s200627_1_1,Turbulence
+s200663_1_2,System/Component Failure (Non-Powerplant)
+s200742_1_1,Abnormal Runway Contact
+s200898_1_1,Midair
+s200899_1_1,Turbulence
+s200930_1_1,Turbulence
+s201001_1_1,Turbulence
+s201780_1_1,Turbulence
+s202069_1_1,System/Component Failure (Non-Powerplant)
+s202083_1_1,Ground Collision
+s202083_2_1,Ground Collision
+s202310_1_1,Abnormal Runway Contact
+s202353_1_1,Loss Of Control (Ground)
+s202424_1_1,Abnormal Runway Contact
+s202559_1_1,Abnormal Runway Contact
+s202695_1_1,Ground Handling
+s202707_1_1,Turbulence
+s202721_1_1,Turbulence
+s202835_1_1,Turbulence
+s203395_1_1,Abnormal Runway Contact
+s203413_1_1,Turbulence

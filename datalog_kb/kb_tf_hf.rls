@@ -1,0 +1,758 @@
+% Datalog KB on the ABox of tf_hf_ontology.rdf
+% =====================================================================
+% PART 1  --  TERMINOLOGY
+%
+% Human half: same vocabulary as the OWL ontology (accident-causation-hf.owl),
+%   built from ISAAC, Reason's error types and the Dirty Dozen.
+% Technical half: extension derived from the coded NTSB CAROL findings.
+% =====================================================================
+
+% Names follow the OWL ontologies of Section 3 (hf_ontology, tech_ontology):
+% OWL lowerCamelCase / UpperCamelCase  ->  Datalog snake_case, e.g.
+% activeError -> active_error, hasTechnicalFailure -> has_technical_failure.
+
+% ---------- 1a. Human factors (hf_ontology) --------------------------------
+% Error: two independent dimensions (active/latent x Reason's error kind)
+subclass(active_error, error).      subclass(latent_error, error).
+subclass(slip, error).              subclass(lapse, error).
+subclass(mistake, error).           subclass(violation, error).
+subclass(training_deficiency, latent_error).    % extension: lack of specific training
+subclass(lack_of_training, latent_error).       % Section 5 addition (CQ3)
+
+% Factors: the Dirty Dozen, split into personal and contextual factors
+subclass(personal_factor, factor).  subclass(contextual_factor, factor).
+subclass(lack_of_knowledge, personal_factor).
+subclass(distraction, personal_factor).
+subclass(lack_of_awareness, personal_factor).
+subclass(lack_of_assertiveness, personal_factor).
+subclass(complacency, personal_factor).
+subclass(stress, personal_factor).
+subclass(fatigue, personal_factor).
+subclass(lack_of_communication, contextual_factor).
+subclass(lack_of_teamwork, contextual_factor).
+subclass(pressure, contextual_factor).
+subclass(lack_of_parts, contextual_factor).
+subclass(inadequate_norms, contextual_factor).
+% dirtyDozenFactor = union of the 12 (a union is a set of facts in Datalog)
+subclass(lack_of_knowledge, dirty_dozen_factor). subclass(distraction, dirty_dozen_factor).
+subclass(lack_of_awareness, dirty_dozen_factor). subclass(lack_of_assertiveness, dirty_dozen_factor).
+subclass(complacency, dirty_dozen_factor).       subclass(stress, dirty_dozen_factor).
+subclass(fatigue, dirty_dozen_factor).           subclass(lack_of_communication, dirty_dozen_factor).
+subclass(lack_of_teamwork, dirty_dozen_factor).  subclass(pressure, dirty_dozen_factor).
+subclass(lack_of_parts, dirty_dozen_factor).     subclass(inadequate_norms, dirty_dozen_factor).
+
+% ---------- 1b. Technical factors (tech_ontology) --------------------------
+subclass(powerplant_malfunction, technical_failure).
+subclass(fan_blade_fracture, powerplant_malfunction).
+subclass(thrust_loss, powerplant_malfunction).
+subclass(structural_failure, technical_failure).
+subclass(flight_control_anomaly, technical_failure).
+subclass(system_non_operation, technical_failure).
+subclass(airframe_system_failure, technical_failure).   % extension: other NTSB "Aircraft systems"
+subclass(hardware_failure, technical_failure).          % extension: NTSB "Fluids/misc hardware"
+
+subclass(fatigue_crack, latent_technical_condition).
+subclass(lubrication_breakdown, latent_technical_condition).
+subclass(design_or_certification_flaw, latent_technical_condition).
+subclass(lack_of_defences, latent_technical_condition).
+
+% Environmental technical factors are contextual factors (as in tech_ontology)
+subclass(environmental_technical_factor, contextual_factor).
+subclass(weather_hazard, environmental_technical_factor).       % extension
+subclass(physical_hazard, environmental_technical_factor).      % extension
+subclass(operating_environment, environmental_technical_factor).% extension
+subclass(bird_strike, physical_hazard).
+subclass(icing_condition, weather_hazard).
+subclass(convective_turbulence, weather_hazard).
+subclass(low_visibility_fog, weather_hazard).
+
+% Organizational processes (hf spelling "organizational")
+subclass(inadequate_maintenance_schedule, organizational_process).
+subclass(inadequate_design_or_certification, organizational_process).
+subclass(inadequate_operational_guidance, organizational_process).
+
+% Failure modes (tech_ontology FailureMode), values of has_failure_mode
+subclass(fatigue_wear_corrosion, failure_mode). subclass(fractured, failure_mode).
+subclass(separated, failure_mode).              subclass(not_used_or_operated, failure_mode).
+subclass(degraded, failure_mode).               subclass(malfunctioning, failure_mode).
+subclass(asymmetric, failure_mode).
+
+% Aircraft systems and components (tech_ontology)
+subclass(aircraft_system, aircraft_system_or_component).
+subclass(aircraft_component, aircraft_system_or_component).
+subclass(powerplant_system, aircraft_system).      subclass(flight_control_system, aircraft_system).
+subclass(landing_gear_system, aircraft_system).    subclass(airframe_structure, aircraft_system).
+subclass(ice_protection_system, aircraft_system).  subclass(fuel_and_lubrication_system, aircraft_system).
+subclass(turbine_engine, aircraft_component).      subclass(reciprocating_engine, aircraft_component).
+subclass(fan_blade, aircraft_component).           subclass(carburetor, aircraft_component).
+subclass(carburetor_heat_valve, aircraft_component). subclass(lubrication_system, aircraft_component).
+subclass(flap_system, aircraft_component).         subclass(main_landing_gear, aircraft_component).
+subclass(fuselage_structure, aircraft_component).  subclass(wing_structure, aircraft_component).
+subclass(engine_nacelle, aircraft_component).
+subclass(engine_pylon, aircraft_component).       % Section 5 addition (ADREP 11712000 Engine mount)
+
+% Value partitions (tech_ontology nominals): DamageLevel, OccurrenceType
+base_type(no_damage, damage_level).          base_type(minor_damage, damage_level).
+base_type(substantial_damage, damage_level). base_type(destroyed, damage_level).
+base_type(accident, occurrence_type).        base_type(incident, occurrence_type).
+
+% Extensions without an OWL counterpart
+subclass(aircraft_state, state).            % e.g. airspeed not maintained: not a fault
+subclass(third_party_act, act).             % e.g. passenger not seated
+
+% ---------- 1c. Anchoring NTSB codes to the vocabulary --------------------
+remote_role("Maintenance personnel").
+third_party_role("Passenger").  third_party_role("Other").
+
+% Dirty Dozen factor by NTSB tier 3 (personnel findings)
+factor_t3("Knowledge", lack_of_knowledge).
+factor_t3("Experience/qualifications", lack_of_knowledge).
+factor_t3("Training", lack_of_knowledge).
+factor_t3("Attention/monitoring", distraction).
+factor_t3("Perception/orientation/illusion", lack_of_awareness).
+factor_t3("Alertness/Fatigue", fatigue).
+factor_t3("Mental/emotional state", stress).
+factor_t3("Cognitive limitation", stress).
+factor_t3("Communication (personnel)", lack_of_communication).
+factor_t3("Impairment/incapacitation", personal_factor).
+factor_t3("Sensory ability/limitation", personal_factor).
+factor_t3("Personality/attitude", personal_factor).
+% ... refined by tier 4 where tier 4 is more specific
+factor_t4("CRM/MRM techniques", lack_of_teamwork).
+factor_t4("Task overload", stress).
+factor_t4("Situational awareness", lack_of_awareness).
+% environmental and aircraft codes that are Dirty Dozen factors
+env_factor_t3("Pressures/demands", pressure).
+env_factor_t3("Air traffic/operating proc", inadequate_norms).
+aircraft_factor_mod("Not installed/available", lack_of_parts).
+
+% Reason's error type by tier 4 / tier 3 (applies to active AND latent errors)
+error_kind_t4("Incorrect action performance", slip).
+error_kind_t4("Incorrect action sequence", slip).
+error_kind_t4("Unnecessary action", slip).
+error_kind_t4("Delayed action", slip).
+error_kind_t4("Forgotten action/omission", lapse).
+error_kind_t4("Incomplete action", lapse).
+error_kind_t4("Lack of action", lapse).
+error_kind_t4("Incorrect action selection", mistake).
+error_kind_t4("Use of policy/procedure", violation).
+error_kind_t4("Use of checklist", violation).
+error_kind_t3("Info processing/decision", mistake).
+error_kind_t3("Planning/preparation", mistake).
+error_kind_t3("Workload management", mistake).
+error_kind_t3("Use of equip/info", slip).
+
+% Aircraft findings
+aircraft_part_t2("Aircraft power plant", powerplant_malfunction).
+aircraft_part_t2("Aircraft systems", airframe_system_failure).
+aircraft_part_t2("Aircraft structures", structural_failure).
+aircraft_part_t2("Fluids/misc hardware", hardware_failure).
+aircraft_part_t3("Flight control system", flight_control_anomaly).
+failure_modifier("Failure").             failure_modifier("Malfunction").
+failure_modifier("Damaged/degraded").    failure_modifier("Inoperative").
+failure_modifier("Fatigue/wear/corrosion"). failure_modifier("Fluid condition").
+failure_modifier("Design").              failure_modifier("Incorrect service/maintenance").
+failure_modifier("Inadequate inspection"). failure_modifier("Not serviced/maintained").
+failure_modifier("Related maintenance info"). failure_modifier("Attain/maintain not possible").
+failure_modifier("Unknown/Not determined"). failure_modifier("Not specified").
+% a system that was not operated or configured when required (SystemNonOperation)
+non_operation_mode("Not used/operated").  non_operation_mode("Incorrect use/operation").
+non_operation_mode("Unintentional use/operation").
+% an aircraft limit or parameter that was not kept (aircraft state, not a fault)
+misuse_mode("Not attained/maintained").  misuse_mode("Capability exceeded").
+misuse_mode("Related operating info").   misuse_mode("Fluid management").
+% NTSB modifier -> failure mode of tech_ontology
+failure_mode_of("Fatigue/wear/corrosion", fatigue_wear_corrosion).
+failure_mode_of("Damaged/degraded", degraded).
+failure_mode_of("Malfunction", malfunctioning).
+failure_mode_of("Not used/operated", not_used_or_operated).
+mechanism_mode("Fatigue/wear/corrosion", degradation).
+mechanism_mode("Fluid condition", contamination).
+mechanism_mode("Design", design_flaw).
+mechanism_mode("Incorrect service/maintenance", maintenance_induced).
+mechanism_mode("Inadequate inspection", maintenance_induced).
+mechanism_mode("Not serviced/maintained", maintenance_induced).
+mechanism_mode("Related maintenance info", maintenance_induced).
+
+% Environmental and organizational findings
+env_t2("Conditions/weather/phenomena", weather_hazard).
+env_t2("Physical environment", physical_hazard).
+env_t2("Operating environment", operating_environment).
+env_t4("Animal(s)/bird(s)", bird_strike).
+env_t4("Conducive to structural icing", icing_condition).
+env_t4("Convective turbulence", convective_turbulence).
+env_t3("Convective weather", convective_turbulence).
+env_t3("Ceiling/visibility/precip", low_visibility_fog).
+env_effect_on_equipment("Effect on equipment").
+org_t2("Development", inadequate_design_or_certification).
+org_t3("Policy/procedure", inadequate_operational_guidance).
+org_t3("Culture", inadequate_operational_guidance).
+org_t4("Adequacy of documents/info", inadequate_operational_guidance).
+org_t4("Oversight of maintenance", inadequate_maintenance_schedule).
+
+% ---------- 1d. CICTT categories of the sequence of events ----------------
+cictt("System/Component Failure (Powerplant)", scf_pp).
+cictt("System/Component Failure (Non-Powerplant)", scf_np).
+cictt("Fire", fire).               cictt("Turbulence", turb).
+cictt("Windshear/Thunderstorm", wstrw). cictt("Icing", ice).
+cictt("Birdstrike", bird).         cictt("Wildlife Encounter (non-bird)", wild).
+cictt("Ground Collision", gcol).   cictt("Runway Incursion", ri).
+cictt("Midair", mac).              cictt("Air Traffic", atm).
+cictt("Navigation Error", nav).    cictt("Abrupt Maneuver", aman).
+cictt("Runway Excursion", re).     cictt("Abnormal Runway Contact", arc).
+cictt("Undershoot/Overshoot", usos). cictt("Loss Of Control (Inflight)", loc_i).
+cictt("Loss Of Control (Ground)", loc_g). cictt("CFIT", cfit).
+cictt("Collision During Takeoff/Land", ctol). cictt("Ground Handling", ramp).
+cictt("Airport Occurrence", adrm). cictt("Cabin Safety", cabin).
+cictt("Evacuation", evac).         cictt("Medical Event", med).
+cictt("Other", othr).
+outcome_category(cabin). outcome_category(evac). outcome_category(othr). outcome_category(med).
+
+% Which kind of factor can account for which CICTT category
+accounts_for(powerplant_malfunction, scf_pp).
+accounts_for(flight_control_anomaly, scf_np). accounts_for(flight_control_anomaly, loc_i).
+accounts_for(system_non_operation, scf_np).
+accounts_for(airframe_system_failure, scf_np). accounts_for(structural_failure, scf_np).
+accounts_for(hardware_failure, scf_np).        accounts_for(technical_failure, fire).
+accounts_for(weather_hazard, turb).  accounts_for(weather_hazard, wstrw).
+accounts_for(weather_hazard, ice).   accounts_for(weather_hazard, loc_i).
+accounts_for(weather_hazard, aman).  accounts_for(weather_hazard, re).
+accounts_for(physical_hazard, bird). accounts_for(physical_hazard, wild).
+accounts_for(physical_hazard, re).   accounts_for(physical_hazard, gcol).
+accounts_for(physical_hazard, loc_g).
+accounts_for(airframe_system_failure, arc). accounts_for(airframe_system_failure, loc_i).
+accounts_for(airframe_system_failure, nav).
+accounts_for(operating_environment, ri).  accounts_for(operating_environment, adrm).
+accounts_for(operating_environment, atm). accounts_for(operating_environment, nav).
+accounts_for(operating_environment, mac). accounts_for(operating_environment, gcol).
+accounts_for(latent_error, scf_pp).       accounts_for(latent_error, scf_np).
+operator_category(gcol). operator_category(ri).   operator_category(mac).
+operator_category(atm).  operator_category(nav).  operator_category(aman).
+operator_category(re).   operator_category(arc).  operator_category(usos).
+operator_category(loc_i). operator_category(loc_g). operator_category(cfit).
+operator_category(ctol). operator_category(ramp). operator_category(adrm).
+operator_category(fire). operator_category(turb).
+accounts_for(error, ?G)          :- operator_category(?G).
+accounts_for(aircraft_state, ?G) :- operator_category(?G).
+accounts_for(factor, ?G)         :- operator_category(?G).
+
+% ---------- 1e. Anchoring systems, components, damage (tech_ontology) ----------
+system_t2_class("Aircraft power plant", powerplant_system).
+system_t2_class("Aircraft structures", airframe_structure).
+system_t2_class("Fluids/misc hardware", fuel_and_lubrication_system).
+system_t3_class("Flight control system", flight_control_system).
+system_t3_class("Auto flight system", flight_control_system).
+system_t3_class("Landing gear system", landing_gear_system).
+system_t3_class("Ice/rain protection system", ice_protection_system).
+system_t3_class("Fuel system", fuel_and_lubrication_system).
+system_t3_class("Eng oil sys (airframe furnish)", fuel_and_lubrication_system).
+component_t3_class("Engine (turbine/turboprop)", turbine_engine).
+component_t3_class("Engine (reciprocating)", reciprocating_engine).
+component_t3_class("Fuselage", fuselage_structure).
+component_t3_class("Wing structure", wing_structure).
+component_t3_class("Nacelles/pylons structure", engine_nacelle).
+component_t4_class("Main landing gear", main_landing_gear).
+component_t4_class("Main landing gear attach sec", main_landing_gear).
+component_t4_class("Main gear strut/axle/truck", main_landing_gear).
+component_t4_class("Trailing edge flaps", flap_system).
+component_t4_class("Carburetor", carburetor).
+component_t4_class("Oil system", lubrication_system).
+damage_value("None", no_damage).        damage_value("Minor", minor_damage).
+damage_value("Substantial", substantial_damage). damage_value("Destroyed", destroyed).
+more_severe(destroyed, substantial_damage).  more_severe(destroyed, minor_damage).
+more_severe(destroyed, no_damage).           more_severe(substantial_damage, minor_damage).
+more_severe(substantial_damage, no_damage).  more_severe(minor_damage, no_damage).
+occurrence_value("Accident", accident).      occurrence_value("Incident", incident).
+
+% tech_ontology AllDisjointClasses (two axioms), as facts for the violation check
+disjoint(event, technical_failure).  disjoint(event, latent_technical_condition).  disjoint(event, error).
+disjoint(event, factor).  disjoint(event, organizational_process).  disjoint(event, aircraft_system_or_component).
+disjoint(event, failure_mode).  disjoint(event, damage_level).
+disjoint(event, occurrence_type).  disjoint(technical_failure, latent_technical_condition).  disjoint(technical_failure, error).
+disjoint(technical_failure, factor).  disjoint(technical_failure, organizational_process).  disjoint(technical_failure, aircraft_system_or_component).
+disjoint(technical_failure, failure_mode).  disjoint(technical_failure, damage_level).
+disjoint(technical_failure, occurrence_type).  disjoint(latent_technical_condition, error).  disjoint(latent_technical_condition, factor).
+disjoint(latent_technical_condition, organizational_process).  disjoint(latent_technical_condition, aircraft_system_or_component).  disjoint(latent_technical_condition, failure_mode).
+disjoint(latent_technical_condition, damage_level).  disjoint(latent_technical_condition, occurrence_type).
+disjoint(error, factor).  disjoint(error, organizational_process).  disjoint(error, aircraft_system_or_component).
+disjoint(error, failure_mode).  disjoint(error, damage_level).
+disjoint(error, occurrence_type).  disjoint(factor, organizational_process).  disjoint(factor, aircraft_system_or_component).
+disjoint(factor, failure_mode).  disjoint(factor, damage_level).
+disjoint(factor, occurrence_type).  disjoint(organizational_process, aircraft_system_or_component).  disjoint(organizational_process, failure_mode).
+disjoint(organizational_process, damage_level).  disjoint(organizational_process, occurrence_type).
+disjoint(aircraft_system_or_component, failure_mode).  disjoint(aircraft_system_or_component, damage_level).
+disjoint(aircraft_system_or_component, occurrence_type).  disjoint(failure_mode, damage_level).
+disjoint(failure_mode, occurrence_type).  disjoint(damage_level, occurrence_type).
+disjoint(powerplant_system, flight_control_system).  disjoint(powerplant_system, landing_gear_system).  disjoint(powerplant_system, airframe_structure).
+disjoint(powerplant_system, ice_protection_system).  disjoint(powerplant_system, fuel_and_lubrication_system).  disjoint(flight_control_system, landing_gear_system).
+disjoint(flight_control_system, airframe_structure).  disjoint(flight_control_system, ice_protection_system).  disjoint(flight_control_system, fuel_and_lubrication_system).
+disjoint(landing_gear_system, airframe_structure).  disjoint(landing_gear_system, ice_protection_system).  disjoint(landing_gear_system, fuel_and_lubrication_system).
+disjoint(airframe_structure, ice_protection_system).  disjoint(airframe_structure, fuel_and_lubrication_system).  disjoint(ice_protection_system, fuel_and_lubrication_system).
+
+% =====================================================================
+% PART 2  --  RULES
+% =====================================================================
+
+% ---------- R0. Structure and subsumption ---------------------------------
+finding_event(?F, ?E) :- finding(?F, ?V), vehicle(?V, ?E).
+seq_event_of(?S, ?E)  :- seq_event(?S, ?V), vehicle(?V, ?E).
+same_event(?F1, ?F2)  :- finding_event(?F1, ?E), finding_event(?F2, ?E), ?F1 != ?F2.
+same_vehicle(?F1, ?F2) :- finding(?F1, ?V), finding(?F2, ?V), ?F1 != ?F2.
+
+is_sub(?C, ?C) :- subclass(?C, ?Any).
+is_sub(?C, ?C) :- subclass(?Any, ?C).
+is_sub(?C, ?D) :- subclass(?C, ?X), is_sub(?X, ?D).
+
+% base_type: types read off the codes (or asserted).  type: base_type plus
+% types inferred from property ranges.  Negation is only ever applied to
+% base_is_a, which keeps the program stratified.
+type(?X, ?C)       :- base_type(?X, ?C).
+base_is_a(?X, ?D)  :- base_type(?X, ?C), is_sub(?C, ?D).
+is_a(?X, ?D)       :- type(?X, ?C), is_sub(?C, ?D).
+
+% ---------- R1. Typing findings (definitions D1-D8) ------------------------
+personnel(?F)        :- tier1(?F, "Personnel issues").
+remote_role_of(?F)   :- modifier(?F, ?R), remote_role(?R).
+remote_personnel(?F) :- personnel(?F), remote_role_of(?F).
+remote_personnel(?F) :- personnel(?F), tier3(?F, "Maintenance").
+remote_personnel(?F) :- personnel(?F), tier3(?F, "Inspection").
+third_party(?F)      :- personnel(?F), modifier(?F, ?R), third_party_role(?R).
+has_factor_t4(?T4)   :- factor_t4(?T4, ?Any).
+has_kind_t4(?T4)     :- error_kind_t4(?T4, ?Any).
+factor_finding(?F)   :- personnel(?F), tier4(?F, ?T4), factor_t4(?T4, ?Any).
+factor_finding(?F)   :- personnel(?F), tier3(?F, ?T3), factor_t3(?T3, ?Any).
+error_finding(?F)    :- personnel(?F), ~third_party(?F), ~factor_finding(?F).
+
+% D1 Dirty Dozen factors (personal / contextual)
+base_type(?F, ?K) :- personnel(?F), ~third_party(?F), tier4(?F, ?T4), factor_t4(?T4, ?K).
+base_type(?F, ?K) :- personnel(?F), ~third_party(?F), tier3(?F, ?T3), factor_t3(?T3, ?K),
+                     tier4(?F, ?T4), ~has_factor_t4(?T4).
+base_type(?F, ?K) :- tier1(?F, "Environmental issues"), tier3(?F, ?T3), env_factor_t3(?T3, ?K).
+base_type(?F, contextual_factor) :- tier1(?F, "Environmental issues"),
+                     tier2(?F, "Task environment"), tier3(?F, ?T3), ~env_factor_t3(?T3, pressure).
+base_type(?F, ?K) :- tier1(?F, "Aircraft"), modifier(?F, ?M), aircraft_factor_mod(?M, ?K),
+                     ~tier3(?F, "Maintenance/inspections").
+
+% D2 active error: an error by a front-line person
+base_type(?F, active_error) :- error_finding(?F), ~remote_personnel(?F).
+% D3 latent error: an error made remote from the controls (maintenance)
+base_type(?F, latent_error) :- error_finding(?F), remote_personnel(?F).
+base_type(?F, latent_error) :- tier1(?F, "Aircraft"), tier3(?F, "Maintenance/inspections").
+% D4 Reason's error kind, independent of active/latent
+base_type(?F, ?K) :- error_finding(?F), tier4(?F, ?T4), error_kind_t4(?T4, ?K).
+base_type(?F, ?K) :- error_finding(?F), tier3(?F, ?T3), error_kind_t3(?T3, ?K),
+                     tier4(?F, ?T4), ~has_kind_t4(?T4).
+base_type(?F, third_party_act) :- third_party(?F).
+
+% D5 technical failure: an aircraft part with a genuine failure mode
+failed_part(?F) :- tier1(?F, "Aircraft"), modifier(?F, ?M), failure_modifier(?M).
+has_part_t3(?T3) :- aircraft_part_t3(?T3, ?Any).
+base_type(?F, ?K) :- failed_part(?F), tier3(?F, ?T3), aircraft_part_t3(?T3, ?K).
+base_type(?F, ?K) :- failed_part(?F), tier2(?F, ?T2), aircraft_part_t2(?T2, ?K),
+                     tier3(?F, ?T3), ~has_part_t3(?T3).
+% D5b system non-operation: a system not operated or configured when required
+base_type(?F, system_non_operation) :- tier1(?F, "Aircraft"), modifier(?F, ?M),
+                                       non_operation_mode(?M).
+has_failure_mode(?F, ?K) :- tier1(?F, "Aircraft"), modifier(?F, ?M), failure_mode_of(?M, ?K).
+% D6 a failed part whose modifier names a human origin (maintenance, design)
+%    is NOT also typed as an error: tech_ontology declares technical failures
+%    and errors disjoint. The origin is used by the defined classes instead.
+human_origin(?F, ?K) :- failed_part(?F), modifier(?F, ?M), mechanism_mode(?M, ?K),
+                        human_origin_kind(?K).
+human_origin_kind(maintenance_induced). human_origin_kind(design_flaw).
+% D7 aircraft state: an aircraft limit or parameter not kept (not a fault)
+base_type(?F, aircraft_state) :- tier1(?F, "Aircraft"), modifier(?F, ?M), misuse_mode(?M).
+base_type(?F, aircraft_state) :- tier1(?F, "Aircraft"), tier2(?F, "Aircraft oper/perf/capability").
+base_type(?F, aircraft_state) :- tier1(?F, "Aircraft"), tier2(?F, "Aircraft handling/service"),
+                                 ~tier3(?F, "Maintenance/inspections").
+% D8 environmental technical factors and organizational processes
+env_finding(?F) :- tier1(?F, "Environmental issues"), tier3(?F, ?T3),
+                   ~env_factor_t3(?T3, pressure), ~env_factor_t3(?T3, inadequate_norms).
+base_type(?F, ?K) :- env_finding(?F), tier2(?F, ?T2), env_t2(?T2, ?K).
+base_type(?F, ?K) :- env_finding(?F), tier3(?F, ?T3), env_t3(?T3, ?K).
+base_type(?F, ?K) :- env_finding(?F), tier4(?F, ?T4), env_t4(?T4, ?K).
+base_type(?F, organizational_process) :- tier1(?F, "Organizational issues").
+base_type(?F, ?K) :- tier1(?F, "Organizational issues"), tier2(?F, ?T2), org_t2(?T2, ?K).
+base_type(?F, ?K) :- tier1(?F, "Organizational issues"), tier3(?F, ?T3), org_t3(?T3, ?K).
+base_type(?F, ?K) :- tier1(?F, "Organizational issues"), tier4(?F, ?T4), org_t4(?T4, ?K).
+
+% ---------- R2. Causal relations (sub-properties of direct_cause) ----------
+% Which findings are causal: flagged as probable cause; if an investigation
+% flags none, every finding counts (closed-world default)
+has_flagged_cause(?E) :- in_probable_cause(?F), finding_event(?F, ?E).
+causal(?E, ?F) :- in_probable_cause(?F), finding_event(?F, ?E).
+causal(?E, ?F) :- finding_event(?F, ?E), ~has_flagged_cause(?E).
+
+% Event level
+has_active_error(?E, ?A)   :- causal(?E, ?A), base_is_a(?A, active_error).
+has_technical_failure(?E, ?S) :- causal(?E, ?S), base_is_a(?S, technical_failure).
+direct_cause(?E, ?F)       :- causal(?E, ?F).
+
+% "Pure" latent errors / organisational processes are not themselves failed
+% parts; only these act as upstream causes (keeps caused_by acyclic)
+pure_latent(?L) :- base_is_a(?L, latent_error), ~base_is_a(?L, technical_failure).
+pure_org(?P)    :- base_is_a(?P, organizational_process), ~base_is_a(?P, technical_failure).
+has_latent_in(?E) :- finding_event(?L, ?E), pure_latent(?L).
+front(?F) :- base_is_a(?F, active_error).
+front(?F) :- base_is_a(?F, technical_failure).
+env_factor(?C) :- base_is_a(?C, environmental_technical_factor).
+
+% Human pathway (as in the OWL ontology)
+has_personal_factor(?A, ?P)   :- base_is_a(?A, active_error), base_is_a(?P, personal_factor),
+                                 ~remote_role_of(?P), same_vehicle(?A, ?P).
+has_personal_factor(?L, ?P)   :- pure_latent(?L), base_is_a(?P, personal_factor),
+                                 remote_role_of(?P), same_event(?L, ?P).
+has_contextual_factor(?A, ?C) :- base_is_a(?A, active_error), base_is_a(?C, contextual_factor),
+                                 ~env_factor(?C), same_event(?A, ?C).
+has_latent_error(?X, ?L)      :- front(?X), pure_latent(?L), same_event(?X, ?L).
+has_organisational_cause(?L, ?P) :- base_is_a(?L, latent_error), pure_org(?P), same_event(?L, ?P).
+has_organisational_cause(?X, ?P) :- front(?X), pure_org(?P), finding_event(?X, ?E),
+                                    finding_event(?P, ?E), ~has_latent_in(?E).
+% Technical pathway (tech_ontology)
+has_mechanism(?S) :- modifier(?S, ?M), mechanism_mode(?M, ?Any).
+genuine_failure(?S) :- base_is_a(?S, technical_failure), ~base_is_a(?S, system_non_operation).
+% extension: a part failing without a known mechanism is attributed to a
+% failed part with a known mechanism on the same aircraft (cascading failure)
+failure_caused_by(?S1, ?S2) :- genuine_failure(?S1), ~has_mechanism(?S1),
+                               genuine_failure(?S2), has_mechanism(?S2),
+                               same_vehicle(?S1, ?S2).
+has_environmental_factor(?S, ?H) :- base_is_a(?S, technical_failure), env_factor(?H),
+                      modifier(?H, ?M), env_effect_on_equipment(?M), same_event(?S, ?H).
+has_environmental_factor(?A, ?H) :- base_is_a(?A, active_error), env_factor(?H),
+                      modifier(?H, ?M), ~env_effect_on_equipment(?M), same_event(?A, ?H).
+% inducedByError: a system not operated because of a crew error
+induced_by_error(?S, ?A) :- base_is_a(?S, system_non_operation), base_is_a(?A, active_error),
+                            same_vehicle(?S, ?A).
+state_due_to(?S, ?A) :- base_is_a(?S, aircraft_state), base_is_a(?A, active_error),
+                        same_vehicle(?S, ?A).
+% (has_latent_condition and triggers_error: asserted in hand-modelled cases,
+%  not derivable from the NTSB codes)
+
+% Sub-property hierarchy and transitive caused_by
+direct_cause(?X, ?Y) :- has_active_error(?X, ?Y).
+direct_cause(?X, ?Y) :- has_technical_failure(?X, ?Y).
+direct_cause(?X, ?Y) :- has_personal_factor(?X, ?Y).
+direct_cause(?X, ?Y) :- has_contextual_factor(?X, ?Y).
+direct_cause(?X, ?Y) :- has_latent_error(?X, ?Y).
+direct_cause(?X, ?Y) :- has_organisational_cause(?X, ?Y).
+direct_cause(?X, ?Y) :- failure_caused_by(?X, ?Y).
+direct_cause(?X, ?Y) :- has_environmental_factor(?X, ?Y).
+direct_cause(?X, ?Y) :- induced_by_error(?X, ?Y).
+direct_cause(?X, ?Y) :- state_due_to(?X, ?Y).
+direct_cause(?X, ?Y) :- has_latent_condition(?X, ?Y).
+direct_cause(?Y, ?X) :- triggers_error(?X, ?Y).          % triggersError is a sub-property of causes
+caused_by(?X, ?Y) :- direct_cause(?X, ?Y).
+caused_by(?X, ?Z) :- direct_cause(?X, ?Y), caused_by(?Y, ?Z).
+causes(?Y, ?X)    :- caused_by(?X, ?Y).
+
+% Range axioms (as in the OWL ontology)
+type(?Y, active_error)           :- has_active_error(?X, ?Y).
+type(?Y, latent_error)           :- has_latent_error(?X, ?Y).
+type(?Y, personal_factor)        :- has_personal_factor(?X, ?Y).
+type(?Y, contextual_factor)      :- has_contextual_factor(?X, ?Y).
+type(?Y, organizational_process) :- has_organisational_cause(?X, ?Y).
+type(?Y, latent_technical_condition) :- has_latent_condition(?X, ?Y).
+type(?Y, technical_failure)      :- has_technical_failure(?X, ?Y).
+type(?Y, contextual_factor)      :- has_environmental_factor(?X, ?Y).
+type(?Y, error)                  :- induced_by_error(?X, ?Y).
+
+% ---------- R3. Defined classes --------------------------------------------
+% hf_ontology: humanevent, dirtyDozenEvent, organizationalRootEvent,
+% multiFactorError, unintendedError
+human_event(?E)                :- event(?E), has_active_error(?E, ?A), is_a(?A, active_error).
+dirty_dozen_event(?E)          :- event(?E), caused_by(?E, ?F), is_a(?F, dirty_dozen_factor).
+organizational_root_event(?E)  :- event(?E), caused_by(?E, ?P), is_a(?P, organizational_process).
+multi_factor_error(?A)         :- is_a(?A, active_error), direct_cause(?A, ?F1), is_a(?F1, factor),
+                                  direct_cause(?A, ?F2), is_a(?F2, factor), ?F1 != ?F2.
+unintended_error(?X)           :- is_a(?X, error), ~is_a(?X, violation).
+% tech_ontology: TechnicalPathEvent, MixedEvent, FatigueRelatedEvent,
+% OrganisationallyRootedTechnicalEvent, EnvironmentallyTriggeredTechnicalEvent,
+% HumanTechnicalInterfaceEvent
+technical_path_event(?E)       :- event(?E), has_technical_failure(?E, ?S), is_a(?S, technical_failure).
+mixed_event(?E)                :- human_event(?E), technical_path_event(?E).
+fatigue_related_event(?E)      :- event(?E), caused_by(?E, ?X), is_a(?X, fatigue_crack).
+fatigue_related_event(?E)      :- event(?E), caused_by(?E, ?X), has_failure_mode(?X, ?M),
+                                  is_a(?M, fatigue_wear_corrosion).
+organisationally_rooted_technical_event(?E) :- event(?E), has_technical_failure(?E, ?S),
+                                  is_a(?S, technical_failure),
+                                  caused_by(?S, ?P), is_a(?P, organizational_process).
+environmentally_triggered_technical_event(?E) :- event(?E), has_technical_failure(?E, ?S),
+                                  is_a(?S, technical_failure),
+                                  caused_by(?S, ?H), is_a(?H, environmental_technical_factor).
+human_technical_interface_event(?E) :- event(?E), has_technical_failure(?E, ?S), is_a(?S, system_non_operation),
+                                  induced_by_error(?S, ?X), is_a(?X, error).
+% Datalog extensions
+maintenance_induced_failure(?S) :- is_a(?S, technical_failure), caused_by(?S, ?L),
+                                   is_a(?L, latent_error).
+maintenance_induced_failure(?S) :- human_origin(?S, maintenance_induced).
+human_induced_technical_event(?E) :- has_technical_failure(?E, ?S), caused_by(?S, ?X),
+                                     is_a(?X, error).
+human_induced_technical_event(?E) :- organisationally_rooted_technical_event(?E).
+human_induced_technical_event(?E) :- has_technical_failure(?E, ?S), human_origin(?S, ?K).
+error_in_chain(?E)           :- event(?E), caused_by(?E, ?X), is_a(?X, error).
+% Classes that need negation (not expressible in OWL without closure axioms)
+purely_technical_event(?E)   :- technical_path_event(?E), ~error_in_chain(?E),
+                                ~organizational_root_event(?E).
+purely_human_event(?E)       :- human_event(?E), ~technical_path_event(?E).
+environmental_event(?E)      :- event(?E), caused_by(?E, ?H), is_a(?H, environmental_technical_factor).
+environment_only_event(?E)   :- environmental_event(?E), ~error_in_chain(?E),
+                                ~technical_path_event(?E), ~organizational_root_event(?E).
+has_any_cause(?X)  :- direct_cause(?X, ?Y).
+root_cause(?E, ?F) :- event(?E), caused_by(?E, ?F), ~has_any_cause(?F).
+
+% ---------- R4. Residuals: candidate black swans ----------------------------
+not_determined(?F) :- tier1(?F, "Not determined").
+determined(?E) :- direct_cause(?E, ?F), ~not_determined(?F).
+unexplained_event(?E) :- event(?E), ~determined(?E).
+unexplained_failure(?E, ?S) :- has_technical_failure(?E, ?S), genuine_failure(?S),
+                               ~has_mechanism(?S), ~has_any_cause(?S).
+seq_category(?S, ?G) :- seq_group(?S, ?Name), cictt(?Name, ?G).
+accounted(?S) :- seq_category(?S, ?G), seq_event_of(?S, ?E), finding_event(?F, ?E),
+                 is_a(?F, ?C), accounts_for(?C, ?G).
+accounted(?S) :- seq_category(?S, ?G), outcome_category(?G).
+unaccounted_step(?E, ?S) :- seq_event_of(?S, ?E), seq_category(?S, ?G), ~accounted(?S),
+                            determined(?E).
+black_swan_candidate(?E) :- unexplained_failure(?E, ?S).
+black_swan_candidate(?E) :- unaccounted_step(?E, ?S), defining_step(?S).
+
+% ---------- R5. Violation predicates (disjointness, acyclicity) -------------
+disjoint(active_error, latent_error).  disjoint(personal_factor, contextual_factor).
+disjoint(slip, lapse).   disjoint(slip, mistake).   disjoint(slip, violation).
+disjoint(lapse, mistake). disjoint(lapse, violation). disjoint(mistake, violation).
+disjoint(error, factor). disjoint(event, error). disjoint(event, factor).
+disjoint(event, organizational_process). disjoint(error, organizational_process).
+disjoint(factor, organizational_process).
+disjoint(technical_failure, latent_technical_condition). disjoint(technical_failure, error).
+violation_of_disjointness(?X, ?C, ?D) :- disjoint(?C, ?D), is_a(?X, ?C), is_a(?X, ?D).
+cyclic_cause(?X) :- caused_by(?X, ?X).
+
+% ---------- R6. Competency questions (Introduction) --------------------------
+flight_crew_role("Flight crew"). flight_crew_role("Pilot"). flight_crew_role("Copilot").
+flight_crew_role("Instructor/check pilot"). flight_crew_role("Pilot of other aircraft").
+training_code("Training").          training_code("Initial training").
+training_code("Recurrent training"). training_code("Upgrade training").
+training_code("Emergency proc training"). training_code("Training with equipment").
+training_code("Type/qual of instruct/training"). training_code("Total instruct/training recvd").
+training_problem(?F) :- tier3(?F, ?T), training_code(?T).
+training_problem(?F) :- tier4(?F, ?T), training_code(?T).
+training_problem(?F) :- is_a(?F, training_deficiency).
+training_problem(?F) :- is_a(?F, lack_of_training).
+performed_by(?F, ?R) :- modifier(?F, ?R).
+
+% CQ1 Which events involve a member of the flight crew?
+cq1_flight_crew_event(?E) :- finding_event(?F, ?E), performed_by(?F, ?R), flight_crew_role(?R).
+cq1_flight_crew_event(?E) :- event(?E), caused_by(?E, ?F), performed_by(?F, ?R), flight_crew_role(?R).
+% CQ2 Which organisational processes are connected to an event, directly or
+%     through other contributing factors?
+cq2_organizational_process(?E, ?P) :- event(?E), caused_by(?E, ?P), is_a(?P, organizational_process).
+% CQ3 Which events are connected to training problems?
+cq3_training_event(?E) :- event(?E), caused_by(?E, ?F), training_problem(?F).
+% CQ4 Which active errors have no latent cause recorded in the knowledge base?
+%     (needs negation: not expressible as an OWL class under the open world)
+has_latent_cause(?A) :- caused_by(?A, ?L), is_a(?L, latent_error).
+cq4_error_without_latent_cause(?A) :- is_a(?A, active_error), ~has_latent_cause(?A).
+% CQ5 Which events involved failures affecting multiple aircraft components?
+cq5_multi_component_event(?E) :- has_technical_failure(?E, ?S1), affects_system(?S1, ?C1),
+                                 has_technical_failure(?E, ?S2), affects_system(?S2, ?C2),
+                                 ?C1 != ?C2.
+% CQ6 Which accidents involved a functional system that was not operated
+%     properly RATHER THAN a mechanical failure?  ("rather than" needs negation)
+has_mechanical_failure(?E) :- has_technical_failure(?E, ?S), genuine_failure(?S).
+cq6_non_operation_event(?E) :- has_technical_failure(?E, ?S), is_a(?S, system_non_operation),
+                               induced_by_error(?S, ?A), is_a(?A, error),
+                               ~has_mechanical_failure(?E).
+
+% ---------- R7. The OWL partial definitions, as checks ----------------------
+% latentError SubClassOf directCause some organizationalProcess:
+% an existential in the head has no Datalog rule, so it becomes a check
+has_organizational_cause(?L) :- direct_cause(?L, ?P), is_a(?P, organizational_process).
+latent_error_without_organizational_cause(?L) :- is_a(?L, latent_error),
+                                                 ~has_organizational_cause(?L).
+% event SubClassOf causedBy only (error or factor or organizationalProcess),
+% extended with the technical classes (otherwise the two modules contradict):
+% a universal restriction becomes a check on the derived caused_by facts
+allowed_cause(?X) :- is_a(?X, error).
+allowed_cause(?X) :- is_a(?X, factor).
+allowed_cause(?X) :- is_a(?X, organizational_process).
+allowed_cause(?X) :- is_a(?X, technical_failure).
+allowed_cause(?X) :- is_a(?X, latent_technical_condition).
+cause_outside_allowed_classes(?E, ?X) :- event(?E), caused_by(?E, ?X), ~allowed_cause(?X).
+
+% ---------- R8. Systems, components, damage (tech_ontology) -----------------
+% Failure modes: each failure-mode value is an individual of its class
+base_type(?K, ?K) :- failure_mode_of(?M, ?K).
+% Types of the system and component individuals made from the NTSB codes
+base_type(?S, aircraft_system) :- system_t3(?S, ?T3).
+base_type(?S, ?K) :- system_t3(?S, ?T3), system_t3_class(?T3, ?K).
+has_system_t3_class(?T3) :- system_t3_class(?T3, ?Any).
+base_type(?S, ?K) :- system_t3(?S, ?T3), ~has_system_t3_class(?T3),
+                     system_t2(?S, ?T2), system_t2_class(?T2, ?K).
+base_type(?P, aircraft_component) :- part_t4(?P, ?T4).
+base_type(?P, ?K) :- part_t4(?P, ?T4), component_t4_class(?T4, ?K).
+base_type(?P, ?K) :- part_t3(?P, ?T3), component_t3_class(?T3, ?K).
+% Parthood: directComponent SubPropertyOf hasComponent (transitive),
+% isComponentOf inverse of hasComponent
+direct_component(?S, ?P) :- part_of(?P, ?S).
+has_component(?X, ?Y)    :- direct_component(?X, ?Y).
+has_component(?X, ?Y)    :- is_component_of(?Y, ?X).
+has_component(?X, ?Z)    :- has_component(?X, ?Y), has_component(?Y, ?Z).
+is_component_of(?Y, ?X)  :- has_component(?X, ?Y).
+% affectsSystem: the component (or system) that a technical failure affects
+affects_system(?F, ?P) :- finding_part(?F, ?P), base_is_a(?F, technical_failure).
+% Property chain: hasTechnicalFailure o affectsSystem SubPropertyOf involvesAffectedSystem
+involves_affected_system(?E, ?X) :- has_technical_failure(?E, ?S), affects_system(?S, ?X).
+% PowerplantFailure == TechnicalFailure and affectsSystem some
+%                      (PowerplantSystem or isComponentOf some PowerplantSystem)
+powerplant_failure(?S) :- is_a(?S, technical_failure), affects_system(?S, ?X),
+                          is_a(?X, powerplant_system).
+powerplant_failure(?S) :- is_a(?S, technical_failure), affects_system(?S, ?X),
+                          is_component_of(?X, ?Y), is_a(?Y, powerplant_system).
+% MultiSystemFailure == TechnicalFailure and affectsSystem min 2 AircraftSystemOrComponent
+multi_system_failure(?S) :- is_a(?S, technical_failure),
+                            affects_system(?S, ?X1), is_a(?X1, aircraft_system_or_component),
+                            affects_system(?S, ?X2), is_a(?X2, aircraft_system_or_component),
+                            ?X1 != ?X2.
+% hasDamageLevel (functional): the most severe damage of the event's aircraft
+vehicle_damage_level(?E, ?D) :- vehicle(?V, ?E), vehicle_damage(?V, ?N), damage_value(?N, ?D).
+has_more_severe_damage(?E, ?D) :- vehicle_damage_level(?E, ?D), vehicle_damage_level(?E, ?D2),
+                                  more_severe(?D2, ?D).
+has_damage_level(?E, ?D) :- vehicle_damage_level(?E, ?D), ~has_more_severe_damage(?E, ?D).
+% hasOccurrenceType (functional)
+has_occurrence_type(?E, ?K) :- event_class(?E, ?N), occurrence_value(?N, ?K).
+% Functional and asymmetric/irreflexive properties, as checks
+functional_violation(?E, has_damage_level) :- has_damage_level(?E, ?D1), has_damage_level(?E, ?D2), ?D1 != ?D2.
+functional_violation(?E, has_occurrence_type) :- has_occurrence_type(?E, ?K1), has_occurrence_type(?E, ?K2), ?K1 != ?K2.
+irreflexive_violation(?X, direct_cause) :- direct_cause(?X, ?X).
+asymmetric_violation(?X, ?Y, direct_cause) :- direct_cause(?X, ?Y), direct_cause(?Y, ?X).
+irreflexive_violation(?X, direct_component) :- direct_component(?X, ?X).
+asymmetric_violation(?X, ?Y, direct_component) :- direct_component(?X, ?Y), direct_component(?Y, ?X).
+
+% ---------- R9. Section 5 additions ------------------------------------------
+% trainingRelatedEvent == event and causedBy some lackOfTraining
+training_related_event(?E) :- event(?E), caused_by(?E, ?L), is_a(?L, lack_of_training).
+% Gap: a human event whose analysis never reaches an organisational process
+analysis_stops_at_person(?E) :- human_event(?E), ~organizational_root_event(?E).
+
+@export human_event :- csv {}.
+@export dirty_dozen_event :- csv {}.
+@export organizational_root_event :- csv {}.
+@export multi_factor_error :- csv {}.
+@export unintended_error :- csv {}.
+@export training_related_event :- csv {}.
+@export technical_path_event :- csv {}.
+@export mixed_event :- csv {}.
+@export powerplant_failure :- csv {}.
+@export multi_system_failure :- csv {}.
+@export fatigue_related_event :- csv {}.
+@export organisationally_rooted_technical_event :- csv {}.
+@export environmentally_triggered_technical_event :- csv {}.
+@export human_technical_interface_event :- csv {}.
+@export cq2_organizational_process :- csv {}.
+@export cq4_error_without_latent_cause :- csv {}.
+@export cq5_multi_component_event :- csv {}.
+@export cq6_non_operation_event :- csv {}.
+@export latent_error_without_organizational_cause :- csv {}.
+@export unexplained_failure :- csv {}.
+@export analysis_stops_at_person :- csv {}.
+@export violation_of_disjointness :- csv {}.
+@export cyclic_cause :- csv {}.
+@export functional_violation :- csv {}.
+@export irreflexive_violation :- csv {}.
+@export asymmetric_violation :- csv {}.
+@export caused_by :- csv {}.
+@export involves_affected_system :- csv {}.
+% ABox of tf_hf_ontology.rdf, generated by owl2facts.py
+base_type(ae1, active_error).
+direct_cause(ae1, f1).
+base_type(ae3a, active_error).
+base_type(ae3a, slip).
+direct_cause(ae3a, lk3).
+direct_cause(ae3a, pr3).
+direct_cause(ae3a, lc3).
+base_type(ae3b, active_error).
+base_type(ae3b, mistake).
+direct_cause(ae3b, la3).
+direct_cause(ae3b, cv3).
+base_type(ae4, active_error).
+base_type(ae4, mistake).
+direct_cause(ae4, la4).
+direct_cause(ae4, pr4).
+direct_cause(ae4, cw4).
+direct_cause(ae4, le4).
+base_type(cv3, contextual_factor).
+base_type(cw4, contextual_factor).
+base_type(ev1, event).
+has_active_error(ev1, ae1).
+base_type(ev3, event).
+has_active_error(ev3, ae3a).
+has_active_error(ev3, ae3b).
+base_type(ev4, event).
+has_active_error(ev4, ae4).
+base_type(f1, fatigue).
+base_type(la3, lack_of_awareness).
+base_type(la4, lack_of_awareness).
+base_type(lc3, contextual_factor).
+base_type(le4, latent_error).
+base_type(le4, mistake).
+direct_cause(le4, op4).
+base_type(lk3, lack_of_knowledge).
+base_type(op4, organizational_process).
+base_type(pr3, pressure).
+base_type(pr4, pressure).
+base_type(comp_A320_eng1, turbine_engine).
+is_component_of(comp_A320_eng1, sys_A320_powerplant).
+base_type(comp_A320_eng2, turbine_engine).
+is_component_of(comp_A320_eng2, sys_A320_powerplant).
+base_type(comp_A320_fuselage, fuselage_structure).
+base_type(comp_ATR42_flaps, flap_system).
+base_type(comp_Trent895_fanBlade, fan_blade).
+is_component_of(comp_Trent895_fanBlade, sys_B777_powerplant).
+base_type(env_CEN09MA142_icing, icing_condition).
+base_type(env_DCA09MA026_birdstrike, bird_strike).
+base_type(err_CEN09MA142_sopFailure, active_error).
+direct_cause(err_CEN09MA142_sopFailure, fac_CEN09MA142_fatigue).
+base_type(event_CEN09MA142, event).
+has_occurrence_type(event_CEN09MA142, accident).
+has_damage_level(event_CEN09MA142, substantial_damage).
+has_technical_failure(event_CEN09MA142, fail_CEN09MA142_flapAnomaly).
+has_active_error(event_CEN09MA142, err_CEN09MA142_sopFailure).
+base_type(event_DCA09MA026, event).
+has_occurrence_type(event_DCA09MA026, accident).
+has_damage_level(event_DCA09MA026, substantial_damage).
+has_technical_failure(event_DCA09MA026, fail_DCA09MA026_dualThrustLoss).
+has_technical_failure(event_DCA09MA026, fail_DCA09MA026_fuselageDamage).
+base_type(event_ENG09IA002, event).
+has_occurrence_type(event_ENG09IA002, incident).
+has_damage_level(event_ENG09IA002, minor_damage).
+has_technical_failure(event_ENG09IA002, fail_ENG09IA002_bladeFracture).
+base_type(fac_CEN09MA142_fatigue, fatigue).
+base_type(fail_CEN09MA142_flapAnomaly, flight_control_anomaly).
+affects_system(fail_CEN09MA142_flapAnomaly, comp_ATR42_flaps).
+has_environmental_factor(fail_CEN09MA142_flapAnomaly, env_CEN09MA142_icing).
+triggers_error(fail_CEN09MA142_flapAnomaly, err_CEN09MA142_sopFailure).
+base_type(fail_DCA09MA026_dualThrustLoss, thrust_loss).
+affects_system(fail_DCA09MA026_dualThrustLoss, comp_A320_eng1).
+affects_system(fail_DCA09MA026_dualThrustLoss, comp_A320_eng2).
+has_environmental_factor(fail_DCA09MA026_dualThrustLoss, env_DCA09MA026_birdstrike).
+base_type(fail_DCA09MA026_fuselageDamage, structural_failure).
+affects_system(fail_DCA09MA026_fuselageDamage, comp_A320_fuselage).
+has_organisational_cause(fail_DCA09MA026_fuselageDamage, org_DCA09MA026_faaCert).
+base_type(fail_ENG09IA002_bladeFracture, fan_blade_fracture).
+affects_system(fail_ENG09IA002_bladeFracture, comp_Trent895_fanBlade).
+has_failure_mode(fail_ENG09IA002_bladeFracture, mode_ENG09IA002_fatigue).
+has_latent_condition(fail_ENG09IA002_bladeFracture, latent_ENG09IA002_crack).
+has_latent_condition(fail_ENG09IA002_bladeFracture, latent_ENG09IA002_lubeBreakdown).
+base_type(latent_ENG09IA002_crack, fatigue_crack).
+base_type(latent_ENG09IA002_lubeBreakdown, lubrication_breakdown).
+has_organisational_cause(latent_ENG09IA002_lubeBreakdown, org_ENG09IA002_lubeSchedule).
+base_type(mode_ENG09IA002_fatigue, fatigue_wear_corrosion).
+base_type(org_DCA09MA026_faaCert, inadequate_design_or_certification).
+base_type(org_ENG09IA002_lubeSchedule, inadequate_maintenance_schedule).
+base_type(sys_A320_powerplant, powerplant_system).
+base_type(sys_B777_powerplant, powerplant_system).
+event(ev1).
+event(ev3).
+event(ev4).
+event(event_CEN09MA142).
+event(event_DCA09MA026).
+event(event_ENG09IA002).
